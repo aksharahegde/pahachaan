@@ -25,7 +25,13 @@ database_name = "pahachaan"
 database_id = "2d214b06-0c07-4bcd-8150-9ff880431064"
 
 [vars]
+# ABLY_API_KEY is a Worker secret (wrangler secret put) — never put it here, this repo is public.
 NUXT_PUBLIC_SITE_URL = "https://akshara.dev"
+NUXT_PUBLIC_MINIMAL_MODE = "true"
 OWNER_NAME = "Akshara Hegde"
 TWITTER_HANDLE = "@akshara_dev"
-
+STATUS_SITE_SLUG = "akshara"
+STUDIO_GITHUB_OWNER = "aksharahegde"
+STUDIO_GITHUB_REPO = "pahachaan"
+STUDIO_GITHUB_BRANCH_NAME = "develop"
+STUDIO_GITHUB_CLIENT_ID = "Ov23lijvud1LUDfVZQDV"
