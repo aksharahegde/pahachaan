@@ -3,10 +3,12 @@ main = ".output/server/index.mjs"
 compatibility_date = "2025-07-01"
 compatibility_flags = ["nodejs_compat"]
 
-# Requires the akshara.dev zone to be active on Cloudflare (nameservers moved off Vercel DNS).
+workers_dev = true
+
+# Zone routes (not custom domains): the proxied apex/www DNS records stay, the Worker intercepts them.
 routes = [
-  { pattern = "akshara.dev", custom_domain = true },
-  { pattern = "www.akshara.dev", custom_domain = true },
+  { pattern = "akshara.dev/*", zone_name = "akshara.dev" },
+  { pattern = "www.akshara.dev/*", zone_name = "akshara.dev" },
 ]
 
 [assets]
