@@ -4,7 +4,7 @@ function makeQuery(rows: any[]) {
   const query: any = {
     _rows: rows,
     where(field: string, op: string, value: any) {
-      if (op === "==") {
+      if (op === "=") {
         query._rows = query._rows.filter((row: any) => row[field] === value);
       } else if (op === "<>") {
         query._rows = query._rows.filter((row: any) => row[field] !== value);

@@ -73,7 +73,7 @@ const { data: projects } = await useAsyncData("projects-all", () =>
 
 const { data: doc } = await useAsyncData(route.path, () => {
   return queryCollection("projects")
-    .where("title", "==", "Projects")
+    .where("title", "=", "Projects")
     .order("status", "DESC")
     .first();
 });

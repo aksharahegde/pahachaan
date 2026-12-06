@@ -16,7 +16,7 @@ const { data: labs } = await useAsyncData("labs-all", () =>
 );
 
 const { data: doc } = await useAsyncData("labs-index", () =>
-  queryCollection("labs").where("title", "==", "Labs").first()
+  queryCollection("labs").where("title", "=", "Labs").first()
 );
 
 const pageMeta = computed(() => ({

@@ -29,7 +29,7 @@ const route = useRoute();
 const config = useRuntimeConfig();
 
 const { data: doc } = await useAsyncData("about-doc", () =>
-  queryCollection("content").where("path", "==", "/about").first()
+  queryCollection("content").where("path", "=", "/about").first()
 );
 
 if (!doc.value?.rawbody) {

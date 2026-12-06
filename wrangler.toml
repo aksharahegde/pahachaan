@@ -1,3 +1,29 @@
+name = "pahachaan"
+main = ".output/server/index.mjs"
+compatibility_date = "2025-07-01"
 compatibility_flags = ["nodejs_compat"]
 
-name = "pahachaan"
+# Requires the akshara.dev zone to be active on Cloudflare (nameservers moved off Vercel DNS).
+routes = [
+  { pattern = "akshara.dev", custom_domain = true },
+  { pattern = "www.akshara.dev", custom_domain = true },
+]
+
+[assets]
+directory = ".output/public"
+binding = "ASSETS"
+
+[observability]
+enabled = true
+
+# Nuxt Content stores its queryable dump here on Workers (no sqlite on the edge).
+[[d1_databases]]
+binding = "DB"
+database_name = "pahachaan"
+database_id = "2d214b06-0c07-4bcd-8150-9ff880431064"
+
+[vars]
+NUXT_PUBLIC_SITE_URL = "https://akshara.dev"
+OWNER_NAME = "Akshara Hegde"
+TWITTER_HANDLE = "@akshara_dev"
+

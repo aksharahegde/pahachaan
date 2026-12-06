@@ -69,7 +69,7 @@ const { data: articles } = await useAsyncData("blog-all", () =>
 );
 
 const { data: mainIndex } = await useAsyncData("mainIndex", () =>
-  queryCollection("blog").where("title", "==", "Blog").first()
+  queryCollection("blog").where("title", "=", "Blog").first()
 );
 
 const blogMeta = computed(() => ({

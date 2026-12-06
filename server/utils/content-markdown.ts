@@ -43,7 +43,7 @@ export async function resolveMarkdownForPath(
   const path = pathname === "" ? "/" : pathname.replace(/\/+$/, "") || "/";
 
   const contentDoc = await queryCollection(event, "content")
-    .where("path", "==", path)
+    .where("path", "=", path)
     .first();
   if (contentDoc?.rawbody) {
     return { status: 200, body: contentDoc.rawbody };
@@ -51,7 +51,7 @@ export async function resolveMarkdownForPath(
 
   if (path.startsWith("/blog/")) {
     const post = await queryCollection(event, "blog")
-      .where("path", "==", path)
+      .where("path", "=", path)
       .first();
     if (post?.rawbody) {
       const header = [`# ${post.title}`, post.description].filter(Boolean).join("\n\n");
