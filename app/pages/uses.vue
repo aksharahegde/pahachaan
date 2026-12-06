@@ -66,7 +66,7 @@ const route = useRoute();
 const config = useRuntimeConfig();
 
 const { data: doc } = await useAsyncData("uses-doc", () =>
-  queryCollection("content").where("title", "==", "Uses").first()
+  queryCollection("content").where("title", "=", "Uses").first()
 );
 
 const usesContentEl = ref(null);

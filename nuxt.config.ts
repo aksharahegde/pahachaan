@@ -5,6 +5,8 @@ const studioEnabled = Boolean(
     process.env.STUDIO_GITHUB_REPO,
 );
 
+const isCloudflare = process.env.NITRO_PRESET?.startsWith("cloudflare");
+
 export default defineNuxtConfig({
   experimental: {
     payloadExtraction: false,
@@ -82,6 +84,7 @@ export default defineNuxtConfig({
   },
 
   content: {
+    ...(isCloudflare ? { database: { type: "d1", bindingName: "DB" } } : {}),
     preview: {
       api: "https://api.nuxt.studio",
     },

@@ -29,7 +29,7 @@ const route = useRoute();
 const config = useRuntimeConfig();
 
 const { data: doc } = await useAsyncData("privacy-doc", () =>
-  queryCollection("content").where("path", "==", "/privacy").first()
+  queryCollection("content").where("path", "=", "/privacy").first()
 );
 
 if (!doc.value?.rawbody) {

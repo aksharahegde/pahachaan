@@ -1,0 +1,8 @@
+$ORIGIN akshara.dev.
+aivyuha     60 IN CNAME aivyuha.akshara-dt.workers.dev.
+gpuc        60 IN CNAME gpu-components.pages.dev.
+monochrome  60 IN CNAME monochrome-site.pages.dev.
+nuxt-glow   60 IN CNAME nuxt-glow.pages.dev.
+prs         60 IN CNAME oss-pr.pages.dev.
+ink         60 IN CNAME hegdeheartbeats.pages.dev.
+crawlboy    60 IN CNAME aksharahegde.github.io.

@@ -44,7 +44,7 @@ const { data: certifications } = await useAsyncData("certifications-all", () =>
 );
 
 const { data: doc } = await useAsyncData("certifications-index", () =>
-  queryCollection("certifications").where("title", "==", "Certifications").first()
+  queryCollection("certifications").where("title", "=", "Certifications").first()
 );
 
 const pageDoc = computed(() => ({

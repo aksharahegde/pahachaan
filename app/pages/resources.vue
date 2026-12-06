@@ -69,7 +69,7 @@ const route = useRoute();
 const config = useRuntimeConfig();
 
 const { data: doc } = await useAsyncData("resources-doc", () =>
-  queryCollection("content").where("title", "==", "Resources").first()
+  queryCollection("content").where("title", "=", "Resources").first()
 );
 
 const { data: resources } = await useAsyncData("resources-list", () =>

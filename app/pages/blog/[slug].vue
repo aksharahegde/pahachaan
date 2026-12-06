@@ -63,7 +63,7 @@ const { slug } = route.params;
 const config = useRuntimeConfig();
 
 const { data: page } = await useAsyncData(route.path, async () => {
-  const doc = await queryCollection("blog").where("path", "==", route.path).first();
+  const doc = await queryCollection("blog").where("path", "=", route.path).first();
   if (!doc?.rawbody) return null;
   const tree = await parseMarkdown(doc.rawbody);
   return { doc, tree };

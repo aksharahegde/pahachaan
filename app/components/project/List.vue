@@ -36,7 +36,7 @@ const props = defineProps({
 });
 
 const { data: projects } = await useAsyncData("projects-home", () =>
-  queryCollection("projects").where("status", "==", "active").order("stem", "ASC").limit(props.limit).all()
+  queryCollection("projects").where("status", "=", "active").order("stem", "ASC").limit(props.limit).all()
 );
 
 const colors = [
