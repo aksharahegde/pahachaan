@@ -16,8 +16,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "prebuild": "cp DESIGN.md public/DESIGN.md && mkdir -p public/be-like-akshara && cp .agents/skills/be-like-akshara/SKILL.md public/be-like-akshara/SKILL.md",
-    "predev": "cp DESIGN.md public/DESIGN.md && mkdir -p public/be-like-akshara && cp .agents/skills/be-like-akshara/SKILL.md public/be-like-akshara/SKILL.md",
+    "prebuild": "cp DESIGN.md public/DESIGN.md && bun scripts/build-be-like-akshara-skills.mjs",
+    "predev": "cp DESIGN.md public/DESIGN.md && bun scripts/build-be-like-akshara-skills.mjs",
     "build": "nuxt build",
     "build:cf": "bun run prebuild && NITRO_PRESET=cloudflare_module NUXT_PUBLIC_SITE_URL=https://akshara.dev OWNER_NAME='Akshara Hegde' TWITTER_HANDLE=@akshara_dev STATUS_SITE_SLUG=akshara NUXT_PUBLIC_MINIMAL_MODE=true nuxt build",
     "deploy:cf": "bun run build:cf && wrangler deploy",
