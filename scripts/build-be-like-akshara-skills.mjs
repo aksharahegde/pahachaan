@@ -61,8 +61,8 @@ Each individual file is a complete, independently installable skill with its own
 
 ## Install
 
-For a single all-in-one skill, download `SKILL.md` into your agent's skill directory as `be-like-akshara/SKILL.md`.
+For a single all-in-one skill, download \`SKILL.md\` into your agent's skill directory as \`be-like-akshara/SKILL.md\`.
 
-For focused skills, download the relevant specialist file into `<agent-skill-directory>/<skill-name>/SKILL.md`. Codex uses `.agents/skills/`; Claude Code uses `.claude/skills/`.
+For focused skills, download the relevant specialist file into \`<agent-skill-directory>/<skill-name>/SKILL.md\`. Codex uses \`.agents/skills/\`; Claude Code uses \`.claude/skills/\`.
 `;
 await writeFile(join(publicRoot, "README.md"), readme);
