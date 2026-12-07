@@ -17,7 +17,7 @@ const readSkill = async (name) =>
   readFile(join(sourceRoot, name, "SKILL.md"), "utf8");
 
 const stripFrontmatter = (markdown) =>
-  markdown.replace(/^---\\r?\\n[\\s\\S]*?\\r?\\n---\\r?\\n/, "").trim();
+  markdown.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, "").trim();
 
 const router = await readSkill("be-like-akshara");
 const sections = [];
