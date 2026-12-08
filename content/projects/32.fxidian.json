@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/aksharahegde/fxidian",
+  "thumbnail": "/projects/logo/fxidian.svg",
+  "thumbnailBg": "bg-violet-950",
+  "thumbnailAlt": "fxidian",
+  "category": "development",
+  "heading": "fxidian",
+  "description": "A minimal Obsidian plugin to chat with your notes using a local Ollama model. Edits and new notes go through a diff first, and chats are saved as Markdown in your vault.",
+  "tech": ["TypeScript", "Obsidian", "Ollama"],
+  "status": "active",
+  "role": "Author"
+}
