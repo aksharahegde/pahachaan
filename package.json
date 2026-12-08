@@ -48,7 +48,8 @@
     "nuxt-studio": "^1.8.2",
     "sharp": "^0.35.6",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1"
+    "vue-router": "^5.6.1",
+    "wrangler": "^4.172.0"
   },
   "dependencies": {
     "@comark/nuxt": "^0.9.2",
