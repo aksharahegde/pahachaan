@@ -3,7 +3,11 @@ title: I got tired of "fix ci" commits, so I built lci
 description: Run GitHub Actions locally with act in Docker, keep a history of every run in SQLite, and see the failing step in a small local dashboard, or hand it to your coding agent over MCP.
 path: /blog/i-got-tired-of-fix-ci-commits-so-i-built-lci
 published: 2026-12-11T12:00:00.000Z
+cover: /blog/i-got-tired-of-fix-ci-commits-so-i-built-lci.png
+thumbnail: /blog/thumbnails/i-got-tired-of-fix-ci-commits-so-i-built-lci.png
 ---
+
+<img src="/blog/i-got-tired-of-fix-ci-commits-so-i-built-lci.png" alt="lci: run GitHub Actions locally with act in Docker using an AI agent">
 
 You know the loop. You change a workflow, push, wait for the runner, and find out a step broke. You fix one line and push again. Then again. By the end the branch history is a row of "fix ci" commits and you've spent more time waiting on GitHub than writing the change.
 
