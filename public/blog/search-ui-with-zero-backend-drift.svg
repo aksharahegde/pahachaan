@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="600" y="60" text-anchor="middle" font-size="26" font-weight="600" fill="#111">What the code assumes vs what the registry returns today</text>
+  <text x="330" y="120" text-anchor="middle" font-size="18" font-weight="600" fill="#777">easynpm assumes</text>
+  <text x="870" y="120" text-anchor="middle" font-size="18" font-weight="600" fill="#777">registry, Dec 2026</text>
+  <g font-size="18">
+    <rect x="60" y="145" width="520" height="125" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="90" y="190" font-weight="600" fill="#111">score.detail is a real 0-1 value</text>
+    <text x="90" y="225" fill="#555">badges show Q / P / M percentages,</text>
+    <text x="90" y="250" fill="#555">sliders reweight the ranking</text>
+    <rect x="620" y="145" width="520" height="125" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <text x="650" y="190" font-weight="600" fill="#111">always 1, 1, 1</text>
+    <text x="650" y="225" fill="#555">every badge reads 100; options removed</text>
+    <text x="650" y="250" fill="#555">from npm's site search in Dec 2024</text>
+
+    <rect x="60" y="290" width="520" height="125" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="90" y="335" font-weight="600" fill="#111">default page size is 20 (as documented)</text>
+    <text x="90" y="370" fill="#555">no size param is sent</text>
+    <rect x="620" y="290" width="520" height="125" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <text x="650" y="335" font-weight="600" fill="#111">250 objects without size</text>
+    <text x="650" y="370" fill="#555">"Showing 250 of 94076 results"</text>
+
+    <rect x="60" y="435" width="520" height="125" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="90" y="480" font-weight="600" fill="#111">"View more" starts at from=20</text>
+    <text x="90" y="515" fill="#555">next page = items 20 onward</text>
+    <rect x="620" y="435" width="520" height="125" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <text x="650" y="480" font-weight="600" fill="#111">items 20-269 come back</text>
+    <text x="650" y="515" fill="#555">230 of them already on screen</text>
+  </g>
+  <text x="600" y="605" text-anchor="middle" font-size="16" fill="#999">No request fails. Each response is valid JSON. Only the meaning changed.</text>
+</svg>
