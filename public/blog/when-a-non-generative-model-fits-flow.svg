@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <!-- state -->
+  <rect x="40" y="70" width="300" height="250" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="64" y="108" font-size="21" font-weight="600" fill="#111">state</text>
+  <g font-size="16" fill="#333" font-family="ui-monospace, Menlo, monospace">
+    <text x="64" y="144">thread: ["L1: …", "L2: …"]</text>
+    <text x="64" y="172">today: "2026-09-21"</text>
+    <text x="64" y="200">we_are, our_ask, note</text>
+    <text x="64" y="228">invite_already_sent</text>
+  </g>
+  <text x="64" y="292" font-size="15" fill="#555">last 120 non-empty lines, numbered</text>
+  <!-- questions -->
+  <rect x="40" y="350" width="300" height="240" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="64" y="388" font-size="21" font-weight="600" fill="#111">11 questions</text>
+  <g font-size="17" fill="#333">
+    <text x="64" y="424">1 Choice: meet/async/wait/drop</text>
+    <text x="64" y="454">1 Score: pull strength (0–3)</text>
+    <text x="64" y="484">8 Nouls: evidence, 0–1</text>
+    <text x="64" y="514">1 Choice: L1 … Ln, none</text>
+  </g>
+  <text x="64" y="560" font-size="15" fill="#555">rubric text lives in each question</text>
+  <!-- jev -->
+  <line x1="342" y1="195" x2="452" y2="300" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="342" y1="470" x2="452" y2="350" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="456" y="250" width="220" height="140" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <text x="566" y="304" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Jev</text>
+  <text x="566" y="334" font-size="16" fill="#555" text-anchor="middle">one request</text>
+  <text x="566" y="358" font-size="16" fill="#555" text-anchor="middle">no text output</text>
+  <line x1="678" y1="320" x2="738" y2="320" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <!-- code assembles -->
+  <rect x="742" y="70" width="418" height="520" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="766" y="108" font-size="21" font-weight="600" fill="#111">code assembles (verdict)</text>
+  <g font-size="17" fill="#333">
+    <text x="766" y="156" font-weight="600" fill="#111">call</text>
+    <text x="766" y="180">proposed choice, then the caps</text>
+    <text x="766" y="226" font-weight="600" fill="#111">quote</text>
+    <text x="766" y="250">lines["L7"], verbatim from the paste</text>
+    <text x="766" y="296" font-weight="600" fill="#111">rationale</text>
+    <text x="766" y="320">"They said …" + fragments for</text>
+    <text x="766" y="344">signals &gt; 0.7 + guardrail reason</text>
+    <text x="766" y="390" font-weight="600" fill="#111">signals table</text>
+    <text x="766" y="414">every Noul, with certainty</text>
+    <text x="766" y="460" font-weight="600" fill="#111">confidence word</text>
+    <text x="766" y="484">clear ≥ 0.8 · leaning ≥ 0.55 · thin</text>
+    <text x="766" y="530" font-weight="600" fill="#111">next step</text>
+    <text x="766" y="554">fixed sentence per call</text>
+  </g>
+</svg>
