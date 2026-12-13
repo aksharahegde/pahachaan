@@ -44,7 +44,7 @@
     :data-testid="`${testDomain}-row-${rowId}`"
     target="_blank"
     external
-    class="group grid gap-4 border-t border-zinc-200 py-5 text-[12px] transition hover:bg-white/40 dark:border-zinc-800 dark:hover:bg-white/5 md:grid-cols-[minmax(0,1fr)_24px] md:items-start"
+    class="group grid gap-4 border-t border-zinc-100 py-5 text-[12px] transition hover:bg-white/40 dark:border-zinc-900 dark:hover:bg-white/5 md:grid-cols-[minmax(0,1fr)_24px] md:items-start"
   >
     <div class="flex min-w-0 gap-3">
       <UAvatar

@@ -44,7 +44,7 @@
         :data-testid="`photos-category-${group.slug}`"
         class="scroll-mt-28"
       >
-        <div class="mb-5 grid grid-cols-[1fr_auto] items-end gap-4 border-t border-zinc-200 pt-5 dark:border-zinc-800">
+        <div class="mb-5 grid grid-cols-[1fr_auto] items-end gap-4 border-t border-zinc-100 pt-5 dark:border-zinc-900">
           <div>
             <h2 class="font-serif text-2xl tracking-[-0.04em] text-zinc-950 dark:text-zinc-50">
               {{ group.title }}
@@ -67,7 +67,7 @@
             :key="photo.src"
             type="button"
             data-testid="photos-photo-open"
-            class="mb-4 block w-full break-inside-avoid border border-zinc-200 bg-zinc-50 p-2 text-left transition hover:-translate-y-0.5 hover:border-zinc-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-500 dark:border-zinc-800 dark:bg-zinc-900/40 dark:hover:border-zinc-600"
+            class="mb-4 block w-full break-inside-avoid border border-zinc-100 bg-zinc-50 p-2 text-left transition hover:-translate-y-0.5 hover:border-zinc-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-500 dark:border-zinc-900 dark:bg-zinc-900/40 dark:hover:border-zinc-600"
             @click="openPhoto(photo)"
           >
             <div
@@ -99,7 +99,7 @@
 
     <section
       v-else
-      class="border-t border-zinc-200 py-10 dark:border-zinc-800"
+      class="border-t border-zinc-100 py-10 dark:border-zinc-900"
     >
       <h2 class="font-serif text-2xl tracking-[-0.04em] text-zinc-950 dark:text-zinc-50">
         Photos coming soon

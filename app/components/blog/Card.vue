@@ -18,7 +18,7 @@
     v-else
     :to="article.path"
     :data-testid="`${testDomain}-row-${rowId}`"
-    class="group grid gap-3 border-t border-zinc-200 py-5 text-[12px] transition hover:bg-white/40 dark:border-zinc-800 dark:hover:bg-white/5 md:grid-cols-[120px_minmax(0,1fr)_24px] md:items-start"
+    class="group grid gap-3 border-t border-zinc-100 py-5 text-[12px] transition hover:bg-white/40 dark:border-zinc-900 dark:hover:bg-white/5 md:grid-cols-[120px_minmax(0,1fr)_24px] md:items-start"
   >
     <span class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-500 dark:text-zinc-400">
       {{ publishedDate }}
