@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Where persistence hides on a dev laptop</text>
+<rect x="60" y="100" width="520" height="220" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="88" y="146" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="start" xml:space="preserve">Git</text>
+<text x="88" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">~/.git-templates/hooks/</text>
+<text x="88" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">git config init.templateDir</text>
+<text x="88" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">repo/.git/hooks/*  (+ .original)</text>
+<text x="88" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">repo/.husky/*</text>
+<rect x="620" y="100" width="520" height="220" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="648" y="146" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="start" xml:space="preserve">Editor and agent</text>
+<text x="648" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">repo/.vscode/tasks.json  (folderOpen)</text>
+<text x="648" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">repo/.claude/settings.json  (SessionStart)</text>
+<text x="648" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">~/.claude.json, ~/.cursor/mcp.json</text>
+<text x="648" y="286" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">mcpServers you didn't add</text>
+<rect x="60" y="350" width="520" height="220" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="88" y="396" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="start" xml:space="preserve">Release config</text>
+<text x="88" y="440" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">.releaserc*</text>
+<text x="88" y="472" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">.release-it.json</text>
+<text x="88" y="504" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">@semantic-release/exec</text>
+<text x="88" y="536" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">runs on every publish</text>
+<rect x="620" y="350" width="520" height="220" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="648" y="396" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="start" xml:space="preserve">Operating system</text>
+<text x="648" y="440" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">~/Library/LaunchAgents/  (macOS)</text>
+<text x="648" y="472" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">systemctl --user  (Linux)</text>
+<text x="648" y="504" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">latent in ChainDrop,</text>
+<text x="648" y="536" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">not observed</text>
+<text x="60" y="606" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#999" text-anchor="start" xml:space="preserve">Sources: Socket (SANDWORM_MODE, Feb 2026), Unit 42 (ChainDrop, Aug 2026).</text>
+</svg>
