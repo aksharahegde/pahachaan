@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Which exits restore the terminal</text>
+<rect x="60" y="250" width="260" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="190.0" y="294.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">main()</text>
+<text x="190.0" y="318.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">raw mode + alt screen on</text>
+<rect x="420" y="100" width="300" height="72" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="570.0" y="125.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">return Ok(())</text>
+<text x="570.0" y="149.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">normal exit</text>
+<line x1="320" y1="305" x2="418" y2="136" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="820" y="100" width="320" height="72" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="980.0" y="125.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">guard dropped</text>
+<text x="980.0" y="149.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">restore() runs</text>
+<line x1="720" y1="136" x2="818" y2="136" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="420" y="200" width="300" height="72" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="570.0" y="225.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">return Err(e) via ?</text>
+<text x="570.0" y="249.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">early return</text>
+<line x1="320" y1="305" x2="418" y2="236" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="820" y="200" width="320" height="72" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="980.0" y="225.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">guard dropped</text>
+<text x="980.0" y="249.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">restore() runs</text>
+<line x1="720" y1="236" x2="818" y2="236" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="420" y="300" width="300" height="72" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="570.0" y="325.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">panic (unwind)</text>
+<text x="570.0" y="349.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">destructors run</text>
+<line x1="320" y1="305" x2="418" y2="336" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="820" y="300" width="320" height="72" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="980.0" y="325.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">guard dropped</text>
+<text x="980.0" y="349.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">restore() runs</text>
+<line x1="720" y1="336" x2="818" y2="336" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="420" y="400" width="300" height="72" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="570.0" y="425.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">process::exit</text>
+<text x="570.0" y="449.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">no unwinding</text>
+<line x1="320" y1="305" x2="418" y2="436" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="820" y="400" width="320" height="72" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="980" y="432" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" xml:space="preserve">guard never runs</text>
+<text x="980" y="456" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="middle" xml:space="preserve">terminal left raw</text>
+<line x1="720" y1="436" x2="818" y2="436" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="420" y="500" width="300" height="72" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="570.0" y="525.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">panic = "abort"</text>
+<text x="570.0" y="549.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">no unwinding</text>
+<line x1="320" y1="305" x2="418" y2="536" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="820" y="500" width="320" height="72" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="980" y="532" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" xml:space="preserve">guard never runs</text>
+<text x="980" y="556" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="middle" xml:space="preserve">terminal left raw</text>
+<line x1="720" y1="536" x2="818" y2="536" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+</svg>
