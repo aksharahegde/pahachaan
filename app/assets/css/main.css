@@ -26,7 +26,7 @@
   }
 
   .editorial-list {
-    @apply flex flex-col divide-y divide-gray-200/80 dark:divide-white/10;
+    @apply flex flex-col divide-y divide-gray-100 dark:divide-white/5;
   }
 
   .editorial-row {

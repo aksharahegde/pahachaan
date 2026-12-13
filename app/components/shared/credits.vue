@@ -1,5 +1,5 @@
 <template>
-  <section class="space-y-4 border-t border-zinc-200 pt-10 dark:border-zinc-800">
+  <section class="space-y-4 border-t border-zinc-100 pt-10 dark:border-zinc-900">
     <h2 class="font-serif text-2xl tracking-[-0.04em] text-zinc-950 dark:text-zinc-50">
       This site uses,
     </h2>
@@ -10,7 +10,7 @@
         :href="item.link"
         target="_blank"
         rel="noopener noreferrer"
-        class="group flex items-center justify-center rounded-xl border border-zinc-200 p-4 transition hover:bg-white/40 dark:border-zinc-800 dark:hover:bg-white/5 md:justify-start"
+        class="group flex items-center justify-center rounded-xl border border-zinc-100 p-4 transition hover:bg-white/40 dark:border-zinc-900 dark:hover:bg-white/5 md:justify-start"
       >
         <template v-if="item.iconDark">
           <img

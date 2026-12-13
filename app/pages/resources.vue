@@ -45,7 +45,7 @@
           :data-testid="`resource-row-${resource.slug}-${index}`"
           target="_blank"
           external
-          class="group grid grid-cols-[minmax(0,1fr)_20px] gap-4 border-t border-zinc-200 py-3 text-[12px] transition hover:bg-white/40 dark:border-zinc-800 dark:hover:bg-white/5"
+          class="group grid grid-cols-[minmax(0,1fr)_20px] gap-4 border-t border-zinc-100 py-3 text-[12px] transition hover:bg-white/40 dark:border-zinc-900 dark:hover:bg-white/5"
         >
           <div>
             <h3 class="font-semibold text-zinc-950 transition group-hover:text-zinc-950 dark:text-zinc-50 dark:group-hover:text-white">

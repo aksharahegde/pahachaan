@@ -23,7 +23,7 @@
           </button>
         </div>
 
-        <div class="mt-10 border-t border-zinc-200 pt-6 dark:border-zinc-800">
+        <div class="mt-10 border-t border-zinc-100 pt-6 dark:border-zinc-900">
           <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-zinc-500 dark:text-zinc-400">
             Looking for something specific?
           </p>

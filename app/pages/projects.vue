@@ -21,7 +21,7 @@
           data-testid="portfolio-work-featured-link"
           target="_blank"
           external
-          class="group block border-t border-zinc-200 pt-5 text-[12px] transition hover:bg-white/40 dark:border-zinc-800 dark:hover:bg-white/5"
+          class="group block border-t border-zinc-100 pt-5 text-[12px] transition hover:bg-white/40 dark:border-zinc-900 dark:hover:bg-white/5"
         >
           <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-zinc-500 dark:text-zinc-400">
             Featured

@@ -1,7 +1,7 @@
 <template>
   <nav
     aria-label="Mobile navigation"
-    class="fixed inset-x-0 bottom-0 z-50 border-t border-zinc-200/70 bg-white/90 backdrop-blur md:hidden dark:border-zinc-800 dark:bg-zinc-950/90"
+    class="fixed inset-x-0 bottom-0 z-50 border-t border-zinc-100 bg-white/90 backdrop-blur md:hidden dark:border-zinc-900 dark:bg-zinc-950/90"
   >
     <ul class="flex items-stretch justify-around pb-[env(safe-area-inset-bottom)]">
       <li
@@ -91,7 +91,7 @@ const isMoreOpen = ref(false);
 const moreDrawerUi = {
   overlay: "bg-zinc-950/50",
   content:
-    "bg-white dark:bg-zinc-950 border-t border-zinc-200/70 dark:border-zinc-800 ring-0 focus:outline-none",
+    "bg-white dark:bg-zinc-950 border-t border-zinc-100 dark:border-zinc-900 ring-0 focus:outline-none",
   handle: "!bg-zinc-300 dark:!bg-zinc-600",
   container: "p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]",
   body: "px-1",

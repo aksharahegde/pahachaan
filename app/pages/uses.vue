@@ -17,7 +17,7 @@
         v-if="pageMeta.cover"
         :src="pageMeta.cover"
         alt="Workspace development environment"
-        class="w-full rounded-lg border border-zinc-200 dark:border-zinc-800"
+        class="w-full rounded-lg border border-zinc-100 dark:border-zinc-900"
       >
 
       <aside>
@@ -28,7 +28,7 @@
           <div
             v-for="item in coreStack"
             :key="item.label"
-            class="grid grid-cols-[20px_1fr] gap-4 border-t border-zinc-200 pt-4 text-[12px] dark:border-zinc-800"
+            class="grid grid-cols-[20px_1fr] gap-4 border-t border-zinc-100 pt-4 text-[12px] dark:border-zinc-900"
           >
             <UIcon :name="item.icon" class="mt-1 size-4 text-zinc-700 dark:text-zinc-300" />
             <div>
