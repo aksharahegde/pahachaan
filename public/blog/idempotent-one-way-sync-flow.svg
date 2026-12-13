@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="64" font-size="26" font-weight="600" fill="#111">Full sync: remote write first, local state second</text>
+  <!-- row 1 -->
+  <rect x="60" y="110" width="230" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="175" y="155" font-size="20" font-weight="600" fill="#111" text-anchor="middle">Scan vault</text>
+  <text x="175" y="185" font-size="16" fill="#555" text-anchor="middle">in-scope .md files</text>
+  <text x="175" y="207" font-size="14" fill="#777" text-anchor="middle">yield 10 ms every 8 files</text>
+  <rect x="350" y="110" width="230" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="465" y="155" font-size="20" font-weight="600" fill="#111" text-anchor="middle">SHA-256</text>
+  <text x="465" y="185" font-size="16" fill="#555" text-anchor="middle">compare with stored</text>
+  <text x="465" y="207" font-size="14" fill="#777" text-anchor="middle">fileHashes[path]</text>
+  <rect x="640" y="90" width="230" height="44" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="755" y="118" font-size="16" fill="#111" text-anchor="middle">no hash → new</text>
+  <rect x="640" y="143" width="230" height="44" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="755" y="171" font-size="16" fill="#111" text-anchor="middle">different → modified</text>
+  <rect x="640" y="196" width="230" height="44" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="755" y="224" font-size="16" fill="#777" text-anchor="middle">same → skip</text>
+  <line x1="290" y1="165" x2="345" y2="165" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="580" y1="165" x2="635" y2="165" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <!-- upsert -->
+  <rect x="930" y="110" width="210" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <text x="1035" y="152" font-size="20" font-weight="600" fill="#111" text-anchor="middle">Upsert batch</text>
+  <text x="1035" y="180" font-size="16" fill="#555" text-anchor="middle">50 notes per request</text>
+  <text x="1035" y="203" font-size="14" fill="#777" text-anchor="middle">onConflict user_id,path</text>
+  <line x1="870" y1="112" x2="925" y2="150" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="870" y1="165" x2="925" y2="165" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <!-- outcomes -->
+  <line x1="1000" y1="220" x2="760" y2="330" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="1070" y1="220" x2="1070" y2="330" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="840" y="270" font-size="15" fill="#555">success</text>
+  <text x="1060" y="300" font-size="15" fill="#555" text-anchor="end">error or 30 s timeout</text>
+  <rect x="540" y="335" width="400" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="740" y="378" font-size="20" font-weight="600" fill="#111" text-anchor="middle">setHash(path, hash)</text>
+  <text x="740" y="408" font-size="16" fill="#555" text-anchor="middle">local state catches up with the server</text>
+  <text x="740" y="432" font-size="14" fill="#777" text-anchor="middle">saved to plugin data at the end of the run</text>
+  <rect x="960" y="335" width="190" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="1055" y="378" font-size="20" font-weight="600" fill="#111" text-anchor="middle">State untouched</text>
+  <text x="1055" y="408" font-size="16" fill="#555" text-anchor="middle">path in failedPaths</text>
+  <text x="1055" y="432" font-size="14" fill="#777" text-anchor="middle">old hash stays</text>
+  <!-- retry loop -->
+  <path d="M1055,455 L1055,560 L175,560 L175,225" fill="none" stroke="#f19a2b" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#a)"/>
+  <text x="615" y="595" font-size="17" fill="#111" text-anchor="middle">Next run sees it as new or modified again. Re-sending a row that already landed just overwrites it.</text>
+</svg>
