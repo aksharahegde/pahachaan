@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="66" font-size="28" font-weight="700" fill="#111">One query, two paths</text>
+  <rect x="60" y="100" width="1080" height="64" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="84" y="140" font-size="18" fill="#111" font-family="ui-monospace, Menlo, monospace">... WHERE ("status" == 'active') ORDER BY "stem" ASC LIMIT 4</text>
+  <text x="60" y="222" font-size="16" font-weight="700" fill="#888" letter-spacing="1">SERVER RENDER</text>
+  <rect x="60" y="240" width="300" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="84" y="280" font-size="18" font-weight="700" fill="#111">queryCollection()</text>
+  <text x="84" y="308" font-size="15" fill="#555">POST /__nuxt_content/…/query</text>
+  <rect x="440" y="240" width="330" height="100" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+  <text x="464" y="280" font-size="18" font-weight="700" fill="#111">assertSafeQuery()</text>
+  <text x="464" y="308" font-size="15" fill="#555">"=" matches, then expects a space</text>
+  <rect x="850" y="240" width="290" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="874" y="280" font-size="18" font-weight="700" fill="#111">Rejected</text>
+  <text x="874" y="308" font-size="15" fill="#555">"WHERE clause must match</text>
+  <text x="874" y="328" font-size="15" fill="#555">the query builder syntax"</text>
+  <text x="60" y="418" font-size="16" font-weight="700" fill="#888" letter-spacing="1">BROWSER, AFTER NAVIGATION</text>
+  <rect x="60" y="436" width="300" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="84" y="476" font-size="18" font-weight="700" fill="#111">queryCollection()</text>
+  <text x="84" y="504" font-size="15" fill="#555">window.WebAssembly present</text>
+  <rect x="440" y="436" width="330" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="464" y="476" font-size="18" font-weight="700" fill="#111">sqlite-wasm, local</text>
+  <text x="464" y="504" font-size="15" fill="#555">no validator</text>
+  <rect x="850" y="436" width="290" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="874" y="476" font-size="18" font-weight="700" fill="#111">Rows returned</text>
+  <text x="874" y="504" font-size="15" fill="#555">SQLite accepts ==</text>
+  <g stroke="#999" stroke-width="2" marker-end="url(#a)">
+    <line x1="360" y1="290" x2="432" y2="290"/><line x1="770" y1="290" x2="842" y2="290"/>
+    <line x1="360" y1="486" x2="432" y2="486"/><line x1="770" y1="486" x2="842" y2="486"/>
+  </g>
+  <text x="60" y="600" font-size="16" fill="#555">Fix in all 14 queries: use "=" instead of "==".</text>
+</svg>
