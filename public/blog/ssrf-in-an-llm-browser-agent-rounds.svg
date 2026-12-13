@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="70" font-size="28" font-weight="600" fill="#111">Four rounds of URL checks, one day</text>
+  <text x="60" y="104" font-size="18" fill="#666">stateful-browser-agent, src/agent.ts then src/urlSafety.ts</text>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
+  <g>
+    <rect x="60" y="150" width="245" height="330" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="82" y="190" font-size="15" fill="#f19a2b" font-weight="600">ROUND 1</text>
+    <text x="82" y="222" font-size="21" font-weight="600" fill="#111">Regex denylist</text>
+    <text x="82" y="262" font-size="16" fill="#333">https only</text>
+    <text x="82" y="290" font-size="16" fill="#333">10/8, 127/8, 192.168/16,</text>
+    <text x="82" y="314" font-size="16" fill="#333">169.254/16, ::1, fc00, fd</text>
+    <text x="82" y="350" font-size="16" fill="#333">checks next_url only</text>
+    <text x="82" y="420" font-size="15" fill="#999">left open:</text>
+    <text x="82" y="444" font-size="15" fill="#999">0.0.0.0, ::, mapped IPv6,</text>
+    <text x="82" y="466" font-size="15" fill="#999">redirects, start URL</text>
+  </g>
+  <line x1="309" y1="315" x2="335" y2="315" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <g>
+    <rect x="340" y="150" width="245" height="330" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="362" y="190" font-size="15" fill="#f19a2b" font-weight="600">ROUND 2</text>
+    <text x="362" y="222" font-size="21" font-weight="600" fill="#111">Patch the list</text>
+    <text x="362" y="262" font-size="16" fill="#333">+ 0.0.0.0, ::, ::ffff:</text>
+    <text x="362" y="290" font-size="16" fill="#333">/^fd/ matched fda.gov,</text>
+    <text x="362" y="314" font-size="16" fill="#333">narrowed to fdXX:</text>
+    <text x="362" y="350" font-size="16" fill="#333">checks start URL too</text>
+    <text x="362" y="420" font-size="15" fill="#999">left open:</text>
+    <text x="362" y="444" font-size="15" fill="#999">redirects, DNS names</text>
+    <text x="362" y="466" font-size="15" fill="#999">that point inward</text>
+  </g>
+  <line x1="589" y1="315" x2="615" y2="315" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <g>
+    <rect x="620" y="150" width="245" height="330" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="642" y="190" font-size="15" fill="#f19a2b" font-weight="600">ROUND 3</text>
+    <text x="642" y="222" font-size="21" font-weight="600" fill="#111">After navigation</text>
+    <text x="642" y="262" font-size="16" fill="#333">re-check page.url()</text>
+    <text x="642" y="290" font-size="16" fill="#333">after navigate, click,</text>
+    <text x="642" y="314" font-size="16" fill="#333">submit and first goto</text>
+    <text x="642" y="420" font-size="15" fill="#999">left open:</text>
+    <text x="642" y="444" font-size="15" fill="#999">request already sent;</text>
+    <text x="642" y="466" font-size="15" fill="#999">DNS names</text>
+  </g>
+  <line x1="869" y1="315" x2="895" y2="315" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <g>
+    <rect x="900" y="150" width="245" height="330" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+    <text x="922" y="190" font-size="15" fill="#f19a2b" font-weight="600">ROUND 4</text>
+    <text x="922" y="222" font-size="21" font-weight="600" fill="#111">Resolve the name</text>
+    <text x="922" y="262" font-size="16" fill="#333">DoH A + AAAA lookup</text>
+    <text x="922" y="290" font-size="16" fill="#333">every IP must be public</text>
+    <text x="922" y="314" font-size="16" fill="#333">metadata hosts, .internal</text>
+    <text x="922" y="350" font-size="16" fill="#333">optional host allowlist</text>
+    <text x="922" y="420" font-size="15" fill="#999">left open:</text>
+    <text x="922" y="444" font-size="15" fill="#999">[::1] and other bracketed</text>
+    <text x="922" y="466" font-size="15" fill="#999">IPv6 literals</text>
+  </g>
+  <text x="60" y="560" font-size="18" fill="#333">URL.hostname keeps the brackets, so <tspan font-family="JetBrains Mono, monospace" fill="#111">/^::1$/</tspan> never matches <tspan font-family="JetBrains Mono, monospace" fill="#111">"[::1]"</tspan>,</text>
+  <text x="60" y="590" font-size="18" fill="#333">and a hostname with a colon skips the DNS step as an "IP literal".</text>
+</svg>
