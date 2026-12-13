@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">What happens to one action in auto mode</text>
+<rect x="60" y="250" width="190" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="155.0" y="284.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Claude wants</text>
+<text x="155.0" y="308.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">to run an action</text>
+<rect x="320" y="250" width="210" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="425.0" y="284.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Your rules</text>
+<text x="425.0" y="308.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">allow / ask / deny</text>
+<line x1="250" y1="295" x2="320" y2="295" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="320" y="90" width="210" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="425.0" y="119.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Resolved</text>
+<text x="425.0" y="143.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">by your rule</text>
+<line x1="425" y1="250" x2="425" y2="170" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="435" y="215" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="start">match</text>
+<rect x="600" y="250" width="230" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="715.0" y="284.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Read-only, or edit</text>
+<text x="715.0" y="308.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">in working dir?</text>
+<line x1="530" y1="295" x2="600" y2="295" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="565" y="285" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">no match</text>
+<rect x="600" y="90" width="230" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="715.0" y="130.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Auto-approved</text>
+<line x1="715" y1="250" x2="715" y2="170" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="725" y="215" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="start">yes</text>
+<rect x="900" y="250" width="240" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="1020.0" y="284.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Classifier</text>
+<text x="1020.0" y="308.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Sonnet 5 by default</text>
+<line x1="830" y1="295" x2="900" y2="295" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="865" y="285" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">no</text>
+<rect x="900" y="90" width="240" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1020.0" y="119.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Allowed</text>
+<text x="1020.0" y="143.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">action runs</text>
+<line x1="1020" y1="250" x2="1020" y2="170" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="1030" y="215" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="start">allow</text>
+<rect x="900" y="420" width="240" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1020.0" y="454.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Blocked</text>
+<text x="1020.0" y="478.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">reason sent to Claude</text>
+<line x1="1020" y1="340" x2="1020" y2="420" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="1030" y="385" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="start">block</text>
+<rect x="560" y="420" width="270" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="695.0" y="454.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Back to prompts</text>
+<text x="695.0" y="478.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">3 blocks in a row or 20 total</text>
+<line x1="900" y1="465" x2="830" y2="465" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="865" y="455" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">repeated</text>
+<text x="60" y="580" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">Broad allow rules like Bash(*) are dropped on entering auto mode. Narrow ones like Bash(npm test) stay.</text>
+<text x="60" y="610" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#999" text-anchor="start" xml:space="preserve">Source: Claude Code permission modes docs, decision order</text>
+</svg>
