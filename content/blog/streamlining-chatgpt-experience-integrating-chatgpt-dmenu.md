@@ -3,6 +3,7 @@ title: Streamlining your ChatGPT experience by integrating ChatGPT in dmenu
 description: Integrate ChatGPT into your dmenu on your linux system
 path: /blog/streamlining-chatgpt-experience-integrating-chatgpt-dmenu
 published: 2023-03-08T10:12:15.170Z
+category: ai
 cover: /blog/streamlining-chatgpt-experience-integrating-chatgpt-dmenu.png
 thumbnail: /blog/thumbnails/streamlining-chatgpt-experience-integrating-chatgpt-dmenu.png
 ---

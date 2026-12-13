@@ -3,6 +3,7 @@ title: Five ADEs Tested Against a 16 GB Mac Setup and a Single Claude Subscripti
 description: Zeron, T3 Code, bb, Capy, and Amp compared for a MacBook Pro + Mac mini workflow on one Claude subscription — RAM footprint, remote access, 1M context, and pricing.
 path: /blog/five-ades-tested-on-a-16gb-mac-with-one-claude-subscription
 published: 2026-12-06T12:00:00.000Z
+category: ai
 cover: /blog/five-ades-tested-on-a-16gb-mac-with-one-claude-subscription.png
 thumbnail: /blog/thumbnails/five-ades-tested-on-a-16gb-mac-with-one-claude-subscription.png
 ---

@@ -3,6 +3,7 @@ title: Why Launching New Writers on Your Established Blog Expands Your Reach
 description: It becomes more than just a platform; it becomes a launchpad
 path: /blog/launching-writers-on-your-blog
 published: 2026-03-17T12:00:00.000Z
+category: announcements
 cover: /blog/launching-writers-on-your-blog.png
 thumbnail: /blog/thumbnails/launching-writers-on-your-blog.png
 ---

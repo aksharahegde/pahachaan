@@ -13,6 +13,15 @@
 
         <p class="mt-8 text-[10px] font-semibold uppercase tracking-[0.18em] text-zinc-500 dark:text-zinc-400">
           Published {{ publishedDate }}
+          <template v-if="category">
+            <span class="mx-1.5">·</span>
+            <NuxtLink
+              :to="`/blog/category/${category.slug}`"
+              class="text-zinc-700 transition hover:text-zinc-950 dark:text-zinc-300 dark:hover:text-white"
+            >
+              {{ category.title }}
+            </NuxtLink>
+          </template>
         </p>
         <h1 class="mt-4 max-w-4xl font-serif text-4xl leading-none tracking-[-0.06em] text-zinc-950 dark:text-zinc-50 sm:text-5xl md:text-5xl">
           {{ doc.title }}
@@ -48,6 +57,21 @@
         </div>
       </div>
     </article>
+
+    <section v-if="category && related?.length" class="no-print mt-16">
+      <h2 class="mb-4 font-serif text-2xl tracking-[-0.04em] text-zinc-950 dark:text-zinc-50">
+        More in
+        <NuxtLink :to="`/blog/category/${category.slug}`" class="underline-offset-4 hover:underline">
+          {{ category.title }}
+        </NuxtLink>
+      </h2>
+      <BlogCard
+        v-for="article in related"
+        :key="article.path"
+        :article="article"
+        test-domain="portfolio-writing-related"
+      />
+    </section>
   </main>
 </template>
 <script setup>
@@ -76,6 +100,22 @@ if (!page.value) {
 const doc = page.value.doc;
 const tree = page.value.tree;
 const { title, description, published, cover } = doc;
+const modified = doc.updated || published;
+
+const categories = await useBlogCategories();
+const category = categories.value.find((c) => c.slug === doc.category);
+
+const { data: related } = await useAsyncData(`${route.path}-related`, () =>
+  doc.category
+    ? queryCollection("blog")
+        .select("path", "title", "description", "published", "thumbnail")
+        .where("category", "=", doc.category)
+        .where("path", "<>", route.path)
+        .order("published", "DESC")
+        .limit(4)
+        .all()
+    : Promise.resolve([])
+);
 const base = config.public.baseURL?.replace(/\/$/, "") ?? "";
 const articleUrl = `${base}${route.path}`;
 const ogImage = `${base}/blog/${slug}.png`;
@@ -95,7 +135,8 @@ useSeoMeta({
   twitterCard: "summary_large_image",
   articleAuthor: config.public.ownerName,
   articlePublishedTime: published,
-  articleModifiedTime: published,
+  articleModifiedTime: modified,
+  articleSection: category?.title,
 });
 
 defineOgImage("BlogOgImage", {
@@ -112,6 +153,8 @@ useSchemaOrg([
     headline: title,
     description,
     datePublished: published,
+    dateModified: modified,
+    ...(category ? { articleSection: category.title } : {}),
     author: {
       "@type": "Person",
       name: config.public.ownerName,
@@ -119,6 +162,14 @@ useSchemaOrg([
     },
     image: imageUrl,
     url: articleUrl,
+  }),
+  defineBreadcrumb({
+    itemListElement: [
+      { name: "Home", item: `${base}/` },
+      { name: "Blog", item: `${base}/blog` },
+      ...(category ? [{ name: category.title, item: `${base}/blog/category/${category.slug}` }] : []),
+      { name: title, item: articleUrl },
+    ],
   }),
 ]);
 </script>

@@ -46,6 +46,7 @@
           All Writing
         </h2>
       </div>
+      <BlogCategoryNav class="mb-6" />
 
       <BlogCard
         v-for="article in articleItems"
@@ -83,6 +84,16 @@ const articleItems = computed(() =>
   (articles.value || []).filter((article) => article?.path && article?.title)
 );
 const featuredArticle = computed(() => articleItems.value[0]);
+const base = config.public.baseURL?.replace(/\/$/, "") ?? "";
+
+useSchemaOrg([
+  defineBreadcrumb({
+    itemListElement: [
+      { name: "Home", item: `${base}/` },
+      { name: "Blog", item: `${base}/blog` },
+    ],
+  }),
+]);
 
 defineOgImage("MyOg", {
   headline: config.public.ownerName,

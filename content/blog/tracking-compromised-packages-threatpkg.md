@@ -3,6 +3,7 @@ title: Tracking Compromised Packages Across 9 Ecosystems with ThreatPkg
 description: ThreatPkg is a free, public dashboard for tracking compromised open-source packages and supply-chain incidents across 9 ecosystems — no sign-up, no paywalls.
 path: /blog/tracking-compromised-packages-threatpkg
 published: 2026-06-14T12:00:00.000Z
+category: engineering
 cover: /blog/tracking-compromised-packages-threatpkg.png
 thumbnail: /blog/thumbnails/tracking-compromised-packages-threatpkg.png
 ---
