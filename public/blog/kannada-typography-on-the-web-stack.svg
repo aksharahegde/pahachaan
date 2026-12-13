@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker>
+  </defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <g font-family="Inter, system-ui, sans-serif" fill="#111">
+    <text x="60" y="62" font-size="26" font-weight="600">September: Noto listed second</text>
+    <text x="60" y="92" font-size="17" fill="#666">CSS stack as written, then as @nuxt/fonts rewrote it</text>
+
+    <rect x="60" y="112" width="1080" height="54" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="84" y="146" font-size="18" font-family="ui-monospace, Menlo, monospace">"Libre Baskerville", "Noto Serif Kannada", ui-serif, Georgia, serif</text>
+
+    <line x1="600" y1="170" x2="600" y2="196" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+
+    <rect x="60" y="202" width="250" height="84" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="80" y="236" font-size="18" font-weight="600">Libre Baskerville</text>
+    <text x="80" y="262" font-size="15" fill="#666">web font, Latin only</text>
+
+    <rect x="330" y="202" width="400" height="84" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <text x="350" y="236" font-size="18" font-weight="600">"Libre Baskerville Fallback: Noto…"</text>
+    <text x="350" y="262" font-size="15" fill="#666">generated alias, local() only, inserted here</text>
+
+    <rect x="750" y="202" width="390" height="84" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="770" y="236" font-size="18" font-weight="600">Noto Serif Kannada</text>
+    <text x="770" y="262" font-size="15" fill="#666">the web font, never reached</text>
+
+    <text x="60" y="318" font-size="16" fill="#111">Kannada text matched the alias first, so it was drawn by whatever the reader had installed locally.</text>
+
+    <line x1="60" y1="346" x2="1140" y2="346" stroke="#e5e5e5" stroke-width="1.5"/>
+
+    <text x="60" y="394" font-size="26" font-weight="600">November: Tiro first, no fallbacks</text>
+    <text x="60" y="424" font-size="17" fill="#666">fallbacks: [] means no aliases are generated for it</text>
+
+    <rect x="60" y="444" width="1080" height="54" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="84" y="478" font-size="18" font-family="ui-monospace, Menlo, monospace">"Tiro Kannada", "Libre Baskerville", ui-serif, Georgia, serif</text>
+
+    <rect x="60" y="522" width="520" height="84" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <text x="80" y="556" font-size="18" font-weight="600">Tiro Kannada (kannada subset)</text>
+    <text x="80" y="582" font-size="15" fill="#666">unicode-range U+0C80–0CF3, ZWNJ/ZWJ, ₹, ◌ …</text>
+
+    <line x1="584" y1="564" x2="616" y2="564" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+    <text x="598" y="548" font-size="13" fill="#666" text-anchor="middle">rest</text>
+
+    <rect x="620" y="522" width="520" height="84" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="640" y="556" font-size="18" font-weight="600">Libre Baskerville</text>
+    <text x="640" y="582" font-size="15" fill="#666">everything else: Latin, ASCII digits, punctuation</text>
+  </g>
+</svg>
