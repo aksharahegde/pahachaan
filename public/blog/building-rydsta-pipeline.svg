@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1060" width="760" height="1060" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2B2622"/>
+    </marker>
+    <style>
+      .t{font-size:15px;font-weight:600;fill:#2B2622}
+      .s{font-size:12px;fill:#6F6359}
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+      .l{font-size:12px;font-weight:600;letter-spacing:.08em;fill:#6F6359}
+      .y{font-size:12px;font-weight:600;fill:#3F7F7A}
+      .n{font-size:12px;font-weight:600;fill:#C0643A}
+      .e{fill:none;stroke:#2B2622;stroke-width:1.5}
+      .w{fill:#E4EFEC;stroke:#3F7F7A;stroke-width:1.5}
+      .p{fill:#F6E5D8;stroke:#C0643A;stroke-width:1.5}
+      .d{fill:#FFFFFF;stroke:#2B2622;stroke-width:1.5}
+      .o{fill:#FFFFFF;stroke:#2B2622;stroke-width:1.5}
+    </style>
+  </defs>
+
+  <rect width="760" height="1060" fill="#FBF7F1"/>
+
+  <!-- browser boundary -->
+  <rect x="20" y="40" width="720" height="980" rx="16" fill="none" stroke="#2B2622" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <rect x="40" y="30" width="262" height="20" fill="#FBF7F1"/>
+  <text x="50" y="45" class="l">YOUR BROWSER TAB · NO UPLOADS</text>
+
+  <!-- lanes -->
+  <text x="210" y="84" text-anchor="middle" class="l" fill="#3F7F7A">WEB WORKERS</text>
+  <text x="560" y="84" text-anchor="middle" class="l">MAIN THREAD</text>
+  <line x1="390" y1="70" x2="390" y2="890" stroke="#CDBFAE" stroke-width="1" stroke-dasharray="3 5"/>
+
+  <!-- N1 drop -->
+  <rect x="420" y="110" width="280" height="56" rx="10" class="p"/>
+  <text x="560" y="134" text-anchor="middle" class="t">Drop your export</text>
+  <text x="560" y="153" text-anchor="middle" class="s m">.zip · .csv · .xlsx</text>
+
+  <!-- N2 unzip -->
+  <path d="M560 166 V183 H210 V198" class="e" marker-end="url(#a)"/>
+  <rect x="70" y="200" width="280" height="56" rx="10" class="w"/>
+  <text x="210" y="224" text-anchor="middle" class="t m">unzip.worker</text>
+  <text x="210" y="243" text-anchor="middle" class="s">fflate · 200 MB cap · 100:1 guard</text>
+
+  <!-- N3 parse -->
+  <path d="M210 256 V288" class="e" marker-end="url(#a)"/>
+  <rect x="70" y="290" width="280" height="56" rx="10" class="w"/>
+  <text x="210" y="314" text-anchor="middle" class="t m">parse-csv / parse-xlsx</text>
+  <text x="210" y="333" text-anchor="middle" class="s">PapaParse · SheetJS</text>
+
+  <!-- N4 fingerprint -->
+  <path d="M210 346 V358" class="e" marker-end="url(#a)"/>
+  <polygon points="210,360 330,410 210,460 90,410" class="d"/>
+  <text x="210" y="406" text-anchor="middle" class="t" font-size="14">Provider</text>
+  <text x="210" y="424" text-anchor="middle" class="t" font-size="14">fingerprint?</text>
+
+  <!-- yes: known map -->
+  <path d="M330 410 H418" class="e" marker-end="url(#a)"/>
+  <text x="372" y="402" text-anchor="middle" class="y">yes</text>
+  <rect x="420" y="382" width="280" height="56" rx="10" class="p"/>
+  <text x="560" y="406" text-anchor="middle" class="t">Known column map</text>
+  <text x="560" y="425" text-anchor="middle" class="s">Uber only</text>
+  <path d="M700 410 H720 V760 H702" class="e" marker-end="url(#a)"/>
+
+  <!-- no: synonym heuristic -->
+  <path d="M210 460 V498" class="e" marker-end="url(#a)"/>
+  <text x="222" y="484" class="n">no</text>
+  <rect x="70" y="500" width="280" height="56" rx="10" class="w"/>
+  <text x="210" y="524" text-anchor="middle" class="t">Synonym heuristic</text>
+  <text x="210" y="543" text-anchor="middle" class="s">exact 1.0 · substring 0.85</text>
+
+  <!-- N6 confidence -->
+  <path d="M210 556 V588" class="e" marker-end="url(#a)"/>
+  <polygon points="210,590 330,640 210,690 90,640" class="d"/>
+  <text x="210" y="636" text-anchor="middle" class="t" font-size="14">Confidence</text>
+  <text x="210" y="654" text-anchor="middle" class="t" font-size="14">≥ 0.85?</text>
+
+  <!-- no: manual mapping -->
+  <path d="M330 640 H418" class="e" marker-end="url(#a)"/>
+  <text x="372" y="632" text-anchor="middle" class="n">no</text>
+  <rect x="420" y="612" width="280" height="56" rx="10" class="p"/>
+  <text x="560" y="636" text-anchor="middle" class="t">Manual column mapping</text>
+  <text x="560" y="655" text-anchor="middle" class="s">ask instead of guessing wrong</text>
+
+  <!-- yes: normalize -->
+  <path d="M210 690 V760 H418" class="e" marker-end="url(#a)"/>
+  <text x="222" y="728" class="y">yes</text>
+  <path d="M560 668 V730" class="e" marker-end="url(#a)"/>
+  <rect x="420" y="732" width="280" height="56" rx="10" class="p"/>
+  <text x="560" y="756" text-anchor="middle" class="t">Normalize to Trip</text>
+  <text x="560" y="775" text-anchor="middle" class="s">miles → km, one canonical shape</text>
+
+  <!-- dedupe -->
+  <path d="M560 788 V820" class="e" marker-end="url(#a)"/>
+  <rect x="420" y="822" width="280" height="56" rx="10" class="p"/>
+  <text x="560" y="846" text-anchor="middle" class="t">Dedupe, keep in memory</text>
+  <text x="560" y="865" text-anchor="middle" class="s m">startedAt | pickup | fare</text>
+
+  <!-- outputs -->
+  <path d="M560 878 V904 H150 M380 904 V926 M150 904 V926 M610 904 V926" class="e"/>
+  <path d="M150 920 V928" class="e" marker-end="url(#a)"/>
+  <path d="M380 920 V928" class="e" marker-end="url(#a)"/>
+  <path d="M610 920 V928" class="e" marker-end="url(#a)"/>
+  <path d="M560 904 H610" class="e"/>
+
+  <rect x="45" y="930" width="210" height="60" rx="10" class="o"/>
+  <text x="150" y="956" text-anchor="middle" class="t">Stats &amp; archetype</text>
+  <text x="150" y="975" text-anchor="middle" class="s">totals · heatmap · 3 labels</text>
+
+  <rect x="275" y="930" width="210" height="60" rx="10" class="o"/>
+  <text x="380" y="956" text-anchor="middle" class="t">Map playback</text>
+  <text x="380" y="975" text-anchor="middle" class="s">MapLibre · OpenFreeMap</text>
+
+  <rect x="505" y="930" width="210" height="60" rx="10" class="o"/>
+  <text x="610" y="956" text-anchor="middle" class="t">PNG card</text>
+  <text x="610" y="975" text-anchor="middle" class="s">SVG arcs, max 80</text>
+
+  <text x="380" y="1045" text-anchor="middle" class="s">Close the tab and every trip is gone.</text>
+</svg>
