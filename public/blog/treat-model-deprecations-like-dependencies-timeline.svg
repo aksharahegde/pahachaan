@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">2026 in deprecations (Anthropic-operated platforms)</text>
+<line x1="120" y1="140" x2="1080" y2="140" stroke="#ccc" stroke-width="2"/>
+<line x1="140" y1="134" x2="140" y2="146" stroke="#bbb" stroke-width="2"/>
+<text x="140" y="120" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">May</text>
+<line x1="255" y1="134" x2="255" y2="146" stroke="#bbb" stroke-width="2"/>
+<text x="255" y="120" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">Jun</text>
+<line x1="370" y1="134" x2="370" y2="146" stroke="#bbb" stroke-width="2"/>
+<text x="370" y="120" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">Jul</text>
+<line x1="485" y1="134" x2="485" y2="146" stroke="#bbb" stroke-width="2"/>
+<text x="485" y="120" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">Aug</text>
+<line x1="600" y1="134" x2="600" y2="146" stroke="#bbb" stroke-width="2"/>
+<text x="600" y="120" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">Sep</text>
+<line x1="715" y1="134" x2="715" y2="146" stroke="#bbb" stroke-width="2"/>
+<text x="715" y="120" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">Oct</text>
+<line x1="830" y1="134" x2="830" y2="146" stroke="#bbb" stroke-width="2"/>
+<text x="830" y="120" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">Nov</text>
+<line x1="945" y1="134" x2="945" y2="146" stroke="#bbb" stroke-width="2"/>
+<text x="945" y="120" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">Dec</text>
+<line x1="1060" y1="134" x2="1060" y2="146" stroke="#bbb" stroke-width="2"/>
+<text x="1060" y="120" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">Jan '27</text>
+<text x="60" y="186" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Fast mode on Opus 4.7</text>
+<rect x="120" y="200" width="227.0" height="22" rx="11" fill="#e5e5e5"/>
+<rect x="347.0" y="200" width="111.16666666666669" height="22" rx="11" fill="#f6c98a"/>
+<circle cx="347.0" cy="211" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="347.0" y="250" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#555" text-anchor="middle" xml:space="preserve">deprecated Jun 25</text>
+<circle cx="458.1666666666667" cy="211" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="458.1666666666667" y="250" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#555" text-anchor="start" xml:space="preserve">removed Jul 24</text>
+<text x="60" y="286" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Fast mode on Opus 4.8</text>
+<rect x="232.0" y="300" width="594.1666666666666" height="22" rx="11" fill="#e5e5e5"/>
+<rect x="826.1666666666666" y="300" width="115.0" height="22" rx="11" fill="#f19a2b"/>
+<circle cx="232.0" cy="311" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="232.0" y="350" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#555" text-anchor="start" xml:space="preserve">ships late May</text>
+<circle cx="826.1666666666666" cy="311" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="826.1666666666666" y="350" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#555" text-anchor="end" xml:space="preserve">deprecated Oct 30</text>
+<circle cx="941.1666666666666" cy="311" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="941.1666666666666" y="350" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#555" text-anchor="start" xml:space="preserve">removed Nov 30</text>
+<text x="60" y="386" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Claude Sonnet 4.5</text>
+<rect x="120" y="400" width="591.1666666666666" height="22" rx="11" fill="#e5e5e5"/>
+<rect x="711.1666666666666" y="400" width="230.0" height="22" rx="11" fill="#f6c98a"/>
+<circle cx="711.1666666666666" cy="411" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="711.1666666666666" y="450" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#555" text-anchor="middle" xml:space="preserve">deprecated Sep 30</text>
+<circle cx="941.1666666666666" cy="411" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="941.1666666666666" y="450" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#555" text-anchor="start" xml:space="preserve">retired Nov 30</text>
+<text x="60" y="486" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Claude Opus 4.5</text>
+<rect x="120" y="500" width="794.3333333333334" height="22" rx="11" fill="#e5e5e5"/>
+<rect x="914.3333333333334" y="500" width="223.56989247311833" height="22" rx="11" fill="#f6c98a"/>
+<circle cx="914.3333333333334" cy="511" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="914.3333333333334" y="550" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#555" text-anchor="middle" xml:space="preserve">deprecated Nov 23</text>
+<circle cx="1137.9032258064517" cy="511" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="1137.9032258064517" y="550" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#555" text-anchor="end" xml:space="preserve">retires Jan 22</text>
+<rect x="60" y="590" width="16" height="10" rx="5" fill="#e5e5e5"/>
+<text x="84" y="600" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">active</text>
+<rect x="150" y="590" width="16" height="10" rx="5" fill="#f6c98a"/>
+<text x="174" y="600" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">deprecated</text>
+<text x="1140" y="600" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#999" text-anchor="end" xml:space="preserve">Sources: Claude model deprecations page, Claude Code fast mode docs</text>
+</svg>

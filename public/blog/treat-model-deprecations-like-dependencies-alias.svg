@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">One alias, three models (opus on the Anthropic API)</text>
+<rect x="60" y="150" width="300" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="210.0" y="178.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Claude Code v2.1.154</text>
+<text x="210.0" y="202.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">opus → Opus 4.8</text>
+<text x="210.0" y="222.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">model released late May</text>
+<rect x="450" y="150" width="300" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600.0" y="178.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">v2.1.219</text>
+<text x="600.0" y="202.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">opus → Opus 5</text>
+<text x="600.0" y="222.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">model released week of Jul 20</text>
+<rect x="840" y="150" width="300" height="100" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="990.0" y="178.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">v2.1.280</text>
+<text x="990.0" y="202.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">opus → Opus 5.5</text>
+<text x="990.0" y="222.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">model released Sep 22</text>
+<line x1="360" y1="200" x2="450" y2="200" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="750" y1="200" x2="840" y2="200" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="60" y="310" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Floating: like "^1.0" in package.json</text>
+<text x="60" y="338" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">You get each upgrade the day you update Claude Code, with its behavior, price and defaults.</text>
+<rect x="60" y="390" width="1080" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="90" y="430" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Pinned:</text>
+<text x="180" y="430" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">ANTHROPIC_DEFAULT_OPUS_MODEL='claude-opus-5-5'</text>
+<text x="90" y="470" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">Stays on Opus 5.5 until you change it, or until its retirement date (not sooner than Sep 22, 2027).</text>
+<text x="60" y="600" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#999" text-anchor="start" xml:space="preserve">Source: Claude Code model-config docs, alias version history</text>
+</svg>
