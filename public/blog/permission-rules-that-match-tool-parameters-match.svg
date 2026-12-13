@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">One rule, four Agent calls</text>
+<rect x="60" y="250" width="300" height="120" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="210.0" y="299.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Agent(model:opus)</text>
+<text x="210.0" y="323.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">deny rule</text>
+<line x1="360" y1="310" x2="470" y2="155" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="480" y="110" width="380" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="670.0" y="155.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">{ "model": "opus" }</text>
+<text x="890" y="152" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#f19a2b" text-anchor="start" xml:space="preserve">matches</text>
+<text x="890" y="178" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">exact value</text>
+<line x1="360" y1="310" x2="470" y2="275" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="480" y="230" width="380" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="670.0" y="275.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">{ "model": "claude-opus-5-5" }</text>
+<text x="890" y="272" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="start" xml:space="preserve">no match</text>
+<text x="890" y="298" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">compared literally, no alias resolution</text>
+<line x1="360" y1="310" x2="470" y2="395" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="480" y="350" width="380" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="670.0" y="395.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">{ "model": "sonnet" }</text>
+<text x="890" y="392" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="start" xml:space="preserve">no match</text>
+<text x="890" y="418" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">different value</text>
+<line x1="360" y1="310" x2="470" y2="515" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="480" y="470" width="380" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="670.0" y="515.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">{ }  (model omitted)</text>
+<text x="890" y="512" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="start" xml:space="preserve">no match</text>
+<text x="890" y="538" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">omitted fields never match</text>
+<text x="60" y="610" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#555" text-anchor="start" xml:space="preserve">Use Agent(model:*opus*) to catch full model IDs too. It is still a string match.</text>
+</svg>
