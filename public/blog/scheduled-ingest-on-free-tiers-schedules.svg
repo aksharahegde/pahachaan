@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <g font-family="Inter, system-ui, sans-serif" fill="#111">
+    <text x="40" y="52" font-size="24" font-weight="600">Same runSyncAll(), two schedules</text>
+    <text x="40" y="80" font-size="16" fill="#666">One day, 00:00 to 24:00 UTC. Each run takes at most the 40 newest MAL-* IDs per ecosystem.</text>
+
+    <!-- local -->
+    <rect x="40" y="104" width="1120" height="170" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="64" y="138" font-size="18" font-weight="600">Local / long-running server</text>
+    <text x="64" y="162" font-size="14" fill="#666">Nitro scheduledTasks: '*/30 * * * *' runs sync-all</text>
+    <line x1="64" y1="220" x2="1136" y2="220" stroke="#999" stroke-width="2"/>
+    <g fill="#111">
+      <rect x="63" y="200" width="3" height="40"/><rect x="85" y="200" width="3" height="40"/><rect x="108" y="200" width="3" height="40"/><rect x="130" y="200" width="3" height="40"/><rect x="152" y="200" width="3" height="40"/><rect x="175" y="200" width="3" height="40"/><rect x="197" y="200" width="3" height="40"/><rect x="219" y="200" width="3" height="40"/><rect x="242" y="200" width="3" height="40"/><rect x="264" y="200" width="3" height="40"/><rect x="286" y="200" width="3" height="40"/><rect x="309" y="200" width="3" height="40"/><rect x="331" y="200" width="3" height="40"/><rect x="353" y="200" width="3" height="40"/><rect x="376" y="200" width="3" height="40"/><rect x="398" y="200" width="3" height="40"/><rect x="420" y="200" width="3" height="40"/><rect x="443" y="200" width="3" height="40"/><rect x="465" y="200" width="3" height="40"/><rect x="487" y="200" width="3" height="40"/><rect x="510" y="200" width="3" height="40"/><rect x="532" y="200" width="3" height="40"/><rect x="554" y="200" width="3" height="40"/><rect x="577" y="200" width="3" height="40"/><rect x="599" y="200" width="3" height="40"/><rect x="621" y="200" width="3" height="40"/><rect x="644" y="200" width="3" height="40"/><rect x="666" y="200" width="3" height="40"/><rect x="688" y="200" width="3" height="40"/><rect x="711" y="200" width="3" height="40"/><rect x="733" y="200" width="3" height="40"/><rect x="755" y="200" width="3" height="40"/><rect x="778" y="200" width="3" height="40"/><rect x="800" y="200" width="3" height="40"/><rect x="822" y="200" width="3" height="40"/><rect x="845" y="200" width="3" height="40"/><rect x="867" y="200" width="3" height="40"/><rect x="889" y="200" width="3" height="40"/><rect x="912" y="200" width="3" height="40"/><rect x="934" y="200" width="3" height="40"/><rect x="956" y="200" width="3" height="40"/><rect x="979" y="200" width="3" height="40"/><rect x="1001" y="200" width="3" height="40"/><rect x="1023" y="200" width="3" height="40"/><rect x="1046" y="200" width="3" height="40"/><rect x="1068" y="200" width="3" height="40"/><rect x="1090" y="200" width="3" height="40"/><rect x="1113" y="200" width="3" height="40"/>
+    </g>
+    <text x="64" y="262" font-size="14" fill="#666">48 runs a day, up to 48 × 40 npm IDs</text>
+
+    <!-- vercel -->
+    <rect x="40" y="294" width="1120" height="170" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="64" y="328" font-size="18" font-weight="600">Vercel Hobby</text>
+    <text x="64" y="352" font-size="14" fill="#666">vercel.json cron '0 6 * * *' calls GET /api/cron/sync, maxDuration 300s</text>
+    <line x1="64" y1="410" x2="1136" y2="410" stroke="#999" stroke-width="2"/>
+    <rect x="332" y="392" width="44" height="36" rx="6" fill="#f19a2b" opacity="0.25"/>
+    <rect x="331" y="390" width="3" height="40" fill="#f19a2b"/>
+    <text x="300" y="452" font-size="14" fill="#666">06:00, fires anywhere in 06:00 to 06:59</text>
+    <text x="760" y="452" font-size="14" fill="#666">1 run a day, up to 40 npm IDs</text>
+    <g font-size="12" fill="#999">
+      <text x="58" y="382">00</text><text x="320" y="382">06</text><text x="590" y="382">12</text><text x="858" y="382">18</text><text x="1124" y="382">24</text>
+    </g>
+
+    <!-- evidence -->
+    <rect x="40" y="484" width="1120" height="126" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <text x="64" y="518" font-size="18" font-weight="600">What 40 a day misses</text>
+    <text x="64" y="546" font-size="15" fill="#333">OSV's npm modified_id.csv, Nov 13 to Dec 13, 2026: 15 of 31 UTC days had more than 40 MAL-* rows.</text>
+    <text x="64" y="572" font-size="15" fill="#333">Busiest day: 1,181. These are modifications, not all new reports, but the cap applies to both.</text>
+    <text x="64" y="596" font-size="13" fill="#999">Counted from the public CSV on Dec 14, 2026.</text>
+  </g>
+</svg>
