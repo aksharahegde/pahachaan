@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">What a provenance attestation covers</text>
+<rect x="60" y="250" width="180" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="150.0" y="289.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">repo access</text>
+<text x="150.0" y="313.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">who can push</text>
+<rect x="290" y="250" width="180" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="380.0" y="289.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">commit</text>
+<text x="380.0" y="313.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">what the code does</text>
+<rect x="520" y="250" width="180" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="610.0" y="289.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">workflow run</text>
+<text x="610.0" y="313.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">release.yaml</text>
+<rect x="750" y="250" width="180" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="840.0" y="289.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">tarball</text>
+<text x="840.0" y="313.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">sha512 digest</text>
+<rect x="980" y="250" width="180" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1070.0" y="289.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">install</text>
+<text x="1070.0" y="313.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">your machine</text>
+<line x1="240" y1="300" x2="290" y2="300" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="470" y1="300" x2="520" y2="300" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="700" y1="300" x2="750" y2="300" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="930" y1="300" x2="980" y2="300" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="275" y="210" width="680" height="180" rx="18" fill="none" stroke="#f19a2b" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="615" y="195" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="middle" xml:space="preserve">provenance: this tarball came from this commit via this workflow</text>
+<text x="60" y="440" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Not covered:</text>
+<text x="60" y="470" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">who pushed the commit, whether anyone reviewed it, whether the code is malicious,</text>
+<text x="60" y="495" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">and whether the workflow itself was running attacker code.</text>
+<text x="60" y="560" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">ChainDrop (keyv@6.0.0): malicious commit pushed to the real repo, built by the real release workflow.</text>
+<text x="60" y="585" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">Every claim in the attestation was true.</text>
+</svg>
