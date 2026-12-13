@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">My /mcp server against 2026-07-28</text>
+<circle cx="95" cy="124" r="8" fill="#3a9a5b"/>
+<rect x="120" y="95" width="980" height="58" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="610.0" y="124.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">initialize from legacy clients   ·   still answered</text>
+<circle cx="95" cy="192" r="8" fill="#f19a2b"/>
+<rect x="120" y="163" width="980" height="58" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="610.0" y="192.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Modern tools/call   ·   runs, but by accident</text>
+<circle cx="95" cy="260" r="8" fill="#f19a2b"/>
+<rect x="120" y="231" width="980" height="58" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="610.0" y="260.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">server/discover   ·   falls through to method not found</text>
+<circle cx="95" cy="328" r="8" fill="#f19a2b"/>
+<rect x="120" y="299" width="980" height="58" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="610.0" y="328.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">MCP-Protocol-Version, Mcp-Method, Mcp-Name   ·   never checked</text>
+<circle cx="95" cy="396" r="8" fill="#f19a2b"/>
+<rect x="120" y="367" width="980" height="58" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="610.0" y="396.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">ttlMs / cacheScope on tools/list   ·   missing</text>
+<circle cx="95" cy="464" r="8" fill="#f19a2b"/>
+<rect x="120" y="435" width="980" height="58" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="610.0" y="464.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">GET /mcp   ·   returns JSON; modern-only should be 405</text>
+<circle cx="95" cy="532" r="8" fill="#f19a2b"/>
+<rect x="120" y="503" width="980" height="58" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="610.0" y="532.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Origin validation   ·   missing (a MUST in both eras)</text>
+</svg>
