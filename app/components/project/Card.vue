@@ -5,7 +5,7 @@
     :data-testid="`${testDomain}-row-${rowId}`"
     target="_blank"
     external
-    class="group grid gap-3 border-t border-zinc-200 py-3 text-[12px] transition hover:bg-white/40 dark:border-zinc-800 dark:hover:bg-white/5 md:grid-cols-[minmax(0,1fr)_24px] md:items-center"
+    class="group grid gap-3 border-t border-zinc-200 py-2.5 text-[13px] transition-colors duration-200 hover:bg-zinc-50 dark:border-zinc-800 dark:hover:bg-white/[0.03] md:grid-cols-[minmax(0,1fr)_24px] md:items-center"
   >
     <div class="flex min-w-0 items-center gap-3">
       <UAvatar
@@ -17,7 +17,7 @@
         size="sm"
       />
       <div class="min-w-0">
-        <h3 class="flex min-w-0 items-center gap-2 font-semibold text-zinc-950 dark:text-zinc-50">
+        <h3 class="flex min-w-0 items-center gap-2 text-sm font-semibold text-zinc-950 dark:text-zinc-50">
           <span class="size-1.5 shrink-0 rounded-full" :class="statusDotClass(project.status)" />
           <span class="truncate">{{ project.heading }}</span>
         </h3>

@@ -5,7 +5,7 @@
     :data-testid="`${testDomain}-row-${rowId}`"
     target="_blank"
     external
-    class="group grid gap-3 border-t border-zinc-200 py-3 text-[12px] transition hover:bg-white/40 dark:border-zinc-800 dark:hover:bg-white/5 md:grid-cols-[minmax(0,1fr)_24px] md:items-center"
+    class="group grid gap-3 border-t border-zinc-200 py-2.5 text-[13px] transition-colors duration-200 hover:bg-zinc-50 dark:border-zinc-800 dark:hover:bg-white/[0.03] md:grid-cols-[minmax(0,1fr)_24px] md:items-center"
   >
     <div class="flex min-w-0 items-center gap-3">
       <UAvatar
@@ -23,7 +23,7 @@
         <UIcon :name="certification.icon" class="size-4 text-zinc-700 dark:text-zinc-300" />
       </div>
       <div class="min-w-0">
-        <h3 class="truncate font-semibold text-zinc-950 dark:text-zinc-50">
+        <h3 class="truncate text-sm font-semibold text-zinc-950 dark:text-zinc-50">
           {{ certification.heading }}
         </h3>
         <p class="line-clamp-1 text-zinc-500 dark:text-zinc-400">
