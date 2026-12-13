@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">How Ollama picks an engine (since v0.40.0)</text>
+<rect x="60" y="270" width="220" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="170.0" y="304.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">ollama run</text>
+<text x="170.0" y="328.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">&lt;model&gt;</text>
+<rect x="360" y="260" width="260" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="490.0" y="293.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">model format?</text>
+<text x="490.0" y="317.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">server/images.go: IsMLX()</text>
+<text x="490.0" y="337.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">format == "safetensors"</text>
+<line x1="280" y1="315" x2="358" y2="315" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="720" y="130" width="420" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="930.0" y="163.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">MLX runner</text>
+<text x="930.0" y="187.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">mlxrunner.NewClient(...)</text>
+<text x="930.0" y="207.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">/api/ps runner: "mlx"</text>
+<rect x="720" y="390" width="420" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="930.0" y="423.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">llama-server subprocess</text>
+<text x="930.0" y="447.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">"All GGUF models are served via</text>
+<text x="930.0" y="467.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">the upstream llama-server"  · runner: "llamacpp"</text>
+<line x1="620" y1="290" x2="718" y2="190" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="700" y="272" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">safetensors</text>
+<line x1="620" y1="340" x2="718" y2="445" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="700" y="372" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">GGUF</text>
+<text x="60" y="590" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">Read from ollama/ollama: server/sched.go, server/images.go, llm/server.go, manifest/manifest.go.</text>
+</svg>
