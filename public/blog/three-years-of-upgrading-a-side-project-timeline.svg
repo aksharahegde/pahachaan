@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="62" font-size="26" font-weight="600" fill="#111">easynpm, July 2023 to December 2026</text>
+  <line x1="80" y1="330" x2="1130" y2="330" stroke="#999" stroke-width="2"/>
+  <rect x="420" y="318" width="330" height="24" rx="6" fill="#ecebe8"/>
+  <text x="585" y="372" font-size="15" fill="#555" text-anchor="middle">no commits for 25 months</text>
+  <g font-size="14" fill="#555" text-anchor="middle">
+    <text x="100" y="360">2023</text><text x="380" y="360">2024</text><text x="790" y="360">2026</text>
+  </g>
+  <circle cx="110" cy="330" r="9" fill="#111"/>
+  <rect x="60" y="120" width="210" height="150" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="80" y="155" font-size="17" font-weight="600" fill="#111">Jul 2023: built</text>
+  <text x="80" y="183" font-size="14" fill="#333">Kit 1, Svelte 4</text>
+  <text x="80" y="206" font-size="14" fill="#333">Vite 4, Tailwind 3</text>
+  <text x="80" y="229" font-size="14" fill="#333">ESLint 8</text>
+  <line x1="110" y1="270" x2="110" y2="321" stroke="#999" stroke-width="1.5"/>
+  <circle cx="330" cy="330" r="7" fill="#999"/><circle cx="380" cy="330" r="7" fill="#999"/>
+  <rect x="250" y="420" width="230" height="130" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="270" y="455" font-size="17" font-weight="600" fill="#111">Jan + Apr 2024</text>
+  <text x="270" y="483" font-size="14" fill="#333">lockfile-only upgrades,</text>
+  <text x="270" y="506" font-size="14" fill="#333">no range changed</text>
+  <line x1="355" y1="420" x2="355" y2="339" stroke="#999" stroke-width="1.5"/>
+  <circle cx="790" cy="330" r="9" fill="#111"/>
+  <rect x="560" y="120" width="290" height="150" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="580" y="155" font-size="17" font-weight="600" fill="#111">May 2026: Kit 2</text>
+  <text x="580" y="183" font-size="14" fill="#333">Vite 5, ESLint 9 flat config</text>
+  <text x="580" y="206" font-size="14" fill="#333">stays on Svelte 4</text>
+  <text x="580" y="229" font-size="14" fill="#333">Node 18 → 20 → 22 in 8 min</text>
+  <line x1="790" y1="270" x2="790" y2="321" stroke="#999" stroke-width="1.5"/>
+  <circle cx="1000" cy="330" r="11" fill="#f19a2b"/>
+  <rect x="820" y="420" width="320" height="150" rx="14" fill="#fdf1e0" stroke="#f19a2b" stroke-width="1.5"/>
+  <text x="840" y="455" font-size="17" font-weight="600" fill="#111">Oct 2026: 2.0.0</text>
+  <text x="840" y="483" font-size="14" fill="#333">Svelte 5, Kit 3, Vite 8,</text>
+  <text x="840" y="506" font-size="14" fill="#333">Tailwind 4, Flowbite 4, TS 6</text>
+  <text x="840" y="529" font-size="14" fill="#333">one commit, 37 files</text>
+  <line x1="1000" y1="420" x2="1000" y2="341" stroke="#999" stroke-width="1.5"/>
+  <circle cx="1100" cy="330" r="7" fill="#999"/>
+  <rect x="930" y="120" width="210" height="150" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="950" y="155" font-size="17" font-weight="600" fill="#111">Dec 2026: 2.0.1</text>
+  <text x="950" y="183" font-size="14" fill="#333">in-range refresh,</text>
+  <text x="950" y="206" font-size="14" fill="#333">Flowbite 5, TS held at 6,</text>
+  <text x="950" y="229" font-size="14" fill="#333">prettier plugin pinned</text>
+  <line x1="1100" y1="270" x2="1100" y2="321" stroke="#999" stroke-width="1.5"/>
+</svg>
