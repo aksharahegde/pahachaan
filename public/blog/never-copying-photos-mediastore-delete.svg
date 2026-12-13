@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#999"/>
+    </marker>
+    <style>
+      .t{font-size:19px;font-weight:600;fill:#111}
+      .m{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:15px;fill:#111}
+      .s{font-size:14px;fill:#666}
+      .l{font-size:13px;font-weight:600;letter-spacing:.08em;fill:#666}
+      .box{fill:#fff;stroke:#e5e5e5;stroke-width:1.5}
+      .e{fill:none;stroke:#999;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+
+  <rect x="40" y="250" width="200" height="110" rx="14" class="box"/>
+  <text x="140" y="292" class="t" text-anchor="middle">User taps delete</text>
+  <text x="140" y="320" class="s" text-anchor="middle">optional in-app confirm</text>
+  <text x="140" y="342" class="m" text-anchor="middle">requestDelete(uris)</text>
+
+  <path d="M240 290 C 270 290, 270 120, 298 120" class="e" marker-end="url(#a)"/>
+  <path d="M240 305 H298" class="e" marker-end="url(#a)"/>
+  <path d="M240 320 C 270 320, 270 490, 298 490" class="e" marker-end="url(#a)"/>
+
+  <text x="300" y="58" class="l">ANDROID 11+</text>
+  <rect x="300" y="70" width="290" height="100" rx="14" class="box"/>
+  <text x="320" y="108" class="m">createDeleteRequest()</text>
+  <text x="320" y="136" class="s">returns NeedsConsent</text>
+
+  <text x="300" y="243" class="l">ANDROID 10</text>
+  <rect x="300" y="255" width="290" height="100" rx="14" class="box"/>
+  <text x="320" y="292" class="m">delete → catch</text>
+  <text x="320" y="316" class="m">RecoverableSecurityException</text>
+  <text x="320" y="340" class="s">NeedsConsent (Done if it was allowed)</text>
+
+  <text x="300" y="428" class="l">ANDROID 9 AND BELOW</text>
+  <rect x="300" y="440" width="290" height="100" rx="14" class="box"/>
+  <text x="320" y="478" class="m">resolver.delete()</text>
+  <text x="320" y="504" class="s" style="font-size:13px">WRITE_EXTERNAL_STORAGE, API ≤ 28</text>
+  <text x="320" y="526" class="s">returns Done</text>
+
+  <path d="M590 120 C 620 120, 620 200, 648 200" class="e" marker-end="url(#a)"/>
+  <path d="M590 305 C 620 305, 620 230, 648 230" class="e" marker-end="url(#a)"/>
+  <rect x="650" y="160" width="230" height="110" rx="14" class="box"/>
+  <text x="765" y="200" class="t" text-anchor="middle">System dialog</text>
+  <text x="765" y="226" class="s" text-anchor="middle">launched via IntentSender</text>
+  <text x="765" y="248" class="s" text-anchor="middle">the OS owns the decision</text>
+
+  <path d="M880 200 H938" class="e" marker-end="url(#a)"/>
+  <text x="890" y="190" class="s">OK</text>
+  <path d="M880 240 C 910 240, 910 120, 938 120" class="e" marker-end="url(#a)"/>
+  <text x="888" y="150" class="s">cancel</text>
+  <path d="M590 490 C 760 490, 900 400, 938 300" class="e" marker-end="url(#a)"/>
+
+  <rect x="940" y="70" width="220" height="80" rx="14" class="box"/>
+  <text x="1050" y="106" class="t" text-anchor="middle">Nothing changes</text>
+  <text x="1050" y="130" class="s" text-anchor="middle">file and Room row kept</text>
+
+  <rect x="940" y="180" width="220" height="130" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <text x="1050" y="220" class="m" text-anchor="middle">forgetMeta(ids)</text>
+  <text x="1050" y="248" class="s" text-anchor="middle">deletes photo_meta rows</text>
+  <text x="1050" y="272" class="s" text-anchor="middle">(not collection or</text>
+  <text x="1050" y="292" class="s" text-anchor="middle">tag cross-refs)</text>
+
+  <text x="40" y="600" class="s">Room is only touched after the system reports the file is gone.</text>
+</svg>

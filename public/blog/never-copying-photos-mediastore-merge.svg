@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#999"/>
+    </marker>
+    <style>
+      .t{font-size:20px;font-weight:600;fill:#111}
+      .m{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:16px;fill:#111}
+      .s{font-size:15px;fill:#666}
+      .l{font-size:13px;font-weight:600;letter-spacing:.08em;fill:#666}
+      .box{fill:#fff;stroke:#e5e5e5;stroke-width:1.5}
+      .e{fill:none;stroke:#999;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+
+  <!-- system side -->
+  <text x="40" y="70" class="l">OWNED BY THE SYSTEM</text>
+  <rect x="40" y="90" width="300" height="170" rx="14" class="box"/>
+  <text x="64" y="130" class="t">MediaStore</text>
+  <text x="64" y="160" class="s">every image on the device</text>
+  <text x="64" y="194" class="m">_ID · DISPLAY_NAME</text>
+  <text x="64" y="218" class="m">DATE_TAKEN · WIDTH …</text>
+  <text x="64" y="244" class="s">never copied, never written</text>
+
+  <path d="M340 175 H408" class="e" marker-end="url(#a)"/>
+  <rect x="410" y="110" width="300" height="130" rx="14" class="box"/>
+  <text x="430" y="146" class="m">ContentObserver</text>
+  <text x="430" y="172" class="s">fires on any library change</text>
+  <text x="430" y="204" class="m">mapLatest { queryImages() }</text>
+  <text x="430" y="226" class="s">full query, newest first</text>
+
+  <!-- app side -->
+  <text x="40" y="350" class="l">OWNED BY THE APP</text>
+  <rect x="40" y="370" width="300" height="190" rx="14" class="box"/>
+  <text x="64" y="410" class="t">Room · photo_meta</text>
+  <text x="64" y="440" class="m">mediaId (primary key)</text>
+  <text x="64" y="466" class="m">favorite · pinned</text>
+  <text x="64" y="490" class="m">archived · hidden</text>
+  <text x="64" y="514" class="m">title · note · viewedAt</text>
+  <text x="64" y="542" class="s">a row only after first edit</text>
+
+  <path d="M340 465 H408" class="e" marker-end="url(#a)"/>
+  <rect x="410" y="410" width="300" height="110" rx="14" class="box"/>
+  <text x="430" y="452" class="m">metaDao.observeAll()</text>
+  <text x="430" y="480" class="s">Flow of every metadata row</text>
+  <text x="430" y="502" class="s">associateBy { mediaId }</text>
+
+  <!-- merge -->
+  <path d="M710 175 C 760 175, 760 300, 798 300" class="e" marker-end="url(#a)"/>
+  <path d="M710 465 C 760 465, 760 350, 798 350" class="e" marker-end="url(#a)"/>
+  <rect x="800" y="240" width="360" height="170" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <text x="824" y="280" class="m">combine(photos, metas)</text>
+  <text x="824" y="314" class="s">for each live photo:</text>
+  <text x="824" y="342" class="m">byId[p.id] ?: PhotoMeta(p.id)</text>
+  <text x="824" y="374" class="s">no row = defaults</text>
+  <text x="824" y="396" class="s">rows with no photo are ignored</text>
+
+  <path d="M980 410 V466" class="e" marker-end="url(#a)"/>
+  <rect x="800" y="468" width="360" height="80" rx="14" class="box"/>
+  <text x="980" y="503" class="t" text-anchor="middle">WallCard list</text>
+  <text x="980" y="530" class="s" text-anchor="middle">wall · search · collections</text>
+</svg>
