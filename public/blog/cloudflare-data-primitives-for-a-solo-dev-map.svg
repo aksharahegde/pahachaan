@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">What you need, and which Cloudflare primitive holds it</text>
+<rect x="60" y="95" width="420" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="270.0" y="123.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Relational content, app data</text>
+<line x1="482" y1="123" x2="618" y2="123" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="620" y="95" width="300" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="770.0" y="123.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">D1</text>
+<rect x="60" y="167" width="420" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="270.0" y="195.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Cached API responses</text>
+<line x1="482" y1="195" x2="618" y2="195" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="620" y="167" width="300" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="770.0" y="195.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Workers KV (classic)</text>
+<text x="940" y="200" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">eventual, up to ~60 s</text>
+<rect x="60" y="239" width="420" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="270.0" y="267.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Small flags that rarely change</text>
+<line x1="482" y1="267" x2="618" y2="267" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="620" y="239" width="300" height="56" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="770.0" y="267.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">KV Instant</text>
+<text x="940" y="272" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">private beta, 1 MB, 1 write/s</text>
+<rect x="60" y="311" width="420" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="270.0" y="339.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Files and images</text>
+<line x1="482" y1="339" x2="618" y2="339" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="620" y="311" width="300" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="770.0" y="339.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">R2</text>
+<rect x="60" y="383" width="420" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="270.0" y="411.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">One job per message, retries</text>
+<line x1="482" y1="411" x2="618" y2="411" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="620" y="383" width="300" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="770.0" y="411.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Queues</text>
+<rect x="60" y="455" width="420" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="270.0" y="483.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Ordered event history, fan-out</text>
+<line x1="482" y1="483" x2="618" y2="483" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="620" y="455" width="300" height="56" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="770.0" y="483.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">K2</text>
+<text x="940" y="488" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">public beta, batch acks</text>
+<rect x="60" y="527" width="420" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="270.0" y="555.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">SQL over large event data</text>
+<line x1="482" y1="555" x2="618" y2="555" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="620" y="527" width="300" height="56" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="770.0" y="555.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Basin</text>
+<text x="940" y="560" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">GA, Iceberg on R2</text>
+<text x="60" y="622" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">Orange = announced in Birthday Week 2026. None of the three replaces D1, classic KV or R2.</text>
+</svg>
