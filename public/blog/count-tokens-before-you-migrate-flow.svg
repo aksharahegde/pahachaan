@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Measuring your own prompts</text>
+<rect x="60" y="200" width="230" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="175.0" y="233.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Real requests</text>
+<text x="175.0" y="257.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">50–100 from logs</text>
+<text x="175.0" y="277.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">sample_requests.jsonl</text>
+<rect x="380" y="110" width="260" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="510.0" y="144.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">count_tokens</text>
+<text x="510.0" y="168.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">model: claude-haiku-4-5</text>
+<rect x="380" y="310" width="260" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="510.0" y="344.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">count_tokens</text>
+<text x="510.0" y="368.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">model: claude-haiku-5-5</text>
+<line x1="290" y1="240" x2="380" y2="160" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="290" y1="270" x2="380" y2="350" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="730" y="200" width="200" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="830.0" y="244.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Per request</text>
+<text x="830.0" y="268.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">old, new, ratio</text>
+<line x1="640" y1="155" x2="730" y2="240" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="640" y1="355" x2="730" y2="270" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="1000" y="110" width="160" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1080.0" y="139.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Spread</text>
+<text x="1080.0" y="163.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">median, max</text>
+<rect x="1000" y="215" width="160" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1080.0" y="255.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Crossed 100K?</text>
+<rect x="1000" y="320" width="160" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1080.0" y="349.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">max_tokens</text>
+<text x="1080.0" y="373.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">re-derive</text>
+<line x1="930" y1="230" x2="1000" y2="150" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="930" y1="255" x2="1000" y2="255" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="930" y1="280" x2="1000" y2="360" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="60" y="470" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Free endpoint, separate rate limit. Counts input only, as an estimate.</text>
+<text x="60" y="500" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">Not supported: server tools, MCP connector, url/file image or document sources (send base64).</text>
+<text x="60" y="525" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">Output and thinking tokens need a small real trial and the usage field.</text>
+<text x="60" y="600" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#999" text-anchor="start" xml:space="preserve">Source: Claude token counting docs</text>
+</svg>
