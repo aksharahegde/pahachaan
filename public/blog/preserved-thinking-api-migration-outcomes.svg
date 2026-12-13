@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<g font-size="18" fill="#111">
+<rect x="60" y="250" width="300" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="210" y="298" text-anchor="middle">Request to Opus 5.5</text><text x="210" y="326" text-anchor="middle" font-size="15" fill="#666">a thinking block fails the</text><text x="210" y="346" text-anchor="middle" font-size="15" fill="#666">prefix check</text>
+<text x="470" y="125" font-size="15" fill="#666" font-family="ui-monospace, Menlo, monospace">"error"</text>
+<text x="470" y="288" font-size="15" fill="#666" font-family="ui-monospace, Menlo, monospace">"drop_block"</text>
+<text x="470" y="470" font-size="15" fill="#666" font-family="ui-monospace, Menlo, monospace">unset</text>
+<rect x="700" y="80" width="440" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="725" y="118">400: block is bound to a</text><text x="725" y="144">different conversation</text>
+<rect x="700" y="260" width="440" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="725" y="298">200, block dropped, not billed</text><text x="725" y="324" font-size="15" fill="#666">model answers without that reasoning</text>
+<rect x="700" y="410" width="440" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="725" y="452">either a 400 ...</text>
+<rect x="700" y="500" width="440" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/><text x="725" y="538">... or 200, stale block reaches the model</text><text x="725" y="564" font-size="15" fill="#666">billed, logged in input_transformations</text>
+</g>
+<g stroke="#999" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M360 290 L696 125"/><path d="M360 310 L696 305"/><path d="M360 330 L696 445"/><path d="M360 345 L696 545"/>
+</g>
+<text x="60" y="610" font-size="15" fill="#666">prefix_mismatch_behavior needs the thinking-binding-controls-2026-08-01 beta header.</text>
+</svg>
