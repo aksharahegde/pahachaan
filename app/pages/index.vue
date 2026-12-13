@@ -1,8 +1,8 @@
 <template>
-  <main class="min-h-screen pb-8">
+  <main class="mx-auto min-h-screen w-full max-w-[800px]! px-1! pb-8 sm:px-2! lg:px-0!">
     <section class="pb-14 pt-6 md:pb-20 md:pt-8">
-      <div class="max-w-3xl">
-        <h1 class="font-serif text-3xl leading-none tracking-[-0.06em] text-zinc-950 dark:text-zinc-50 sm:text-4xl md:text-4xl">
+      <div>
+        <h1 class="font-serif text-3xl leading-none tracking-[-0.06em] text-zinc-950 dark:text-zinc-50 sm:text-4xl">
           {{ homeContent.name }}
         </h1>
 
@@ -18,14 +18,14 @@
       </div>
     </section>
 
-    <section class="space-y-14">
+    <section class="space-y-12 md:space-y-16">
       <div>
-        <div class="mb-4 grid grid-cols-[1fr_auto] items-center gap-4">
-          <h2 class="font-serif text-2xl tracking-[-0.04em] text-zinc-950 dark:text-zinc-50">Selected Work</h2>
+        <div class="mb-3 flex items-baseline justify-between gap-4">
+          <h2 class="font-serif text-xl tracking-[-0.04em] md:text-2xl text-zinc-950 dark:text-zinc-50">Selected Work</h2>
           <NuxtLink
             to="/projects"
             data-testid="portfolio-work-view-link"
-            class="text-[11px] text-zinc-700 transition hover:text-zinc-950 dark:text-zinc-300 dark:hover:text-white"
+            class="shrink-0 text-xs text-zinc-500 transition-colors duration-200 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-white"
           >
             View all work →
           </NuxtLink>
@@ -40,12 +40,12 @@
       </div>
 
       <div>
-        <div class="mb-4 grid grid-cols-[1fr_auto] items-center gap-4">
-          <h2 class="font-serif text-2xl tracking-[-0.04em] text-zinc-950 dark:text-zinc-50">Experiments</h2>
+        <div class="mb-3 flex items-baseline justify-between gap-4">
+          <h2 class="font-serif text-xl tracking-[-0.04em] md:text-2xl text-zinc-950 dark:text-zinc-50">Experiments</h2>
           <NuxtLink
             to="/labs"
             data-testid="portfolio-experiments-view-link"
-            class="text-[11px] text-zinc-700 transition hover:text-zinc-950 dark:text-zinc-300 dark:hover:text-white"
+            class="shrink-0 text-xs text-zinc-500 transition-colors duration-200 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-white"
           >
             View all experiments →
           </NuxtLink>
@@ -55,10 +55,10 @@
           :key="experiment.id"
           :to="experiment.url"
           :data-testid="`portfolio-experiment-row-${experiment.id}`"
-          class="group grid grid-cols-[1fr_24px] gap-3 border-t border-zinc-200 py-3 text-[12px] transition hover:bg-white/40 dark:border-zinc-800 dark:hover:bg-white/5 md:items-center"
+          class="group grid grid-cols-[1fr_24px] gap-3 border-t border-zinc-200 py-2.5 text-[13px] transition-colors duration-200 hover:bg-zinc-50 dark:border-zinc-800 dark:hover:bg-white/[0.03] md:items-center"
         >
-          <div>
-            <h3 class="font-semibold text-zinc-950 dark:text-zinc-50">{{ experiment.title }}</h3>
+          <div class="min-w-0">
+            <h3 class="text-sm font-semibold text-zinc-950 dark:text-zinc-50">{{ experiment.title }}</h3>
             <p class="text-zinc-500 dark:text-zinc-400">{{ experiment.description }}</p>
           </div>
           <UIcon
@@ -69,12 +69,12 @@
       </div>
 
       <div>
-        <div class="mb-4 grid grid-cols-[1fr_auto] items-center gap-4">
-          <h2 class="font-serif text-2xl tracking-[-0.04em] text-zinc-950 dark:text-zinc-50">Writing</h2>
+        <div class="mb-3 flex items-baseline justify-between gap-4">
+          <h2 class="font-serif text-xl tracking-[-0.04em] md:text-2xl text-zinc-950 dark:text-zinc-50">Writing</h2>
           <NuxtLink
             to="/blog"
             data-testid="portfolio-writing-view-link"
-            class="text-[11px] text-zinc-700 transition hover:text-zinc-950 dark:text-zinc-300 dark:hover:text-white"
+            class="shrink-0 text-xs text-zinc-500 transition-colors duration-200 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-white"
           >
             View all writing →
           </NuxtLink>
@@ -89,12 +89,12 @@
       </div>
 
       <div v-if="recentCertifications.length">
-        <div class="mb-4 grid grid-cols-[1fr_auto] items-center gap-4">
-          <h2 class="font-serif text-2xl tracking-[-0.04em] text-zinc-950 dark:text-zinc-50">Certifications</h2>
+        <div class="mb-3 flex items-baseline justify-between gap-4">
+          <h2 class="font-serif text-xl tracking-[-0.04em] md:text-2xl text-zinc-950 dark:text-zinc-50">Certifications</h2>
           <NuxtLink
             to="/certifications"
             data-testid="portfolio-certifications-view-link"
-            class="text-[11px] text-zinc-700 transition hover:text-zinc-950 dark:text-zinc-300 dark:hover:text-white"
+            class="shrink-0 text-xs text-zinc-500 transition-colors duration-200 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-white"
           >
             View all certifications →
           </NuxtLink>
@@ -109,12 +109,12 @@
       </div>
 
       <div>
-        <div class="mb-4 grid grid-cols-[1fr_auto] items-center gap-4">
-          <h2 class="font-serif text-2xl tracking-[-0.04em] text-zinc-950 dark:text-zinc-50">Developer Toolkit</h2>
+        <div class="mb-3 flex items-baseline justify-between gap-4">
+          <h2 class="font-serif text-xl tracking-[-0.04em] md:text-2xl text-zinc-950 dark:text-zinc-50">Developer Toolkit</h2>
           <NuxtLink
             to="/resources"
             data-testid="portfolio-toolkit-view-link"
-            class="text-[11px] text-zinc-700 transition hover:text-zinc-950 dark:text-zinc-300 dark:hover:text-white"
+            class="shrink-0 text-xs text-zinc-500 transition-colors duration-200 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-white"
           >
             View all tools →
           </NuxtLink>
@@ -124,11 +124,11 @@
           :key="item.id"
           :to="item.url"
           :data-testid="`portfolio-toolkit-row-${item.id}`"
-          class="group grid grid-cols-[20px_1fr_16px] items-center gap-4 border-t border-zinc-200 py-3 text-[12px] transition hover:bg-white/40 dark:border-zinc-800 dark:hover:bg-white/5"
+          class="group grid grid-cols-[20px_1fr_16px] items-center gap-4 border-t border-zinc-200 py-2.5 text-[13px] transition-colors duration-200 hover:bg-zinc-50 dark:border-zinc-800 dark:hover:bg-white/[0.03]"
         >
           <UIcon :name="item.icon" class="size-4 text-zinc-700 dark:text-zinc-300" />
-          <div>
-            <h3 class="font-semibold text-zinc-950 dark:text-zinc-50">{{ item.title }}</h3>
+          <div class="min-w-0">
+            <h3 class="text-sm font-semibold text-zinc-950 dark:text-zinc-50">{{ item.title }}</h3>
             <p class="text-zinc-500 dark:text-zinc-400">{{ item.description }}</p>
           </div>
           <UIcon
