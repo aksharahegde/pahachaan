@@ -121,6 +121,10 @@ export default defineNuxtConfig({
     },
   },
 
+  sitemap: {
+    sources: ["/api/__sitemap__/urls"],
+  },
+
   site: {
     url: process.env.NUXT_PUBLIC_SITE_URL,
     name: process.env.OWNER_NAME,
