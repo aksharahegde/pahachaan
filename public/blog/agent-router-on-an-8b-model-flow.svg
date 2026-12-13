@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">How routeMessage picks an agent</text>
+<rect x="40" y="120" width="170" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="125.0" y="160.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">chat message</text>
+<rect x="260" y="120" width="200" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="360.0" y="154.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">injection regex</text>
+<text x="360.0" y="178.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">6 patterns</text>
+<rect x="510" y="120" width="200" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="610.0" y="154.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">follow-up regex</text>
+<text x="610.0" y="178.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">that, it, more...</text>
+<rect x="760" y="120" width="220" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="870.0" y="154.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">llama-3.1-8b</text>
+<text x="870.0" y="178.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">JSON plan</text>
+<line x1="210" y1="160" x2="258" y2="160" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="460" y1="160" x2="508" y2="160" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="485" y="108" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">no match</text>
+<line x1="710" y1="160" x2="758" y2="160" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="735" y="108" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">no match</text>
+<rect x="760" y="290" width="220" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="870.0" y="324.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">regex heuristics</text>
+<text x="870.0" y="348.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">fixed order</text>
+<line x1="870" y1="200" x2="870" y2="288" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="940" y="250" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">error / bad JSON</text>
+<rect x="260" y="290" width="200" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="360.0" y="330.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">forced search</text>
+<rect x="510" y="290" width="200" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="610.0" y="330.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">last agent</text>
+<line x1="360" y1="200" x2="360" y2="288" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="395" y="250" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">match</text>
+<line x1="610" y1="200" x2="610" y2="288" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="645" y="250" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">match</text>
+<rect x="1010" y="120" width="160" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1090.0" y="160.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">valid plan</text>
+<line x1="980" y1="160" x2="1008" y2="160" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="260" y="440" width="910" height="80" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="715.0" y="474.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">sanitizeRouterPlan: drop tools the agent may not call</text>
+<text x="715.0" y="498.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">added in PR #25</text>
+<line x1="360" y1="370" x2="360" y2="438" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="610" y1="370" x2="610" y2="438" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="870" y1="370" x2="870" y2="438" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="1090" y1="200" x2="1090" y2="438" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="260" y="560" width="910" height="60" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="715.0" y="590.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">6 read-only tools + preview_action (returns preview_only)</text>
+<text x="150" y="595" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">worst case:</text><text x="150" y="613" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">a wrong answer</text>
+<line x1="715" y1="520" x2="715" y2="558" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+</svg>
