@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <style>
+      .h{font-size:13px;font-weight:600;letter-spacing:.08em;fill:#666}
+      .id{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:20px;font-weight:600;fill:#111}
+      .t{font-size:16px;font-weight:600;fill:#111}
+      .m{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:14px;fill:#111}
+      .s{font-size:14px;fill:#666}
+      .g{font-size:14px;fill:#b45309}
+      .ok{font-size:14px;fill:#111}
+      .box{fill:#fff;stroke:#e5e5e5;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+
+  <text x="60" y="60" class="h">RISK</text>
+  <text x="400" y="60" class="h">CONTROL IN CODE</text>
+  <text x="800" y="60" class="h">GAP ON SECOND READ</text>
+
+  <!-- R1 -->
+  <rect x="40" y="76" width="1120" height="96" rx="14" class="box"/>
+  <text x="60" y="114" class="id">R1</text>
+  <text x="110" y="114" class="t">Internal network</text>
+  <text x="110" y="138" class="s">SSRF via sitemap or image URLs</text>
+  <text x="400" y="114" class="m">validate_network_target()</text>
+  <text x="400" y="138" class="s">scheme, IP literal, every getaddrinfo result</text>
+  <text x="800" y="108" class="g">redirects followed unchecked</text>
+  <text x="800" y="130" class="g">DNS rebinding; Chromium's own requests</text>
+  <text x="800" y="152" class="g">100.64.0.0/10 not denied</text>
+
+  <!-- R2 -->
+  <rect x="40" y="184" width="1120" height="96" rx="14" class="box"/>
+  <text x="60" y="222" class="id">R2</text>
+  <text x="110" y="222" class="t">XML and recursion</text>
+  <text x="110" y="246" class="s">entity tricks, deep indexes</text>
+  <text x="400" y="222" class="m">defusedxml · depth 32</text>
+  <text x="400" y="246" class="s">50,000 URLs · 5 MB decoded</text>
+  <text x="800" y="216" class="g">body read, then gunzipped in full,</text>
+  <text x="800" y="238" class="g">before the size check</text>
+  <text x="800" y="260" class="g">fetch count not capped</text>
+
+  <!-- R3 -->
+  <rect x="40" y="292" width="1120" height="96" rx="14" class="box"/>
+  <text x="60" y="330" class="id">R3</text>
+  <text x="110" y="330" class="t">Secrets in logs</text>
+  <text x="110" y="354" class="s">tokens in query strings</text>
+  <text x="400" y="330" class="m">redact_url_for_logs()</text>
+  <text x="400" y="354" class="s">drops userinfo, query, fragment</text>
+  <text x="800" y="330" class="g">blocked-URL exception message</text>
+  <text x="800" y="352" class="g">carries the raw URL into errors.jsonl</text>
+
+  <!-- R4 -->
+  <rect x="40" y="400" width="1120" height="96" rx="14" class="box"/>
+  <text x="60" y="438" class="id">R4</text>
+  <text x="110" y="438" class="t">Media volume</text>
+  <text x="110" y="462" class="s">disk exhaustion</text>
+  <text x="400" y="438" class="m">10 MB per file · 250 MB total</text>
+  <text x="400" y="462" class="s">Content-Length, then body length</text>
+  <text x="800" y="438" class="g">protects disk, not memory:</text>
+  <text x="800" y="460" class="g">resp.content is read in full first</text>
+
+  <!-- R5 -->
+  <rect x="40" y="508" width="1120" height="96" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <text x="60" y="546" class="id">R5</text>
+  <text x="110" y="546" class="t">Output location</text>
+  <text x="110" y="570" class="s">writes outside out_dir</text>
+  <text x="400" y="546" class="m">sanitize_segment() + safe_out_path()</text>
+  <text x="400" y="570" class="s">[a-zA-Z0-9_-] segments; resolve, then compare</text>
+  <text x="800" y="546" class="ok">none found: two layers,</text>
+  <text x="800" y="568" class="ok">the second fails closed on symlinks</text>
+</svg>
