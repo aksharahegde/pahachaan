@@ -69,7 +69,9 @@ const cap = (max: Decision, reason: string) => {
 
 *Six caps in a row. Each can lower the call or leave it alone.*
 
-Run the champion thread through it. Nobody on the client side proposed a time, brought someone in to attend or asked for anything live, so rule 3 caps it at Async whatever the model proposed. The README's screenshot of this sample comes out one rung lower, at Wait, and its rationale says why: "They have gone quiet since their last useful reply." That signal cleared 0.7 with no pull behind it, so rule 5 applied too. The 52% next to the call is the model's confidence in its own proposal, which is why the screenshot labels it thin evidence.
+Run the champion thread through it. Nobody on the client side proposed a time, brought someone in to attend or asked for anything live, so if the model had proposed Meet, rule 3 would cap it at Async, and a confident `gone_quiet` read would take it on to Wait. In the README's screenshot of this sample, it never gets that far. The call is Wait, and the rationale has no "We are not booking because..." clause, which `verdict()` adds whenever a cap fires. So the model proposed Wait on its own and every rule agreed. The 52% next to the call is the model's confidence in that proposal, which is why the screenshot labels it thin evidence.
+
+That's the common case, and it's fine. The rules aren't there to overrule the model on every thread. They're there for the thread where it reads warmth as pull.
 
 There's one rule that deliberately does nothing. If an invite is already on the calendar, that fact goes to the model as part of the state, but `verdict()` never reads it. The README says "the call may contradict the calendar". A meeting someone booked out of politeness is not pull.
 
