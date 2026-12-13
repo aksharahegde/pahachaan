@@ -3,6 +3,7 @@ title: Django JET Calm announcement
 description: Rebooted with Calm for Django 4 and latest jQuery and jQuery-UI
 path: /blog/django-jet-calm-announcement
 published: 2022-11-12T10:12:15.170Z
+category: open-source
 cover: /blog/django-jet-calm-announcement.png
 thumbnail: /blog/thumbnails/django-jet-calm-announcement.png
 ---

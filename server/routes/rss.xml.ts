@@ -35,7 +35,9 @@ export default defineEventHandler(async (event) => {
       <link>${escapeXml(link)}</link>
       <guid>${escapeXml(link)}</guid>
       <pubDate>${pubDate}</pubDate>
-      <description>${escapeXml(p.description)}</description>
+      <description>${escapeXml(p.description)}</description>${
+        typeof p.category === "string" ? `\n      <category>${escapeXml(p.category)}</category>` : ""
+      }
     </item>`;
     })
     .join("\n");

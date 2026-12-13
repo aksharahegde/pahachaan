@@ -23,7 +23,7 @@ async function callTool(event: any, name: string, args: Record<string, unknown>)
       const base = (config.public.baseURL ?? "").replace(/\/+$/, "");
       const lines = posts
         .filter((p: any) => typeof p.title === "string")
-        .map((p: any) => `- ${p.title}: ${p.description ?? ""} (${base}${p.path})`)
+        .map((p: any) => `- ${p.title}${p.category ? ` [${p.category}]` : ""}: ${p.description ?? ""} (${base}${p.path})`)
         .join("\n");
       return [{ type: "text" as const, text: lines || "No posts found." }];
     }

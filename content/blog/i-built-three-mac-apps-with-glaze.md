@@ -3,6 +3,7 @@ title: I Built Three Mac Apps With Glaze
 description: What happened when I stopped asking AI to build demos and started giving it the small problems I actually wanted solved — Wolog, Monochrome, and NetRunway.
 path: /blog/i-built-three-mac-apps-with-glaze
 published: 2026-08-09T12:00:00.000Z
+category: engineering
 cover: /blog/i-built-three-mac-apps-with-glaze.png
 thumbnail: /blog/thumbnails/i-built-three-mac-apps-with-glaze.png
 ---

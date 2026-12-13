@@ -3,6 +3,7 @@ title: "fxidian: A Local, fx-Powered AI Chat for Obsidian"
 description: A minimal, desktop-only Obsidian chat plugin built on Vercel's fx harness that talks to a local Ollama model and shows a diff before it touches a single line.
 path: /blog/fxidian-local-ai-chat-for-obsidian
 published: 2026-12-08T12:00:00.000Z
+category: ai
 cover: /blog/fxidian-local-ai-chat-for-obsidian.png
 thumbnail: /blog/thumbnails/fxidian-local-ai-chat-for-obsidian.png
 ---

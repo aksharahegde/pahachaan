@@ -3,6 +3,7 @@ title: My hands on Vue 3 Chart Libraries
 description: Chart libraries for data visualization in Vue 3 in my experience as a web developer
 path: /blog/visualization-libraries-i-worked-on
 published: 2024-06-12T17:12:15.170Z
+category: engineering
 cover: /blog/visualization-libraries-i-worked-on.png
 thumbnail: /blog/thumbnails/visualization-libraries-i-worked-on.png
 ---

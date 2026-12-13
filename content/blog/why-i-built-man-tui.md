@@ -3,6 +3,7 @@ title: Why I Built man-tui, A Terminal UI for Man Pages
 description: A fast, keyboard-driven TUI for browsing man pages.
 path: /blog/why-i-built-man-tui
 published: 2026-03-17T12:00:00.000Z
+category: engineering
 cover: /blog/why-i-built-man-tui.png
 thumbnail: /blog/thumbnails/why-i-built-man-tui.png
 ---

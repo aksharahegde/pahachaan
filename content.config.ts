@@ -9,6 +9,8 @@ export default defineContentConfig({
         title: z.string(),
         description: z.string(),
         published: z.string(),
+        updated: z.string().optional(),
+        category: z.string().optional(),
         path: z.string(),
         cover: z.string(),
         thumbnail: z.string(),
@@ -159,6 +161,19 @@ export default defineContentConfig({
             description: z.string(),
             icon: z.string(),
             url: z.string(),
+          })
+        ),
+      }),
+    }),
+    categories: defineCollection({
+      type: "data",
+      source: "categories.json",
+      schema: z.object({
+        categories: z.array(
+          z.object({
+            slug: z.string(),
+            title: z.string(),
+            description: z.string(),
           })
         ),
       }),

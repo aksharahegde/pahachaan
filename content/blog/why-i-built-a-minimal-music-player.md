@@ -3,6 +3,7 @@ title: Why I Built a Minimal Music Player
 description: The story behind BW Player; a minimal monochrome music player with AI SmartMix, multi-source streaming, and a sparse UI over a serious domain layer.
 path: /blog/why-i-built-a-minimal-music-player
 published: 2026-06-05T12:00:00.000Z
+category: engineering
 cover: /blog/why-i-built-a-minimal-music-player.png
 thumbnail: /blog/thumbnails/why-i-built-a-minimal-music-player.png
 ---

@@ -49,6 +49,25 @@ export async function resolveMarkdownForPath(
     return { status: 200, body: contentDoc.rawbody };
   }
 
+  if (path.startsWith("/blog/category/")) {
+    const slug = path.slice("/blog/category/".length);
+    const [file, posts] = await Promise.all([
+      queryCollection(event, "categories").first(),
+      queryCollection(event, "blog").where("category", "=", slug).order("published", "DESC").all(),
+    ]);
+    const category = file?.categories.find((c) => c.slug === slug);
+    if (category && posts.length) {
+      const body = linkList(
+        posts.map((p) => ({
+          href: `${baseURL}${p.path}`,
+          label: p.title as string,
+          description: typeof p.description === "string" ? p.description : undefined,
+        }))
+      );
+      return { status: 200, body: `# ${category.title}\n\n${category.description}\n\n${body}` };
+    }
+  }
+
   if (path.startsWith("/blog/")) {
     const post = await queryCollection(event, "blog")
       .where("path", "=", path)

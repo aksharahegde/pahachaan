@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "slug": "engineering",
+      "title": "Engineering",
+      "description": "Build stories and technical deep dives: terminal tools, Mac apps, CI tooling, supply-chain security, and the decisions behind them."
+    },
+    {
+      "slug": "ai",
+      "title": "AI",
+      "description": "Hands-on notes on AI coding agents, local LLM tools, and AI assistants I build and test on real hardware."
+    },
+    {
+      "slug": "open-source",
+      "title": "Open Source",
+      "description": "Releases, fixes, and components from my open-source work across Django, Nuxt, and the JavaScript ecosystem."
+    },
+    {
+      "slug": "announcements",
+      "title": "Announcements",
+      "description": "Launches and updates about this blog, its writers, and what is coming next."
+    },
+    {
+      "slug": "stories",
+      "title": "Stories",
+      "description": "Short fiction and personal stories, away from the code."
+    }
+  ]
+}

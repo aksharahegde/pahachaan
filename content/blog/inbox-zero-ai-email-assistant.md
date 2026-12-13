@@ -3,6 +3,7 @@ title: Inbox Zero, Partly Thanks to AI - How I Built an Email Assistant That Doe
 cover: /blog/inbox-zero-ai-email-assistant.png
 description: How I built ai-email, a privacy-first AI Gmail assistant using Ollama, Node.js, and Nuxt 3 that summarizes threads, drafts replies, and flags urgent emails.
 published: 2026-03-31T12:00:00.000Z
+category: ai
 thumbnail: /blog/thumbnails/inbox-zero-ai-email-assistant.png
 ---
 
