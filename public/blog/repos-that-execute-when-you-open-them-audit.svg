@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Two places to look</text>
+<rect x="60" y="100" width="520" height="420" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="90" y="150" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="start" xml:space="preserve">Project level</text>
+<text x="90" y="180" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">check before you open a repo</text>
+<text x="90" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#222" text-anchor="start" xml:space="preserve">.mcp.json</text>
+<text x="90" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#222" text-anchor="start" xml:space="preserve">.claude/settings.json  (hooks, env)</text>
+<text x="90" y="344" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#222" text-anchor="start" xml:space="preserve">.vscode/tasks.json  (folderOpen)</text>
+<text x="90" y="396" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#222" text-anchor="start" xml:space="preserve">.envrc</text>
+<text x="90" y="448" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#222" text-anchor="start" xml:space="preserve">.gemini/.env</text>
+<rect x="620" y="100" width="520" height="420" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="650" y="150" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="start" xml:space="preserve">User level</text>
+<text x="650" y="180" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">audit now and then: applies to every repo</text>
+<text x="650" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#222" text-anchor="start" xml:space="preserve">~/.claude/settings.json  (hooks)</text>
+<text x="650" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#222" text-anchor="start" xml:space="preserve">~/.claude.json  (mcpServers)</text>
+<text x="650" y="344" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#222" text-anchor="start" xml:space="preserve">~/.cursor/mcp.json</text>
+<text x="650" y="396" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#222" text-anchor="start" xml:space="preserve">~/.continue/config.json</text>
+<text x="650" y="448" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#222" text-anchor="start" xml:space="preserve">~/.windsurf/mcp.json</text>
+<text x="60" y="580" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">User-level entries are where SANDWORM_MODE registered its rogue MCP server (Socket, Feb 2026).</text>
+</svg>
