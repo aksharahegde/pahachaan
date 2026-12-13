@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker>
+  </defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <g font-family="Inter, system-ui, sans-serif" fill="#111">
+    <!-- source -->
+    <rect x="40" y="60" width="230" height="250" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="60" y="94" font-size="18" font-weight="600">Hidden source</text>
+    <text x="60" y="118" font-size="14" fill="#666">full story, rendered once</text>
+    <rect x="60" y="136" width="190" height="22" rx="5" fill="#ecebe8"/><text x="70" y="152" font-size="13">h2</text>
+    <rect x="60" y="164" width="190" height="40" rx="5" fill="#ecebe8"/><text x="70" y="188" font-size="13">p</text>
+    <rect x="60" y="210" width="190" height="30" rx="5" fill="#ecebe8"/><text x="70" y="230" font-size="13">p</text>
+    <rect x="60" y="246" width="190" height="22" rx="5" fill="#ecebe8"/><text x="70" y="262" font-size="13">hr</text>
+    <text x="60" y="292" font-size="14" fill="#666">top-level blocks, in order</text>
+
+    <line x1="274" y1="185" x2="318" y2="185" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+
+    <!-- loop -->
+    <rect x="322" y="60" width="300" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="342" y="90" font-size="17" font-weight="600">Keep-together checks</text>
+    <text x="342" y="114" font-size="14" fill="#666">heading + next block, block + hr</text>
+
+    <line x1="472" y1="132" x2="472" y2="158" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+
+    <rect x="322" y="162" width="300" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="342" y="192" font-size="17" font-weight="600">Append a clone to the measure</text>
+    <text x="342" y="216" font-size="14" fill="#666">same size as one real page</text>
+
+    <line x1="472" y1="234" x2="472" y2="260" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+
+    <rect x="322" y="264" width="300" height="70" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <text x="342" y="294" font-size="14" font-weight="600" font-family="ui-monospace, Menlo, monospace">scrollHeight &lt;= clientHeight + 2</text>
+    <text x="342" y="318" font-size="14" fill="#666">does it still fit?</text>
+
+    <!-- yes -->
+    <path d="M 322 299 L 290 299 L 290 197 L 318 197" fill="none" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+    <text x="282" y="352" font-size="14" fill="#666" text-anchor="middle">yes:</text>
+    <text x="282" y="370" font-size="14" fill="#666" text-anchor="middle">next block</text>
+
+    <!-- no -->
+    <line x1="626" y1="299" x2="690" y2="299" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+    <text x="658" y="320" font-size="14" fill="#666" text-anchor="middle">no</text>
+
+    <rect x="694" y="264" width="300" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="714" y="294" font-size="17" font-weight="600">Close the page</text>
+    <text x="714" y="318" font-size="14" fill="#666">block moves whole to a new page</text>
+
+    <line x1="844" y1="336" x2="844" y2="380" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+    <text x="856" y="364" font-size="14" fill="#666">still too tall on its own?</text>
+
+    <rect x="694" y="384" width="300" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="714" y="414" font-size="17" font-weight="600">Split the paragraph by words</text>
+    <text x="714" y="438" font-size="14" fill="#666">re-measure after every word</text>
+
+
+    <!-- output -->
+    <rect x="1018" y="60" width="150" height="394" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="1038" y="94" font-size="17" font-weight="600">pages[]</text>
+    <text x="1038" y="118" font-size="14" fill="#666">HTML strings</text>
+    <rect x="1038" y="138" width="110" height="60" rx="6" fill="#ecebe8"/>
+    <rect x="1038" y="206" width="110" height="60" rx="6" fill="#ecebe8"/>
+    <rect x="1038" y="274" width="110" height="60" rx="6" fill="#ecebe8"/>
+    <rect x="1038" y="342" width="110" height="60" rx="6" fill="#ecebe8"/>
+    <line x1="996" y1="299" x2="1034" y2="299" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+
+    <!-- spreads -->
+    <rect x="40" y="500" width="1128" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="64" y="536" font-size="17" font-weight="600">Rendering</text>
+    <text x="64" y="562" font-size="15" fill="#444">Wide screens show pages[n] and pages[n+1] side by side; below 768px, one page at a time.</text>
+    <text x="64" y="584" font-size="15" fill="#444">Repaginate on resize, font-size change, source DOM change and image load (two animation frames later).</text>
+  </g>
+</svg>
