@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Getting a client_id: DCR vs Client ID Metadata Documents</text>
+<text x="60" y="105" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">DCR (deprecated in 2026-07-28)</text>
+<rect x="60" y="125" width="220" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="170.0" y="160.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">CLI on laptop 1</text>
+<rect x="60" y="215" width="220" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="170.0" y="250.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">CLI on laptop 2</text>
+<rect x="480" y="160" width="280" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="620.0" y="194.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Authorization server</text>
+<text x="620.0" y="218.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">POST /register writes a row</text>
+<line x1="280" y1="160" x2="480" y2="190" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="380" y="160" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">register</text>
+<line x1="280" y1="250" x2="480" y2="220" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="380" y="262" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">register</text>
+<rect x="900" y="140" width="240" height="130" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1020.0" y="183.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Registrations</text>
+<text x="1020.0" y="207.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">client_id A (laptop 1)</text>
+<text x="1020.0" y="227.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">client_id B (laptop 2)</text>
+<line x1="760" y1="205" x2="900" y2="205" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="60" y="320" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">One row per install per authorization server. Unauthenticated writes. IDs that can silently expire.</text>
+<line x1="60" y1="345" x2="1140" y2="345" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="60" y="385" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">CIMD: the client_id is a URL</text>
+<rect x="60" y="410" width="220" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="170.0" y="443.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Any install</text>
+<text x="170.0" y="467.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">client_id =</text>
+<text x="170.0" y="487.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">https://cli.example/oauth.json</text>
+<rect x="480" y="420" width="280" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="620.0" y="454.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Authorization server</text>
+<text x="620.0" y="478.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">fetches, validates, caches</text>
+<rect x="900" y="410" width="240" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="1020.0" y="443.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">oauth.json</text>
+<text x="1020.0" y="467.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">static file on the</text>
+<text x="1020.0" y="487.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">client vendor's domain</text>
+<line x1="280" y1="465" x2="480" y2="465" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="380" y="455" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">authorize</text>
+<line x1="760" y1="450" x2="900" y2="450" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="830" y="440" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">GET</text>
+<line x1="900" y1="480" x2="760" y2="480" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="830" y="505" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">metadata JSON</text>
+<text x="60" y="580" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">No registration step. One ID per application. Checks: client_id matches the URL exactly, redirect_uri is listed.</text>
+</svg>
