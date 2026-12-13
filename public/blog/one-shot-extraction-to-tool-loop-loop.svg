@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
+  <text x="60" y="64" font-size="15" fill="#999" font-weight="600">BEFORE: ONE-SHOT EXTRACTION, MAX 10 STEPS</text>
+  <rect x="60" y="84" width="230" height="84" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="175" y="120" font-size="18" font-weight="600" fill="#111" text-anchor="middle">open new page</text>
+  <text x="175" y="146" font-size="14" fill="#666" text-anchor="middle">goto currentUrl</text>
+  <rect x="340" y="84" width="230" height="84" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="455" y="120" font-size="18" font-weight="600" fill="#111" text-anchor="middle">innerText</text>
+  <text x="455" y="146" font-size="14" fill="#666" text-anchor="middle">8,000 chars, close page</text>
+  <rect x="620" y="84" width="250" height="84" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="745" y="120" font-size="18" font-weight="600" fill="#111" text-anchor="middle">model decides</text>
+  <text x="745" y="146" font-size="14" fill="#666" text-anchor="middle">navigate | extract | done</text>
+  <rect x="920" y="84" width="220" height="84" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="1030" y="120" font-size="18" font-weight="600" fill="#111" text-anchor="middle">next_url</text>
+  <text x="1030" y="146" font-size="14" fill="#666" text-anchor="middle">the only verb</text>
+  <line x1="292" y1="126" x2="336" y2="126" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="572" y1="126" x2="616" y2="126" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="872" y1="126" x2="916" y2="126" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M1030 170 V200 H175 V172" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#a)"/>
+  <line x1="60" y1="250" x2="1140" y2="250" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="60" y="296" font-size="15" fill="#f19a2b" font-weight="600">AFTER: ONE TOOL CALL PER TURN, MAX 30 STEPS, ONE PAGE PER TASK</text>
+  <rect x="60" y="320" width="1080" height="260" rx="14" fill="none" stroke="#f19a2b" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <text x="84" y="350" font-size="14" fill="#f19a2b">persistent Puppeteer page</text>
+  <rect x="90" y="380" width="230" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="205" y="418" font-size="18" font-weight="600" fill="#111" text-anchor="middle">snapshotPage</text>
+  <text x="205" y="444" font-size="14" fill="#666" text-anchor="middle">elements + selectors</text>
+  <text x="205" y="466" font-size="14" fill="#666" text-anchor="middle">+ 3,000 chars of text</text>
+  <rect x="370" y="380" width="230" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="485" y="418" font-size="18" font-weight="600" fill="#111" text-anchor="middle">decide</text>
+  <text x="485" y="444" font-size="14" fill="#666" text-anchor="middle">full message history</text>
+  <text x="485" y="466" font-size="14" fill="#666" text-anchor="middle">JSON, args validated</text>
+  <rect x="650" y="380" width="230" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="765" y="418" font-size="18" font-weight="600" fill="#111" text-anchor="middle">executeToolCall</text>
+  <text x="765" y="444" font-size="14" fill="#666" text-anchor="middle">fill, click, select, hover,</text>
+  <text x="765" y="466" font-size="14" fill="#666" text-anchor="middle">submit, navigate</text>
+  <rect x="930" y="380" width="180" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="1020" y="418" font-size="18" font-weight="600" fill="#111" text-anchor="middle">history</text>
+  <text x="1020" y="444" font-size="14" fill="#666" text-anchor="middle">call + result</text>
+  <text x="1020" y="466" font-size="14" fill="#666" text-anchor="middle">+ new snapshot</text>
+  <line x1="322" y1="435" x2="366" y2="435" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="602" y1="435" x2="646" y2="435" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="882" y1="435" x2="926" y2="435" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M1020 492 V540 H485 V494" fill="none" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="752" y="562" font-size="14" fill="#666" text-anchor="middle">next turn, until done or 30 calls</text>
+  <text x="60" y="618" font-size="15" fill="#666">reobserve: true on click/hover asks for a fresh snapshot; navigate and submit always re-snapshot.</text>
+</svg>
