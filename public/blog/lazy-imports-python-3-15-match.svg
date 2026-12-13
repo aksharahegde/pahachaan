@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">__lazy_modules__ matches the module in the from-clause</text>
+<text x="60" y="110" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#999" text-anchor="start" xml:space="preserve">cli.py imports</text>
+<rect x="60" y="130" width="1080" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="80" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">from local_ci_act import __version__, mcp_server</text>
+<text x="760" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve"># module: local_ci_act</text>
+<rect x="60" y="200" width="1080" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="80" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">from local_ci_act.server import serve</text>
+<text x="760" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve"># module: local_ci_act.server</text>
+<text x="60" y="310" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#999" text-anchor="start" xml:space="preserve">__lazy_modules__</text>
+<text x="700" y="310" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#999" text-anchor="start" xml:space="preserve">mcp_server</text>
+<text x="920" y="310" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#999" text-anchor="start" xml:space="preserve">server</text>
+<rect x="60" y="330" width="1080" height="74" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="80" y="362" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">["local_ci_act.mcp_server",</text>
+<text x="80" y="386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">"local_ci_act.server"]</text>
+<text x="700" y="374" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">eager</text>
+<text x="920" y="374" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="700" fill="#f19a2b" text-anchor="start" xml:space="preserve">lazy</text>
+<rect x="60" y="420" width="1080" height="74" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="80" y="464" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">["local_ci_act"]</text>
+<text x="700" y="464" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="700" fill="#f19a2b" text-anchor="start" xml:space="preserve">lazy</text>
+<text x="920" y="464" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">eager</text>
+<rect x="60" y="510" width="1080" height="74" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="80" y="542" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">["local_ci_act",</text>
+<text x="80" y="566" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">"local_ci_act.server"]</text>
+<text x="700" y="554" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="700" fill="#f19a2b" text-anchor="start" xml:space="preserve">lazy</text>
+<text x="920" y="554" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="700" fill="#f19a2b" text-anchor="start" xml:space="preserve">lazy</text>
+</svg>
