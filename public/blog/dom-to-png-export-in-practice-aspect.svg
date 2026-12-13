@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<text x="60" y="60" font-size="22" font-weight="600" fill="#111">On screen: preview box</text>
+<text x="60" y="88" font-size="16" fill="#666">full column width × 500px, heading 38px</text>
+<rect x="60" y="110" width="560" height="300" rx="14" fill="#184e77"/>
+<text x="84" y="160" font-size="30" font-weight="700" fill="#fff">Let the fun begin!</text>
+<g fill="#fff" opacity=".75"><rect x="84" y="190" width="500" height="12" rx="6"/><rect x="84" y="214" width="510" height="12" rx="6"/><rect x="84" y="238" width="480" height="12" rx="6"/><rect x="84" y="262" width="300" height="12" rx="6"/></g>
+<rect x="470" y="356" width="136" height="40" rx="20" fill="#fff" opacity=".3"/>
+<text x="60" y="450" font-size="16" fill="#333">Short, wide box: text runs in long lines.</text>
+<line x1="650" y1="260" x2="760" y2="260" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="705" y="245" font-size="14" fill="#666" text-anchor="middle">domToPng</text>
+<text x="705" y="285" font-size="13" fill="#666" text-anchor="middle">width/height</text>
+<text x="800" y="60" font-size="22" font-weight="600" fill="#111">In the PNG: Instagram story</text>
+<text x="800" y="88" font-size="16" fill="#666">node set to 1080×1920, same px fonts</text>
+<rect x="840" y="110" width="270" height="480" rx="14" fill="#184e77"/>
+<text x="856" y="140" font-size="12" font-weight="700" fill="#fff">Let the fun begin!</text>
+<g fill="#fff" opacity=".75"><rect x="856" y="152" width="232" height="5" rx="2.5"/><rect x="856" y="162" width="238" height="5" rx="2.5"/><rect x="856" y="172" width="226" height="5" rx="2.5"/><rect x="856" y="182" width="234" height="5" rx="2.5"/><rect x="856" y="192" width="120" height="5" rx="2.5"/></g>
+<rect x="1036" y="568" width="66" height="16" rx="8" fill="#fff" opacity=".3"/>
+<text x="975" y="400" font-size="14" fill="#fff" opacity=".6" text-anchor="middle">empty</text>
+<rect x="60" y="490" width="660" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="84" y="530" font-size="17" fill="#111">Text is sized in px, not relative to the frame.</text>
+<text x="84" y="560" font-size="17" fill="#111">The export reflows, so the composition changes.</text>
+<rect x="84" y="576" width="8" height="8" rx="2" fill="#f19a2b"/><text x="100" y="585" font-size="14" fill="#666">Illustrative, scaled to fit. Not a captured export.</text>
+</svg>
