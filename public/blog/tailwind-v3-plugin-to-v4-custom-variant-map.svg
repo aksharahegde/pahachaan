@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<g font-family="Inter, system-ui, sans-serif" fill="#111">
+<text x="60" y="66" font-size="26" font-weight="600">nuxt-glow's Tailwind integration, v3 → v4</text>
+<text x="60" y="122" font-size="18" font-weight="600" fill="#666">v3 (tailwind.js + module config)</text>
+<text x="700" y="122" font-size="18" font-weight="600" fill="#666">v4 (tailwind.css + Vite transform)</text>
+<g font-family="JetBrains Mono, ui-monospace, monospace" font-size="16">
+<rect x="60" y="142" width="480" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="84" y="190">addVariant("glow", …)</text>
+<rect x="700" y="142" width="440" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="724" y="190">@custom-variant glow (…)</text>
+
+<rect x="60" y="242" width="480" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="84" y="278">theme.extend.colors.glow</text>
+<text x="84" y="302" fill="#777" font-size="14">color-mix + &lt;alpha-value&gt;</text>
+<rect x="700" y="242" width="440" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="724" y="278">@theme inline {</text>
+<text x="724" y="302">  --color-glow: var(--glow-color) }</text>
+
+<rect x="60" y="342" width="480" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="84" y="378">plugins: [require(</text>
+<text x="84" y="402">  "nuxt-glow/tailwind")]</text>
+<rect x="700" y="342" width="440" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="724" y="378">appended to the file with</text>
+<text x="724" y="402">@import "tailwindcss" (enforce: pre)</text>
+
+<rect x="60" y="442" width="480" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="84" y="478">content: [runtime/components/**]</text>
+<text x="84" y="502" fill="#777" font-size="14">module's own classes scanned</text>
+<rect x="700" y="442" width="440" height="80" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="724" y="478" fill="#c97a14">nothing yet</text>
+<text x="724" y="502" fill="#777" font-size="14">no @source for node_modules</text>
+</g>
+<path d="M548,182 L692,182" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<path d="M548,282 L692,282" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<path d="M548,382 L692,382" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<path d="M548,482 L692,482" stroke="#999" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#a)"/>
+<text x="60" y="580" font-size="17" fill="#555">Three rows map one for one. The fourth is the open question.</text>
+</g>
+</svg>
