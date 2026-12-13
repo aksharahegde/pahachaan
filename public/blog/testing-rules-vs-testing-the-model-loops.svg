@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <!-- row 1 -->
+  <text x="60" y="70" font-size="24" font-weight="700" fill="#111">npm test</text>
+  <text x="200" y="70" font-size="18" fill="#555">no network · no key · deterministic</text>
+  <rect x="60" y="96" width="250" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="185" y="142" font-size="19" font-weight="600" fill="#111" text-anchor="middle">answers() stub</text>
+  <text x="185" y="172" font-size="16" fill="#555" text-anchor="middle">{ closed_door: 0.95 }</text>
+  <line x1="312" y1="151" x2="392" y2="151" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="396" y="96" width="250" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="521" y="158" font-size="19" font-weight="600" fill="#111" text-anchor="middle">verdict()</text>
+  <line x1="648" y1="151" x2="728" y2="151" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="732" y="96" width="408" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="756" y="142" font-size="19" font-weight="600" fill="#111">assert call === 'drop'</text>
+  <text x="756" y="172" font-size="16" fill="#555">18 tests, the spec's edge-case table and more</text>
+  <rect x="60" y="222" width="1080" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="84" y="257" font-size="17" fill="#111"><tspan font-weight="600">Catches:</tspan> a changed rule, threshold or template.   <tspan font-weight="600" fill="#b8650a">Misses:</tspan> the model reading a thread wrong.</text>
+  <!-- row 2 -->
+  <text x="60" y="352" font-size="24" font-weight="700" fill="#111">npm run bench</text>
+  <text x="250" y="352" font-size="18" fill="#555">live · needs dev server + key · spends requests</text>
+  <rect x="60" y="378" width="200" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="160" y="424" font-size="19" font-weight="600" fill="#111" text-anchor="middle">10 samples</text>
+  <text x="160" y="454" font-size="16" fill="#555" text-anchor="middle">app/samples.ts</text>
+  <line x1="262" y1="433" x2="302" y2="433" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="306" y="378" width="200" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="406" y="424" font-size="19" font-weight="600" fill="#111" text-anchor="middle">/api/decide</text>
+  <text x="406" y="454" font-size="16" fill="#555" text-anchor="middle">dev server</text>
+  <line x1="508" y1="433" x2="548" y2="433" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="552" y="378" width="170" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <text x="637" y="424" font-size="19" font-weight="600" fill="#111" text-anchor="middle">Jev</text>
+  <text x="637" y="454" font-size="16" fill="#555" text-anchor="middle">real model</text>
+  <line x1="724" y1="433" x2="764" y2="433" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="768" y="378" width="372" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="792" y="424" font-size="19" font-weight="600" fill="#111">verdict() vs expected label</text>
+  <text x="792" y="454" font-size="16" fill="#555">exit 1 if any sample misses</text>
+  <rect x="60" y="504" width="1080" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="84" y="539" font-size="17" fill="#111"><tspan font-weight="600">Catches:</tspan> a rubric or model drifting on known cases.   <tspan font-weight="600" fill="#b8650a">Misses:</tspan> threads unlike the ten.</text>
+</svg>
