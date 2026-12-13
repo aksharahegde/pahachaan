@@ -10,7 +10,7 @@ thumbnail: /blog/thumbnails/your-dev-tool-owner-can-change-overnight.png
 
 <img src="/blog/your-dev-tool-owner-can-change-overnight.png" alt="Vendor risk in dev tools: Bun, Astral, Cursor and Gemini CLI changed hands or shut down within a year">
 
-The `package.json` for this site has `"packageManager": "bun@1.3.6"`. The repo commits the same set of agent skills twice, once under `.agents/skills` and once under `.claude/skills`. Every feature branch starts with `cursor/`.
+The `package.json` for this site has `"packageManager": "bun@1.3.6"`. The repo keeps agent skills in two places, `.agents/skills` and `.claude/skills`. Every feature branch starts with `cursor/`.
 
 None of that was a vendor decision when I made it. It was just what I used. But in the last year the company behind each of those names has changed, or the tool next to them has disappeared. That's not a reason to panic. It is a reason to look at which parts of a setup would actually hurt if a tool changed direction, and which parts would just be a find-and-replace.
 
@@ -45,7 +45,7 @@ The harder part is agent configuration. Over the last year, every coding agent h
 
 - **Package manifests and lockfiles.** `package.json` and `pyproject.toml` are shared. Lockfiles are tool-specific, but regenerating one is a single command.
 - **Instructions.** `AGENTS.md` is read by Codex and Cursor. Claude Code reads `CLAUDE.md`, which can pull in another file with an `@AGENTS.md` import line. The words themselves port fine.
-- **Skills.** `SKILL.md` folders are now a shared format across a lot of agents. The folder they live in isn't. That's why this repo has two copies.
+- **Skills.** `SKILL.md` folders are now a shared format across a lot of agents. The folder they live in isn't. That's why this repo has two skills folders.
 - **MCP servers.** The servers are portable. The JSON that registers them has a different file and slightly different shape in each client.
 - **Hooks and permissions.** These are the least portable. Every agent has its own events, its own matching syntax and its own idea of what a rule can match. A carefully tuned set of deny rules for one agent is a rewrite for the next.
 
@@ -54,7 +54,7 @@ The harder part is agent configuration. Over the last year, every coding agent h
 None of this needs a framework. It's mostly about putting the real content in one place and keeping the vendor files thin.
 
 1. **One instructions file.** Write the project facts and preferences in `AGENTS.md`. Keep `CLAUDE.md` or any other vendor file as a short pointer that imports it, plus only what's truly specific to that tool.
-2. **One skills directory.** Pick one folder as the source of truth and symlink or copy into the others at setup time. My repo currently has real copies in both, which means they can drift. That's the first thing I'd fix.
+2. **One skills directory.** Pick one folder as the source of truth and symlink or copy into the others at setup time. My repo does this halfway: three of the skills in `.claude/skills` are symlinks into `.agents/skills`, and the rest are real copies that can drift. That's the first thing I'd fix.
 3. **Keep commands in scripts, not in agent config.** If a hook runs a formatter or a test, have it call `bun run lint` or a script in `scripts/`, not a long inline command. The next agent's hook then calls the same script.
 4. **Treat MCP registrations as data.** Keep the list of servers and their commands somewhere you can regenerate each client's JSON from. Even a short shell script is enough.
 5. **Notice names that are only names.** The `cursor/` branch prefix in this repo is a convention. It doesn't depend on Cursor existing. Changing it is a line in `AGENTS.md`. It's worth knowing which of your vendor-named things are like that, so you don't worry about them.
