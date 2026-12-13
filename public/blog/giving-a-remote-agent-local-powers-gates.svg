@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
+  <rect x="60" y="80" width="230" height="140" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="175" y="130" font-size="19" font-weight="600" fill="#111" text-anchor="middle">Remote agent</text>
+  <text x="175" y="158" font-size="14" fill="#666" text-anchor="middle">sends tool_call</text>
+  <text x="175" y="180" font-size="14" fill="#666" text-anchor="middle">over WebSocket</text>
+  <line x1="330" y1="50" x2="330" y2="480" stroke="#999" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="342" y="66" font-size="13" fill="#999">your Mac</text>
+  <rect x="380" y="80" width="250" height="140" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+  <text x="505" y="122" font-size="19" font-weight="600" fill="#111" text-anchor="middle">Approval dialog</text>
+  <text x="505" y="150" font-size="14" fill="#666" text-anchor="middle">every call, no "always"</text>
+  <text x="505" y="172" font-size="14" fill="#666" text-anchor="middle">no window = deny</text>
+  <text x="505" y="194" font-size="14" fill="#666" text-anchor="middle">deny = error to agent</text>
+  <rect x="680" y="80" width="230" height="140" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="795" y="130" font-size="19" font-weight="600" fill="#111" text-anchor="middle">LocalToolExecutor</text>
+  <text x="795" y="158" font-size="14" fill="#666" text-anchor="middle">readFile disabled</text>
+  <text x="795" y="180" font-size="14" fill="#666" text-anchor="middle">pickFile, 5 MB cap</text>
+  <rect x="960" y="60" width="180" height="50" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="1050" y="91" font-size="15" fill="#111" text-anchor="middle">Clipboard</text>
+  <rect x="960" y="125" width="180" height="50" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="1050" y="156" font-size="15" fill="#111" text-anchor="middle">Screen</text>
+  <rect x="960" y="190" width="180" height="50" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="1050" y="221" font-size="15" fill="#111" text-anchor="middle">File you pick</text>
+  <line x1="292" y1="150" x2="376" y2="150" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="632" y1="150" x2="676" y2="150" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="912" y1="140" x2="956" y2="90" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="912" y1="150" x2="956" y2="150" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="912" y1="160" x2="956" y2="210" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="380" y="330" width="250" height="130" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="505" y="372" font-size="19" font-weight="600" fill="#111" text-anchor="middle">You run a workflow</text>
+  <text x="505" y="400" font-size="14" fill="#666" text-anchor="middle">overlay or global hotkey</text>
+  <text x="505" y="422" font-size="14" fill="#666" text-anchor="middle">no dialog</text>
+  <rect x="680" y="330" width="230" height="130" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="795" y="372" font-size="19" font-weight="600" fill="#111" text-anchor="middle">Attachments</text>
+  <text x="795" y="400" font-size="14" fill="#666" text-anchor="middle">clipboard, screenshot</text>
+  <text x="795" y="422" font-size="14" fill="#666" text-anchor="middle">per workflow flags</text>
+  <line x1="632" y1="395" x2="676" y2="395" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M680 395 H600" fill="none"/>
+  <path d="M795 330 V290 H175 V224" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#a)"/>
+  <text x="485" y="282" font-size="14" fill="#666" text-anchor="middle">sent with the goal</text>
+  <rect x="60" y="500" width="1080" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="90" y="538" font-size="16" fill="#111" font-weight="600">Around it:</text>
+  <text x="190" y="538" font-size="16" fill="#333">token in Keychain, sent as Authorization header; remote hosts must be https;</text>
+  <text x="190" y="566" font-size="16" fill="#333">stored run prompts redacted when a run carried clipboard or a screenshot.</text>
+</svg>
