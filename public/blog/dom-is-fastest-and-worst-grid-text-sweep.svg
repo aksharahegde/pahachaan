@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<text x="60" y="66" font-size="30" font-weight="700" fill="#111">Same sweep, two columns, opposite answers</text>
+<text x="60" y="100" font-size="18" fill="#555">CPU ms per frame (p50) and dropped frames out of 180, by cell count. Data: spikes/grid-text-budget.md</text>
+<rect x="60" y="130" width="520" height="440" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="90" y="172" font-size="21" font-weight="700" fill="#111">CPU time per frame (lower looks better)</text>
+<line x1="90" y1="500" x2="550" y2="500" stroke="#999" stroke-width="1.5"/>
+<rect x="110" y="482.0" width="34" height="18.0" rx="4" fill="#f19a2b"/>
+<text x="127" y="474.0" font-size="14" fill="#111" text-anchor="middle">0.3</text>
+<rect x="150" y="398.0" width="34" height="102.0" rx="4" fill="#bdbdbd"/>
+<text x="167" y="390.0" font-size="14" fill="#111" text-anchor="middle">1.7</text>
+<text x="147" y="526" font-size="15" fill="#555" text-anchor="middle">600</text>
+<rect x="222" y="464.0" width="34" height="36.0" rx="4" fill="#f19a2b"/>
+<text x="239" y="456.0" font-size="14" fill="#111" text-anchor="middle">0.6</text>
+<rect x="262" y="374.0" width="34" height="126.0" rx="4" fill="#bdbdbd"/>
+<text x="279" y="366.0" font-size="14" fill="#111" text-anchor="middle">2.1</text>
+<text x="259" y="526" font-size="15" fill="#555" text-anchor="middle">1,200</text>
+<rect x="334" y="428.0" width="34" height="72.0" rx="4" fill="#f19a2b"/>
+<text x="351" y="420.0" font-size="14" fill="#111" text-anchor="middle">1.2</text>
+<rect x="374" y="326.0" width="34" height="173.99999999999997" rx="4" fill="#bdbdbd"/>
+<text x="391" y="318.0" font-size="14" fill="#111" text-anchor="middle">2.9</text>
+<text x="371" y="526" font-size="15" fill="#555" text-anchor="middle">2,400</text>
+<rect x="446" y="362.0" width="34" height="138.0" rx="4" fill="#f19a2b"/>
+<text x="463" y="354.0" font-size="14" fill="#111" text-anchor="middle">2.3</text>
+<rect x="486" y="248.0" width="34" height="252.0" rx="4" fill="#bdbdbd"/>
+<text x="503" y="240.0" font-size="14" fill="#111" text-anchor="middle">4.2</text>
+<text x="483" y="526" font-size="15" fill="#555" text-anchor="middle">4,800</text>
+<text x="320" y="552" font-size="14" fill="#777" text-anchor="middle">cells per frame</text>
+<rect x="620" y="130" width="520" height="440" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="650" y="172" font-size="21" font-weight="700" fill="#111">Dropped frames of 180 (what users see)</text>
+<line x1="650" y1="500" x2="1110" y2="500" stroke="#999" stroke-width="1.5"/>
+<rect x="670" y="341.0" width="34" height="159.0" rx="4" fill="#f19a2b"/>
+<text x="687" y="333.0" font-size="14" fill="#111" text-anchor="middle">106</text>
+<rect x="710" y="498" width="34" height="2" rx="4" fill="#bdbdbd"/>
+<text x="727" y="490" font-size="14" fill="#111" text-anchor="middle">0</text>
+<text x="707" y="526" font-size="15" fill="#555" text-anchor="middle">600</text>
+<rect x="782" y="230.0" width="34" height="270.0" rx="4" fill="#f19a2b"/>
+<text x="799" y="222.0" font-size="14" fill="#111" text-anchor="middle">180</text>
+<rect x="822" y="498" width="34" height="2" rx="4" fill="#bdbdbd"/>
+<text x="839" y="490" font-size="14" fill="#111" text-anchor="middle">0</text>
+<text x="819" y="526" font-size="15" fill="#555" text-anchor="middle">1,200</text>
+<rect x="894" y="230.0" width="34" height="270.0" rx="4" fill="#f19a2b"/>
+<text x="911" y="222.0" font-size="14" fill="#111" text-anchor="middle">180</text>
+<rect x="934" y="498" width="34" height="2" rx="4" fill="#bdbdbd"/>
+<text x="951" y="490" font-size="14" fill="#111" text-anchor="middle">0</text>
+<text x="931" y="526" font-size="15" fill="#555" text-anchor="middle">2,400</text>
+<rect x="1006" y="230.0" width="34" height="270.0" rx="4" fill="#f19a2b"/>
+<text x="1023" y="222.0" font-size="14" fill="#111" text-anchor="middle">180</text>
+<rect x="1046" y="498" width="34" height="2" rx="4" fill="#bdbdbd"/>
+<text x="1063" y="490" font-size="14" fill="#111" text-anchor="middle">0</text>
+<text x="1043" y="526" font-size="15" fill="#555" text-anchor="middle">4,800</text>
+<text x="880" y="552" font-size="14" fill="#777" text-anchor="middle">cells per frame</text>
+<rect x="60" y="596" width="16" height="16" rx="3" fill="#f19a2b"/><text x="84" y="610" font-size="16" fill="#111">dom</text>
+<rect x="150" y="596" width="16" height="16" rx="3" fill="#bdbdbd"/><text x="174" y="610" font-size="16" fill="#111">canvas2d</text>
+</svg>
