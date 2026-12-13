@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect x="60" y="60" width="510" height="520" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <text x="90" y="104" font-size="15" fill="#999" font-weight="600">ASSUMED IN docs/plan.md</text>
+  <text x="90" y="140" font-size="24" font-weight="600" fill="#111">Agents SDK contract</text>
+  <text x="90" y="200" font-size="17" fill="#333">WebSocket</text>
+  <text x="90" y="226" font-size="15" fill="#666" font-family="JetBrains Mono, monospace">wss://host/agents/agent-session/{id}</text>
+  <text x="90" y="282" font-size="17" fill="#333">RPC</text>
+  <text x="90" y="308" font-size="15" fill="#666" font-family="JetBrains Mono, monospace">{ type: "rpc", id, method, args }</text>
+  <text x="90" y="364" font-size="17" fill="#333">State sync, both ways</text>
+  <text x="90" y="390" font-size="15" fill="#666" font-family="JetBrains Mono, monospace">{ type: "cf_agent_state", state }</text>
+  <text x="90" y="446" font-size="17" fill="#333">Client tools run on the Mac</text>
+  <text x="90" y="472" font-size="15" fill="#666">clipboard, screenshot, file picker</text>
+  <text x="90" y="540" font-size="15" fill="#999">what the companion was built for</text>
+  <rect x="630" y="60" width="510" height="520" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+  <text x="660" y="104" font-size="15" fill="#f19a2b" font-weight="600">SHIPPED IN src/index.ts</text>
+  <text x="660" y="140" font-size="24" font-weight="600" fill="#111">Four routes</text>
+  <text x="660" y="200" font-size="17" fill="#333">POST /run</text>
+  <text x="660" y="226" font-size="15" fill="#666">text/event-stream of JSON events</text>
+  <text x="660" y="282" font-size="17" fill="#333">GET /status</text>
+  <text x="660" y="308" font-size="15" fill="#666">session state as JSON</text>
+  <text x="660" y="364" font-size="17" fill="#333">GET /  and  OPTIONS</text>
+  <text x="660" y="390" font-size="15" fill="#666">demo page, CORS preflight</text>
+  <text x="660" y="446" font-size="17" fill="#333">Everything else</text>
+  <text x="660" y="472" font-size="15" fill="#666">404, including /agents/...</text>
+  <text x="660" y="540" font-size="15" fill="#999">no RPC, no state sync, no client tools</text>
+  <text x="600" y="618" font-size="16" fill="#666" text-anchor="middle">Same day, same author, two different contracts.</text>
+</svg>
