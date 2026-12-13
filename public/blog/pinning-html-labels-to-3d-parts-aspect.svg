@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="70" font-size="28" font-weight="600" fill="#111">Same point, two preserveAspectRatio values</text>
+  <text x="60" y="104" font-size="18" fill="#555">Projected anchor at x = 80%, on a canvas wider than it is tall</text>
+
+  <rect x="60" y="150" width="520" height="400" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="84" y="188" font-size="20" font-weight="600" fill="#111">meet (current)</text>
+  <rect x="84" y="210" width="472" height="270" fill="#f6f5f3" stroke="#ccc" stroke-width="1.5"/>
+  <rect x="185" y="210" width="270" height="270" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="195" y="232" font-size="13" fill="#777">viewBox 100x100</text>
+  <circle cx="401" cy="345" r="9" fill="#f19a2b"/>
+  <line x1="461.6" y1="300" x2="461.6" y2="390" stroke="#111" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <circle cx="461.6" cy="345" r="9" fill="none" stroke="#111" stroke-width="2"/>
+  <text x="84" y="516" font-size="16" fill="#333">Arrow lands at 80% of a centered square</text>
+  <text x="84" y="538" font-size="16" fill="#333">(filled), not 80% of the canvas (ring).</text>
+
+  <rect x="620" y="150" width="520" height="400" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="644" y="188" font-size="20" font-weight="600" fill="#111">none</text>
+  <rect x="644" y="210" width="472" height="270" fill="#f6f5f3" stroke="#ccc" stroke-width="1.5"/>
+  <rect x="644" y="210" width="472" height="270" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="654" y="232" font-size="13" fill="#777">viewBox stretched to canvas</text>
+  <circle cx="1021.6" cy="345" r="9" fill="#f19a2b"/>
+  <circle cx="1021.6" cy="345" r="15" fill="none" stroke="#111" stroke-width="2"/>
+  <text x="644" y="516" font-size="16" fill="#333">Point and canvas agree. Strokes stay thin</text>
+  <text x="644" y="538" font-size="16" fill="#333">(non-scaling-stroke); arrowheads stretch.</text>
+</svg>
