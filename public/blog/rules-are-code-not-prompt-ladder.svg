@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker>
+  <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f19a2b"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="66" font-size="26" font-weight="700" fill="#111">CAUTION = ['drop', 'wait', 'async', 'meet']</text>
+  <text x="60" y="100" font-size="19" fill="#555">cap(max) lowers the call to max if it is above it. There is no raise().</text>
+  <g font-size="24" font-weight="600" fill="#111">
+    <rect x="420" y="140" width="360" height="86" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="600" y="192" text-anchor="middle">Meet</text>
+    <rect x="420" y="250" width="360" height="86" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="600" y="302" text-anchor="middle">Async</text>
+    <rect x="420" y="360" width="360" height="86" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="600" y="412" text-anchor="middle">Wait</text>
+    <rect x="420" y="470" width="360" height="86" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="600" y="522" text-anchor="middle">Drop</text>
+  </g>
+  <g font-size="17" fill="#555">
+    <text x="400" y="190" text-anchor="end">least cautious</text>
+    <text x="400" y="520" text-anchor="end">most cautious</text>
+  </g>
+  <!-- model proposal -->
+  <rect x="60" y="250" width="250" height="86" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="185" y="287" font-size="20" font-weight="600" fill="#111" text-anchor="middle">model proposes</text>
+  <text x="185" y="315" font-size="17" fill="#555" text-anchor="middle">any rung</text>
+  <line x1="310" y1="280" x2="415" y2="190" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="310" y1="293" x2="415" y2="293" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="310" y1="306" x2="415" y2="400" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="300" y1="336" x2="415" y2="505" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <!-- caps down -->
+  <path d="M800 183 C 880 183, 880 293, 800 293" fill="none" stroke="#f19a2b" stroke-width="2.5" marker-end="url(#o)"/>
+  <text x="890" y="245" font-size="18" fill="#111">cap('async')</text>
+  <path d="M800 300 C 880 300, 880 403, 800 403" fill="none" stroke="#f19a2b" stroke-width="2.5" marker-end="url(#o)"/>
+  <text x="890" y="358" font-size="18" fill="#111">cap('wait')</text>
+  <path d="M800 410 C 900 410, 900 513, 800 513" fill="none" stroke="#f19a2b" stroke-width="2.5" marker-end="url(#o)"/>
+  <text x="910" y="468" font-size="18" fill="#111">cap('drop')</text>
+  <!-- crossed up arrow -->
+  <line x1="1070" y1="500" x2="1070" y2="200" stroke="#ccc" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <line x1="1048" y1="330" x2="1092" y2="374" stroke="#c0392b" stroke-width="3"/>
+  <line x1="1092" y1="330" x2="1048" y2="374" stroke="#c0392b" stroke-width="3"/>
+  <text x="1070" y="185" font-size="17" fill="#555" text-anchor="middle">no path up</text>
+</svg>
