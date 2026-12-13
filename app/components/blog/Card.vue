@@ -3,7 +3,7 @@
     v-if="variant === 'compact'"
     :to="article.path"
     :data-testid="`${testDomain}-row-${rowId}`"
-    class="group flex items-center justify-between gap-4 border-t border-zinc-200 py-2.5 text-sm transition-colors duration-200 hover:bg-zinc-50 dark:border-zinc-800 dark:hover:bg-white/[0.03]"
+    class="group flex items-center justify-between gap-4 border-t border-zinc-100 py-2.5 text-sm transition-colors duration-200 hover:bg-zinc-50 dark:border-zinc-900 dark:hover:bg-white/[0.03]"
   >
     <span class="line-clamp-1 text-zinc-900 transition-colors duration-200 group-hover:text-zinc-600 dark:text-zinc-100 dark:group-hover:text-zinc-300">
       {{ article.title }}

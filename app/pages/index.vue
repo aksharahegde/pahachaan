@@ -55,7 +55,7 @@
           :key="experiment.id"
           :to="experiment.url"
           :data-testid="`portfolio-experiment-row-${experiment.id}`"
-          class="group grid grid-cols-[1fr_24px] gap-3 border-t border-zinc-200 py-2.5 text-[13px] transition-colors duration-200 hover:bg-zinc-50 dark:border-zinc-800 dark:hover:bg-white/[0.03] md:items-center"
+          class="group grid grid-cols-[1fr_24px] gap-3 border-t border-zinc-100 py-2.5 text-[13px] transition-colors duration-200 hover:bg-zinc-50 dark:border-zinc-900 dark:hover:bg-white/[0.03] md:items-center"
         >
           <div class="min-w-0">
             <h3 class="text-sm font-semibold text-zinc-950 dark:text-zinc-50">{{ experiment.title }}</h3>
@@ -124,7 +124,7 @@
           :key="item.id"
           :to="item.url"
           :data-testid="`portfolio-toolkit-row-${item.id}`"
-          class="group grid grid-cols-[20px_1fr_16px] items-center gap-4 border-t border-zinc-200 py-2.5 text-[13px] transition-colors duration-200 hover:bg-zinc-50 dark:border-zinc-800 dark:hover:bg-white/[0.03]"
+          class="group grid grid-cols-[20px_1fr_16px] items-center gap-4 border-t border-zinc-100 py-2.5 text-[13px] transition-colors duration-200 hover:bg-zinc-50 dark:border-zinc-900 dark:hover:bg-white/[0.03]"
         >
           <UIcon :name="item.icon" class="size-4 text-zinc-700 dark:text-zinc-300" />
           <div class="min-w-0">
