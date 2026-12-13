@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<text x="60" y="62" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="600" fill="#111">vue-glow 2.0.0 vs nuxt-glow 2.0.1</text>
+<rect x="60" y="90" width="1080" height="510" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="90" y="132" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#999"></text>
+<text x="400" y="132" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111">vue-glow</text>
+<text x="770" y="132" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111">nuxt-glow</text>
+<line x1="60" y1="150" x2="1140" y2="150" stroke="#eeeeee" stroke-width="1.5"/>
+<text x="90" y="184" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#555">Pointer position</text>
+<text x="400" y="184" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#c0392b">e.layerX / layerY</text>
+<text x="770" y="184" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#111">clientX − rect.left</text>
+<line x1="60" y1="205" x2="1140" y2="205" stroke="#eeeeee" stroke-width="1.5"/>
+<text x="90" y="239" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#555">Unmount with v-if</text>
+<text x="400" y="239" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#c0392b">throws on null ref</text>
+<text x="770" y="239" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#111">guarded</text>
+<line x1="60" y1="260" x2="1140" y2="260" stroke="#eeeeee" stroke-width="1.5"/>
+<text x="90" y="294" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#555">Component style</text>
+<text x="400" y="294" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#111">JS, options + setup()</text>
+<text x="770" y="294" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#111">script setup, TypeScript</text>
+<line x1="60" y1="315" x2="1140" y2="315" stroke="#eeeeee" stroke-width="1.5"/>
+<text x="90" y="349" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#555">Build output</text>
+<text x="400" y="349" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#111">UMD only</text>
+<text x="770" y="349" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#111">ESM .mjs + .d.mts</text>
+<line x1="60" y1="370" x2="1140" y2="370" stroke="#eeeeee" stroke-width="1.5"/>
+<text x="90" y="404" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#555">Tailwind v4</text>
+<text x="400" y="404" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#c0392b">@plugin (v3 JS plugin)</text>
+<text x="770" y="404" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#111">@custom-variant + @theme inline</text>
+<line x1="60" y1="425" x2="1140" y2="425" stroke="#eeeeee" stroke-width="1.5"/>
+<text x="90" y="459" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#555">Vue</text>
+<text x="400" y="459" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#111">in dependencies</text>
+<text x="770" y="459" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#111">comes from the Nuxt app</text>
+<line x1="60" y1="480" x2="1140" y2="480" stroke="#eeeeee" stroke-width="1.5"/>
+<text x="90" y="514" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#555">position: relative</text>
+<text x="400" y="514" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#111">inline style</text>
+<text x="770" y="514" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#111">relative class</text>
+<line x1="60" y1="535" x2="1140" y2="535" stroke="#eeeeee" stroke-width="1.5"/>
+<text x="90" y="569" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#555">Tests</text>
+<text x="400" y="569" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#111">none</text>
+<text x="770" y="569" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#111">one SSR smoke test</text>
+</svg>
