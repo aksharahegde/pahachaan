@@ -8,7 +8,7 @@
         target="_blank"
         external
         :data-testid="affiliate.testId"
-        class="group grid grid-cols-[1fr_20px] gap-4 rounded-xl border border-zinc-200 p-4 text-[12px] transition hover:bg-white/40 dark:border-zinc-800 dark:hover:bg-white/5"
+        class="group grid grid-cols-[1fr_20px] gap-4 rounded-xl border border-zinc-100 p-4 text-[12px] transition hover:bg-white/40 dark:border-zinc-900 dark:hover:bg-white/5"
       >
         <div>
           <p class="font-semibold text-zinc-950 dark:text-zinc-50">{{ affiliate.title }}</p>
@@ -54,7 +54,7 @@
       Affiliate links. I may earn a commission at no cost to you.
     </p>
 
-    <div class="flex flex-col gap-3 border-t border-zinc-200 pt-4 dark:border-zinc-800 md:flex-row md:items-center md:justify-between">
+    <div class="flex flex-col gap-3 border-t border-zinc-100 pt-4 dark:border-zinc-900 md:flex-row md:items-center md:justify-between">
       <div class="flex items-center gap-4">
         <SharedOpenstatusWidget />
         <NuxtLink
