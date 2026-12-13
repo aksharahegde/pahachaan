@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="66" font-size="28" font-weight="700" fill="#111">Two resolutions, one broken chain</text>
+  <text x="60" y="100" font-size="18" fill="#666">What each package asks for, and what yarn installs</text>
+  <g font-size="18" fill="#111">
+    <rect x="60" y="150" width="230" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="84" y="192" font-weight="700">browserify 17</text>
+    <text x="84" y="222" font-size="15" fill="#555">asks glob ^7.1.0</text>
+    <rect x="350" y="150" width="230" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="374" y="192" font-weight="700">glob 14.0.7</text>
+    <text x="374" y="222" font-size="15" fill="#555">asks minimatch ^11</text>
+    <rect x="640" y="150" width="230" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="664" y="192" font-weight="700">minimatch 11.0.10</text>
+    <text x="664" y="222" font-size="15" fill="#555">asks brace-expansion ^5</text>
+    <rect x="930" y="150" width="210" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+    <text x="954" y="192" font-weight="700">brace-expansion</text>
+    <text x="954" y="222" font-size="15" fill="#555">gets 1.1.21</text>
+  </g>
+  <g stroke="#999" stroke-width="2" marker-end="url(#a)">
+    <line x1="290" y1="205" x2="344" y2="205"/><line x1="580" y1="205" x2="634" y2="205"/><line x1="870" y1="205" x2="924" y2="205"/>
+  </g>
+  <g font-size="14" fill="#b26a10" text-anchor="middle">
+    <text x="320" y="290">resolution</text><text x="320" y="308">"glob": "^14.0.6"</text>
+    <text x="900" y="290">resolution</text><text x="900" y="308">"brace-expansion": "1.1.21"</text>
+  </g>
+  <rect x="640" y="350" width="500" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="664" y="390" font-size="18" font-weight="700" fill="#111">minimatch("a.js", "*.{js,css}")</text>
+  <text x="664" y="420" font-size="15" fill="#555" font-family="ui-monospace, Menlo, monospace">TypeError: brace_expansion_1.expand</text>
+  <text x="664" y="442" font-size="15" fill="#555" font-family="ui-monospace, Menlo, monospace">is not a function</text>
+  <line x1="755" y1="260" x2="755" y2="344" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="60" y="350" width="520" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="84" y="390" font-size="18" font-weight="700" fill="#111">Why the build still works</text>
+  <text x="84" y="420" font-size="15" fill="#555">glob is only required by browserify's bin/args.js (CLI).</text>
+  <text x="84" y="442" font-size="15" fill="#555">gulpfile.js calls browserify's API, which never loads it.</text>
+  <text x="60" y="540" font-size="16" fill="#555">Each pin quiets an audit. Nothing checks that the receiving package can still use it.</text>
+</svg>
