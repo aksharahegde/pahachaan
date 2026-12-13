@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#999"/>
+    </marker>
+    <style>
+      .t{font-size:19px;font-weight:600;fill:#111}
+      .m{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:17px;fill:#111}
+      .s{font-size:14px;fill:#666}
+      .box{fill:#fff;stroke:#e5e5e5;stroke-width:1.5}
+      .e{fill:none;stroke:#999;stroke-width:1.5}
+      .cell{fill:#f6f5f3;stroke:#e5e5e5;stroke-width:1}
+      .n{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:15px;fill:#111}
+    </style>
+  </defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+
+  <!-- id -->
+  <rect x="40" y="260" width="190" height="110" rx="14" class="box"/>
+  <text x="135" y="302" class="t" text-anchor="middle">MediaStore id</text>
+  <text x="135" y="332" class="m" text-anchor="middle">_ID: Long</text>
+  <text x="135" y="355" class="s" text-anchor="middle">e.g. 1042</text>
+
+  <path d="M230 300 C 260 300, 260 170, 290 170" class="e" marker-end="url(#a)"/>
+  <path d="M230 330 C 260 330, 260 470, 290 470" class="e" marker-end="url(#a)"/>
+
+  <!-- top lane: rotation -->
+  <text x="292" y="98" class="s">ROTATION</text>
+  <rect x="292" y="120" width="170" height="100" rx="14" class="box"/>
+  <text x="377" y="162" class="m" text-anchor="middle">id mod 8</text>
+  <text x="377" y="190" class="s" text-anchor="middle">1042 → 2</text>
+
+  <path d="M462 170 H498" class="e" marker-end="url(#a)"/>
+  <rect x="500" y="120" width="370" height="100" rx="14" class="box"/>
+  <text x="520" y="148" class="s">ANGLES (degrees)</text>
+  <g>
+    <rect x="520" y="160" width="40" height="40" rx="6" class="cell"/><text x="540" y="186" class="n" text-anchor="middle">-3.5</text>
+    <rect x="563" y="160" width="40" height="40" rx="6" class="cell"/><text x="583" y="186" class="n" text-anchor="middle">2.4</text>
+    <rect x="606" y="160" width="40" height="40" rx="6" fill="#fff" stroke="#f19a2b" stroke-width="2"/><text x="626" y="186" class="n" text-anchor="middle">-1.6</text>
+    <rect x="649" y="160" width="40" height="40" rx="6" class="cell"/><text x="669" y="186" class="n" text-anchor="middle">3.2</text>
+    <rect x="692" y="160" width="40" height="40" rx="6" class="cell"/><text x="712" y="186" class="n" text-anchor="middle">-2.7</text>
+    <rect x="735" y="160" width="40" height="40" rx="6" class="cell"/><text x="755" y="186" class="n" text-anchor="middle">1.8</text>
+    <rect x="778" y="160" width="40" height="40" rx="6" class="cell"/><text x="798" y="186" class="n" text-anchor="middle">-3.0</text>
+    <rect x="821" y="160" width="40" height="40" rx="6" class="cell"/><text x="841" y="186" class="n" text-anchor="middle">2.9</text>
+  </g>
+
+  <path d="M870 170 H906" class="e" marker-end="url(#a)"/>
+  <rect x="908" y="120" width="252" height="100" rx="14" class="box"/>
+  <text x="1034" y="152" class="m" text-anchor="middle">× tiltFactor</text>
+  <text x="1034" y="178" class="s" text-anchor="middle">OFF 0 · SUBTLE 0.45</text>
+  <text x="1034" y="198" class="s" text-anchor="middle">LIVELY 1 (default)</text>
+
+  <path d="M1034 220 V266" class="e" marker-end="url(#a)"/>
+  <rect x="908" y="268" width="252" height="90" rx="14" class="box"/>
+  <text x="1034" y="306" class="m" text-anchor="middle">graphicsLayer {</text>
+  <text x="1034" y="332" class="m" text-anchor="middle">rotationZ = … }</text>
+
+  <!-- bottom lane: tape -->
+  <text x="292" y="398" class="s">TAPE</text>
+  <rect x="292" y="420" width="250" height="100" rx="14" class="box"/>
+  <text x="417" y="462" class="m" text-anchor="middle">(id / 3 + 1) mod 4</text>
+  <text x="417" y="490" class="s" text-anchor="middle">1042 → (347 + 1) mod 4 = 0</text>
+
+  <path d="M542 470 H578" class="e" marker-end="url(#a)"/>
+  <rect x="580" y="420" width="400" height="100" rx="14" class="box"/>
+  <text x="600" y="448" class="s">TapeStyle.entries</text>
+  <rect x="600" y="460" width="82" height="40" rx="6" fill="#fff" stroke="#f19a2b" stroke-width="2"/><text x="641" y="486" class="n" text-anchor="middle">NONE</text>
+  <rect x="690" y="460" width="90" height="40" rx="6" class="cell"/><text x="735" y="486" class="n" text-anchor="middle">CENTER</text>
+  <rect x="788" y="460" width="82" height="40" rx="6" class="cell"/><text x="829" y="486" class="n" text-anchor="middle">LEFT</text>
+  <rect x="878" y="460" width="88" height="40" rx="6" class="cell"/><text x="922" y="486" class="n" text-anchor="middle">RIGHT</text>
+
+  <text x="40" y="590" class="s">No Random, no stored state. Same id in, same tilt and tape out, on every screen and after every restart.</text>
+</svg>
