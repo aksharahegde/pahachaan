@@ -2,7 +2,7 @@
 title: "Porting a React component without touching the engine"
 description: How I ported Fayaz Ahmed's robot-heads to Vue by keeping about 1,800 lines of framework-free renderer byte-for-byte and rewriting only the 167-line wrapper around it.
 path: /blog/porting-react-without-touching-the-engine
-published: 2027-01-17T12:00:00.000Z
+published: 2026-11-30T12:00:00.000Z
 category: open-source
 cover: /blog/porting-react-without-touching-the-engine.png
 thumbnail: /blog/thumbnails/porting-react-without-touching-the-engine.png
