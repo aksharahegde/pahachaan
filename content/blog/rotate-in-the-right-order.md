@@ -2,7 +2,7 @@
 title: "Rotate in the right order: a laptop checklist after a poisoned dependency"
 description: After a bad npm install, the reflex is to rotate every token. If the payload left something behind that runs again, the new tokens go the same way. Here's the order I'd follow, with the commands to find what's still running.
 path: /blog/rotate-in-the-right-order
-published: 2027-03-07T12:00:00.000Z
+published: 2026-08-07T12:00:00.000Z
 category: engineering
 cover: /blog/rotate-in-the-right-order.png
 thumbnail: /blog/thumbnails/rotate-in-the-right-order.png
