@@ -2,7 +2,7 @@
 title: "The rules are code, not prompt"
 description: In should-we-meet, a model proposes whether to book a client meeting and a small function decides. Every rule in it can only move the call toward caution, so nothing can promote a thread to Meet.
 path: /blog/rules-are-code-not-prompt
-published: 2027-01-18T12:00:00.000Z
+published: 2026-09-22T12:00:00.000Z
 category: ai
 cover: /blog/rules-are-code-not-prompt.png
 thumbnail: /blog/thumbnails/rules-are-code-not-prompt.png
