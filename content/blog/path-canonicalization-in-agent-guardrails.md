@@ -2,7 +2,7 @@
 title: "Path canonicalization is the hard part of an agent guardrail"
 description: My agent guard blocks edits to .env and other protected paths. Matching the pattern took one line. Working out which file a path actually names took four fixes in nine minutes.
 path: /blog/path-canonicalization-in-agent-guardrails
-published: 2027-01-10T12:00:00.000Z
+published: 2026-11-19T12:00:00.000Z
 category: ai
 cover: /blog/path-canonicalization-in-agent-guardrails.png
 thumbnail: /blog/thumbnails/path-canonicalization-in-agent-guardrails.png
