@@ -2,7 +2,7 @@
 title: "A gallery app that never copies your photos"
 description: Memory Wall reads Android's MediaStore live and keeps only its own metadata in Room, keyed by the photo's id. How that works, how deletes go through the system, the DataStore bug that re-showed onboarding on every launch, and where the id key leaks.
 path: /blog/never-copying-photos-mediastore
-published: 2027-01-22T12:00:00.000Z
+published: 2026-08-04T12:00:00.000Z
 category: engineering
 cover: /blog/never-copying-photos-mediastore.png
 thumbnail: /blog/thumbnails/never-copying-photos-mediastore.png
