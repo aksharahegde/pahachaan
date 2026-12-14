@@ -2,7 +2,7 @@
 title: "The spec is the contract: making /clear between agent stages safe"
 description: claude-factory clears the agent's context between pipeline stages. That only works because every stage reads one spec file instead of the chat, and every loop has a number on it.
 path: /blog/the-spec-is-the-contract
-published: 2027-01-11T12:00:00.000Z
+published: 2026-12-08T12:00:00.000Z
 category: ai
 cover: /blog/the-spec-is-the-contract.png
 thumbnail: /blog/thumbnails/the-spec-is-the-contract.png
