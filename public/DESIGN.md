@@ -89,6 +89,11 @@ typography:
     fontWeight: 600
     lineHeight: 1.4
     letterSpacing: 0.18em
+  code:
+    fontFamily: "Geist Mono"
+    fontSize: 14px
+    fontWeight: 400
+    lineHeight: 1.71
 spacing:
   unit: 4px
   xs: 4px
@@ -212,13 +217,14 @@ Tailwind mapping: `text-zinc-950` → `{colors.on-surface-light}`, `text-zinc-70
 
 ## Typography
 
-Three font roles, used consistently:
+Four font roles, used consistently:
 
 | Role | Token | Usage |
 | --- | --- | --- |
 | **Serif** | `page-title`, `section-title`, `article-title` | Page titles, section headings, site wordmark, article headlines |
 | **Sans** | `body-sans`, `body-row`, `nav`, `kicker` | Body copy, navigation, metadata, list rows (Barlow) |
 | **Display** | `display-heading`, `display-kicker` | Editorial utility classes, lab cards, MDC hero blocks (JetBrains Mono) |
+| **Code** | `code` | Article and Uses code blocks (Geist Mono), Shiki-highlighted with `github-light-default` / `github-dark-default` |
 
 ### Scale
 
