@@ -2,7 +2,7 @@
 title: "Stale-while-revalidate for LLM classification"
 description: How YuktiMail's smart inboxes return cached LLM matches instantly and re-run classification in the background, with a SQLite column as the lock, and where that simple design leaks.
 path: /blog/stale-while-revalidate-for-llm-classification
-published: 2027-01-31T12:00:00.000Z
+published: 2026-03-17T12:00:00.000Z
 category: ai
 cover: /blog/stale-while-revalidate-for-llm-classification.png
 thumbnail: /blog/thumbnails/stale-while-revalidate-for-llm-classification.png
