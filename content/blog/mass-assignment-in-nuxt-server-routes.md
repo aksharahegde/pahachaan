@@ -2,7 +2,7 @@
 title: "Mass assignment in a Nuxt server route over Supabase"
 description: An old journaling side project scoped every read to the signed-in user, then spread the raw request body into its insert. What that one spread lets a client set, and why the server route isn't the real boundary anyway.
 path: /blog/mass-assignment-in-nuxt-server-routes
-published: 2027-02-07T12:00:00.000Z
+published: 2026-12-13T12:00:00.000Z
 category: engineering
 cover: /blog/mass-assignment-in-nuxt-server-routes.png
 thumbnail: /blog/thumbnails/mass-assignment-in-nuxt-server-routes.png
