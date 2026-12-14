@@ -2,7 +2,7 @@
 title: "Subagents all the way down"
 description: In two months Claude Code got nested subagents, background subagents by default, fork mode and cross-session messaging. What each one does to your context and your token bill, and how I'd configure them.
 path: /blog/subagents-all-the-way-down
-published: 2027-02-16T12:00:00.000Z
+published: 2026-11-25T12:00:00.000Z
 category: ai
 cover: /blog/subagents-all-the-way-down.png
 thumbnail: /blog/thumbnails/subagents-all-the-way-down.png
