@@ -2,7 +2,7 @@
 title: "Trying Vue Vapor mode without betting production on it"
 description: Vapor mode opts in one component at a time, but the Vue release it needs is a release candidate for your whole app. What Vapor is, what the RC label actually costs, how Nuxt wires it up, and how I'd try it safely.
 path: /blog/trying-vue-vapor-without-betting-production
-published: 2027-03-14T12:00:00.000Z
+published: 2026-12-12T12:00:00.000Z
 category: engineering
 cover: /blog/trying-vue-vapor-without-betting-production.png
 thumbnail: /blog/thumbnails/trying-vue-vapor-without-betting-production.png
