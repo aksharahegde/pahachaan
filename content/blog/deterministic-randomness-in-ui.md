@@ -2,7 +2,7 @@
 title: "Deterministic randomness: tilted polaroids that never jump"
 description: Memory Wall shows your photos as tilted polaroids. The tilt has to look random and never change, so it comes from the photo's MediaStore id and a fixed table of eight angles, not from Random.
 path: /blog/deterministic-randomness-in-ui
-published: 2027-01-21T12:00:00.000Z
+published: 2026-08-03T12:00:00.000Z
 category: engineering
 cover: /blog/deterministic-randomness-in-ui.png
 thumbnail: /blog/thumbnails/deterministic-randomness-in-ui.png
