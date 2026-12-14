@@ -2,7 +2,7 @@
 title: "A reflected XSS through a theme preference"
 description: CodeQL flagged a high-severity reflected XSS in Django JET Calm's new preferences endpoint. What the flow was, how exploitable it really was, and why the allowlist fixed it while the escape that closed the alert didn't.
 path: /blog/reflected-xss-through-a-theme-preference
-published: 2026-12-19T12:00:00.000Z
+published: 2026-08-12T12:00:00.000Z
 category: open-source
 cover: /blog/reflected-xss-through-a-theme-preference.png
 thumbnail: /blog/thumbnails/reflected-xss-through-a-theme-preference.png
