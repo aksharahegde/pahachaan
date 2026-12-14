@@ -2,7 +2,7 @@
 title: "Parsing seven lockfile formats in one file"
 description: ThreatPkg's dependency scanner reads package-lock, bun.lock, yarn.lock, pnpm-lock, poetry.lock, requirements.txt and package.json with one 470-line file. What each format makes hard, and the cases that file gets wrong, including its own repo's bun.lock.
 path: /blog/parsing-seven-lockfile-formats
-published: 2027-01-03T12:00:00.000Z
+published: 2026-06-15T12:00:00.000Z
 category: engineering
 cover: /blog/parsing-seven-lockfile-formats.png
 thumbnail: /blog/thumbnails/parsing-seven-lockfile-formats.png
