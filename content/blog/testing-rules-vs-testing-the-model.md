@@ -2,7 +2,7 @@
 title: "Testing the rules is not testing the model"
 description: should-we-meet has a unit suite that runs with no network and no API key, and a live bench that runs ten sample threads through the real model. They answer different questions, and neither answers both.
 path: /blog/testing-rules-vs-testing-the-model
-published: 2027-01-20T12:00:00.000Z
+published: 2026-09-23T12:00:00.000Z
 category: ai
 cover: /blog/testing-rules-vs-testing-the-model.png
 thumbnail: /blog/thumbnails/testing-rules-vs-testing-the-model.png
