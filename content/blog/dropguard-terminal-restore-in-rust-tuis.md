@@ -2,7 +2,7 @@
 title: "DropGuard and cleaner terminal restore in Rust TUIs"
 description: Rust 1.100 stabilized core::mem::DropGuard. In a ratatui app it makes raw mode and the alternate screen come back on every exit path, including the early returns you forgot about.
 path: /blog/dropguard-terminal-restore-in-rust-tuis
-published: 2027-03-20T12:00:00.000Z
+published: 2026-11-13T12:00:00.000Z
 category: engineering
 cover: /blog/dropguard-terminal-restore-in-rust-tuis.png
 thumbnail: /blog/thumbnails/dropguard-terminal-restore-in-rust-tuis.png
