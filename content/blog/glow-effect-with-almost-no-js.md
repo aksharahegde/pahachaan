@@ -2,7 +2,7 @@
 title: "How a pointer glow works with almost no JavaScript"
 description: Inside nuxt-glow. The JavaScript writes two CSS variables per frame, and a duplicated layer with a radial-gradient mask does the drawing. Plus the layerX bug that broke it on positioned children.
 path: /blog/glow-effect-with-almost-no-js
-published: 2027-01-14T12:00:00.000Z
+published: 2026-08-20T12:00:00.000Z
 category: open-source
 cover: /blog/glow-effect-with-almost-no-js.png
 thumbnail: /blog/thumbnails/glow-effect-with-almost-no-js.png
