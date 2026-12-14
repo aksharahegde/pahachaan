@@ -110,3 +110,5 @@ None of this is finished, and a few things annoy me every week:
 The models in this setup are interchangeable. Swap `mimo-v2.6` for something better next month, swap Codex for whatever ships next, and the day looks the same.
 
 What holds it together is the boring layer around the models: a spec to review against, memory I approve before agents see it, a timeline that shows where time went, and cleanup that runs at the right moment with the right amount of permission. That layer is where most of my improvements have come from, and it's where the next ones will come from too.
+
+One more thing: I recently started using [T3 Code](https://t3.codes), and I'm liking it more than I expected. That deserves its own write-up, though, so I'll save my experience with it for another day.
