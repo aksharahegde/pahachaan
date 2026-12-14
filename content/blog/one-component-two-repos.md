@@ -2,7 +2,7 @@
 title: "One component, two repos: what drifted between vue-glow and nuxt-glow"
 description: I published the same glow component as a Nuxt module and a Vue plugin two days apart in 2023. Three years later, the Nuxt version has fixes the Vue version never got. Here's the diff, and why it happened.
 path: /blog/one-component-two-repos
-published: 2027-01-16T12:00:00.000Z
+published: 2026-10-27T12:00:00.000Z
 category: open-source
 cover: /blog/one-component-two-repos.png
 thumbnail: /blog/thumbnails/one-component-two-repos.png
