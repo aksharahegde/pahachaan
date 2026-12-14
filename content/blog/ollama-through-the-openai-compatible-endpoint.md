@@ -2,7 +2,7 @@
 title: "Dropping a provider package for Ollama's OpenAI-compatible endpoint"
 description: Why YuktiMail talks to Ollama through createOpenAI and /v1 instead of a dedicated provider, what that costs compared to a native provider, and a Responses API detail I missed.
 path: /blog/ollama-through-the-openai-compatible-endpoint
-published: 2027-02-01T12:00:00.000Z
+published: 2026-03-17T12:00:00.000Z
 category: ai
 cover: /blog/ollama-through-the-openai-compatible-endpoint.png
 thumbnail: /blog/thumbnails/ollama-through-the-openai-compatible-endpoint.png
