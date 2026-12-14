@@ -2,7 +2,7 @@
 title: "Running an agent router on an 8B model"
 description: How brainmail routes chat messages with regex patterns and llama-3.1-8b-instruct on Workers AI, why a small model is enough when every tool is read-only, and where the boundary tags around email content don't hold.
 path: /blog/agent-router-on-an-8b-model
-published: 2026-12-25T12:00:00.000Z
+published: 2026-06-16T12:00:00.000Z
 category: ai
 cover: /blog/agent-router-on-an-8b-model.png
 thumbnail: /blog/thumbnails/agent-router-on-an-8b-model.png
