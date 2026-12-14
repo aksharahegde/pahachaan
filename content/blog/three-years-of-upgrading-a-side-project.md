@@ -2,7 +2,7 @@
 title: "Three years of keeping a small side project alive"
 description: easynpm started in 2023 on SvelteKit 1 and now runs on Svelte 5, Kit 3, Vite 8 and Tailwind 4. Most of the commits since launch are upgrades. Here's what each round cost, from a Node version flip-flop to an upgrade that had to land as one commit.
 path: /blog/three-years-of-upgrading-a-side-project
-published: 2027-01-08T12:00:00.000Z
+published: 2026-12-14T12:00:00.000Z
 category: open-source
 cover: /blog/three-years-of-upgrading-a-side-project.png
 thumbnail: /blog/thumbnails/three-years-of-upgrading-a-side-project.png
