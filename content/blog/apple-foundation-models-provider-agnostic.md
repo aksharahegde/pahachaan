@@ -2,7 +2,7 @@
 title: "Apple's Foundation Models as a provider-agnostic Swift API"
 description: At WWDC26 Apple opened the Foundation Models framework to any model that conforms to its LanguageModel protocol. How the protocol works, what a real provider package looks like, and what you give up by going through it.
 path: /blog/apple-foundation-models-provider-agnostic
-published: 2027-03-01T12:00:00.000Z
+published: 2026-07-01T12:00:00.000Z
 category: ai
 cover: /blog/apple-foundation-models-provider-agnostic.png
 thumbnail: /blog/thumbnails/apple-foundation-models-provider-agnostic.png
