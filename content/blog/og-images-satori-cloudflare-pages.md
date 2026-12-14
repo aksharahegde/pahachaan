@@ -2,7 +2,7 @@
 title: "Dynamic OG images on Cloudflare Pages and the font that wouldn't load"
 description: The Monochrome landing page renders its share card on the fly with satori and resvg on Cloudflare Pages. The fonts needed one config flag, and the reason I wrote down for it doesn't quite match the docs.
 path: /blog/og-images-satori-cloudflare-pages
-published: 2027-01-26T12:00:00.000Z
+published: 2026-07-02T12:00:00.000Z
 category: engineering
 cover: /blog/og-images-satori-cloudflare-pages.png
 thumbnail: /blog/thumbnails/og-images-satori-cloudflare-pages.png
