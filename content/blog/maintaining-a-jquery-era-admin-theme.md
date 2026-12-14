@@ -2,7 +2,7 @@
 title: "Maintaining a 2015 admin theme in 2026 is mostly supply-chain work"
 description: Most of what I committed to Django JET Calm this year was dependency work, not features. What the yarn resolutions actually do, which advisories never reached users, and one pin that would break the build if it ever ran.
 path: /blog/maintaining-a-jquery-era-admin-theme
-published: 2026-12-18T12:00:00.000Z
+published: 2026-12-08T12:00:00.000Z
 category: open-source
 cover: /blog/maintaining-a-jquery-era-admin-theme.png
 thumbnail: /blog/thumbnails/maintaining-a-jquery-era-admin-theme.png
