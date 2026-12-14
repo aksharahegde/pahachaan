@@ -2,7 +2,7 @@
 title: "Parsing a log stream you don't control"
 description: lci works out which job and step failed by reading act's output, and that output includes whatever your workflow prints. Here's how the parser keeps step output from faking a pass, and why long lines never reach the regexes.
 path: /blog/parsing-act-output-safely
-published: 2027-01-05T12:00:00.000Z
+published: 2026-12-12T12:00:00.000Z
 category: engineering
 cover: /blog/parsing-act-output-safely.png
 thumbnail: /blog/thumbnails/parsing-act-output-safely.png
