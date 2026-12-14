@@ -76,9 +76,27 @@
   }
 }
 
+/* Shiki emits light-mode token colors inline plus --shiki-dark custom
+   properties; dark mode swaps the tokens and the ProsePre theme paints the
+   muted code surface. */
+.prose pre,
+.prose pre code {
+  font-family: "Geist Mono", ui-monospace, monospace;
+}
+
+.prose pre {
+  background-color: var(--ui-bg-muted) !important;
+}
+
+/* Long unbroken tokens must not widen the article column: let the <pre> own its
+   horizontal scroll instead of pushing the page past the viewport. */
+.prose .comark-content {
+  min-width: 0;
+}
+
 html.dark .shiki span {
   color: var(--shiki-dark) !important;
-  background-color: var(--shiki-dark-bg) !important;
+  background-color: transparent !important;
 }
 
 .only-print {

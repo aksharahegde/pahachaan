@@ -60,6 +60,7 @@ export default defineNuxtConfig({
   fonts: {
     families: [
       { name: "Barlow", weights: [400, 600, 700], global: true },
+      { name: "Geist Mono", weights: [400, 600] },
     ],
   },
 

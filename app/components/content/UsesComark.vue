@@ -1,12 +1,11 @@
 <script setup lang="ts">
-import highlight from "@comark/nuxt/plugins/highlight";
 import { defineMarkdownComponent } from "@comark/vue";
+import { shikiPlugin } from "~/composables/comark";
 import Announcement from "~/components/content/Announcement.vue";
 
-const highlightPlugin = highlight({ themes: { light: "monokai", dark: "monokai" } });
 const UsesMarkdown = defineMarkdownComponent({
   name: "UsesMarkdown",
-  plugins: [highlightPlugin],
+  plugins: [shikiPlugin],
   components: { announcement: Announcement },
 });
 </script>
