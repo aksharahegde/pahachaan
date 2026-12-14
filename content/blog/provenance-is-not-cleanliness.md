@@ -2,7 +2,7 @@
 title: "Provenance isn't cleanliness"
 description: The ChainDrop worm shipped a malicious keyv release with genuine SLSA provenance. What an npm provenance attestation actually records, what it never claimed, and what it's still useful for.
 path: /blog/provenance-is-not-cleanliness
-published: 2027-03-05T12:00:00.000Z
+published: 2026-11-12T12:00:00.000Z
 category: engineering
 cover: /blog/provenance-is-not-cleanliness.png
 thumbnail: /blog/thumbnails/provenance-is-not-cleanliness.png
