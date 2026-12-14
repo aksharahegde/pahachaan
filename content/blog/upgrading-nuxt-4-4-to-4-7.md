@@ -2,7 +2,7 @@
 title: "Upgrading Nuxt 4.4 to 4.7"
 description: This site went from Nuxt 4.4.8 to 4.6.4 in four steps and hasn't taken the last one yet. What each release changed, what actually broke, and how I'd do the jump to 4.7.
 path: /blog/upgrading-nuxt-4-4-to-4-7
-published: 2027-03-12T12:00:00.000Z
+published: 2026-12-09T12:00:00.000Z
 category: engineering
 cover: /blog/upgrading-nuxt-4-4-to-4-7.png
 thumbnail: /blog/thumbnails/upgrading-nuxt-4-4-to-4-7.png
