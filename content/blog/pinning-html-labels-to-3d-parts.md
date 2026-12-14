@@ -2,7 +2,7 @@
 title: "Keeping HTML labels pinned to 3D parts"
 description: How usb-tressa keeps callout arrows attached to the pins of an orbitable 3D USB connector, by projecting named anchor objects to screen space on every render, and the parts of it I'd still fix.
 path: /blog/pinning-html-labels-to-3d-parts
-published: 2027-01-29T12:00:00.000Z
+published: 2026-04-27T12:00:00.000Z
 category: engineering
 cover: /blog/pinning-html-labels-to-3d-parts.png
 thumbnail: /blog/thumbnails/pinning-html-labels-to-3d-parts.png
@@ -107,7 +107,7 @@ There's also one I'd check first if I picked this up again. The overlay SVG uses
 
 *The same projected point under `meet` and `none`. Only one of them matches the canvas.*
 
-I haven't confirmed how visible that is in a browser. The Vercel deployment is currently paused, so I can't pull up the live page and orbit it. It's a reading of the code, not a bug report. The fix would be small: `preserveAspectRatio="none"` stretches the viewBox to the frame, and the strokes already use `vector-effect: non-scaling-stroke`, so lines wouldn't get fat. The arrowhead markers would stretch, which is the trade.
+I haven't confirmed how visible that is in a browser. I haven't pulled up the live page and orbited it to check. It's a reading of the code, not a bug report. The fix would be small: `preserveAspectRatio="none"` stretches the viewBox to the frame, and the strokes already use `vector-effect: non-scaling-stroke`, so lines wouldn't get fat. The arrowhead markers would stretch, which is the trade.
 
 ### What I'd change
 
