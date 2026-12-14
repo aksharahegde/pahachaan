@@ -2,7 +2,7 @@
 title: "MCP went stateless: what the 2026-07-28 spec breaks in your server"
 description: The new MCP revision drops the initialize handshake and session IDs, and puts version, identity and routing on every request. What that breaks in a small hand-written TypeScript server, and two ways to migrate it.
 path: /blog/mcp-went-stateless
-published: 2027-02-22T12:00:00.000Z
+published: 2026-07-28T12:00:00.000Z
 category: ai
 cover: /blog/mcp-went-stateless.png
 thumbnail: /blog/thumbnails/mcp-went-stateless.png
