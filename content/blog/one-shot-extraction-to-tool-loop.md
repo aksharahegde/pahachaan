@@ -2,7 +2,7 @@
 title: "From one-shot extraction to an observe-think-act loop"
 description: The first version of my browser agent could read pages but not use them. Here's why it became structured snapshots plus one Puppeteer tool call per turn, and what that loop costs.
 path: /blog/one-shot-extraction-to-tool-loop
-published: 2026-12-29T12:00:00.000Z
+published: 2026-06-15T12:00:00.000Z
 category: ai
 cover: /blog/one-shot-extraction-to-tool-loop.png
 thumbnail: /blog/thumbnails/one-shot-extraction-to-tool-loop.png
