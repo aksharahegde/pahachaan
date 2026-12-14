@@ -2,7 +2,7 @@
 title: "The DOM was the fastest and the worst at drawing a grid"
 description: A text-rendering spike for a GPU data grid where the DOM had the lowest CPU time per frame and dropped every frame. CPU time is not frame time.
 path: /blog/dom-is-fastest-and-worst-grid-text
-published: 2026-12-20T12:00:00.000Z
+published: 2026-09-01T12:00:00.000Z
 category: engineering
 cover: /blog/dom-is-fastest-and-worst-grid-text.png
 thumbnail: /blog/thumbnails/dom-is-fastest-and-worst-grid-text.png
