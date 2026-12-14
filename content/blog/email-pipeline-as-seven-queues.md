@@ -2,7 +2,7 @@
 title: "Designing an email pipeline as seven Cloudflare Queues"
 description: BrainMail turns each email into a chain of queue messages instead of one long request. Why I split it that way, what the retries and dead-letter queue actually do, and the stage that isn't safe to run twice.
 path: /blog/email-pipeline-as-seven-queues
-published: 2026-12-23T12:00:00.000Z
+published: 2026-06-15T12:00:00.000Z
 category: engineering
 cover: /blog/email-pipeline-as-seven-queues.png
 thumbnail: /blog/thumbnails/email-pipeline-as-seven-queues.png
@@ -16,7 +16,7 @@ If all of that runs in one function, one failure means starting from the top, in
 
 ### What BrainMail is
 
-[BrainMail](https://github.com/aksharahegde/brainmail) is an email workspace I built in June. It connects to Gmail, pulls each message through a processing pipeline, and builds a knowledge graph out of it: companies, contacts, invoices, receipts, subscriptions, trips. On top of that sit hybrid search, a chat with agents, dashboards and automations.
+[BrainMail](https://github.com/aksharahegde/brainmail) is an email workspace I built this past weekend. It connects to Gmail, pulls each message through a processing pipeline, and builds a knowledge graph out of it: companies, contacts, invoices, receipts, subscriptions, trips. On top of that sit hybrid search, a chat with agents, dashboards and automations.
 
 The backend is a single Cloudflare Worker with D1 for data, R2 for raw emails and attachments, Vectorize for embeddings, Workers AI for the models, and seven Cloudflare Queues. This post is about the queues.
 
