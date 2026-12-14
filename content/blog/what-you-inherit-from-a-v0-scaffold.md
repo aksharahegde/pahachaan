@@ -2,7 +2,7 @@
 title: "What you inherit from an AI-generated scaffold"
 description: My feed reader started as a Vercel v0 project and shipped as 1.0.0 with the scaffold's name, 38 dependencies nobody imports, build checks switched off, and a license that contradicts itself. Here's what I found and the checklist I'd run on the next one.
 path: /blog/what-you-inherit-from-a-v0-scaffold
-published: 2027-01-28T12:00:00.000Z
+published: 2026-06-10T12:00:00.000Z
 category: ai
 cover: /blog/what-you-inherit-from-a-v0-scaffold.png
 thumbnail: /blog/thumbnails/what-you-inherit-from-a-v0-scaffold.png
@@ -120,7 +120,7 @@ None of this is hard. It just doesn't happen by itself, because none of it is th
 
 ### What I never verified
 
-- **Whether this is v0's default behavior.** I have one project. I can say what this scaffold contained, not what every v0 export looks like, and the generator may have changed since June.
+- **Whether this is v0's default behavior.** I have one project. I can say what this scaffold contained, not what every v0 export looks like, and the generator may have changed since this one was made.
 - **The exact dependency tree.** I installed with Bun for the type check, which resolves fresh versions. The repo has a `pnpm-lock.yaml`, and I didn't install from it. Most versions are pinned exactly in `package.json`, so I don't expect a difference, but it isn't the same install.
 - **The size cost.** I didn't measure install time or `node_modules` size with and without the 38 packages.
 
