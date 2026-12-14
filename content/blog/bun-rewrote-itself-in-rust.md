@@ -2,7 +2,7 @@
 title: "Bun rewrote itself in Rust: what changes for users"
 description: Bun 1.4 is the first Rust release of a runtime that used to be Zig. For most projects the visible changes are on the install side, plus two new commands. Here's what I'd check before bumping the version.
 path: /blog/bun-rewrote-itself-in-rust
-published: 2027-03-15T12:00:00.000Z
+published: 2026-11-20T12:00:00.000Z
 category: engineering
 cover: /blog/bun-rewrote-itself-in-rust.png
 thumbnail: /blog/thumbnails/bun-rewrote-itself-in-rust.png
