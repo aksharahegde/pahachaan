@@ -2,7 +2,7 @@
 title: "Threat-modelling a sitemap scraper"
 description: crawlboy fetches whatever a sitemap lists, from your machine, and writes it to your disk. Its threat model has five risks. Here's each one mapped to the code that handles it, and where the code turned out weaker than the document.
 path: /blog/threat-modelling-a-scraper
-published: 2027-01-24T12:00:00.000Z
+published: 2026-04-17T12:00:00.000Z
 category: engineering
 cover: /blog/threat-modelling-a-scraper.png
 thumbnail: /blog/thumbnails/threat-modelling-a-scraper.png
