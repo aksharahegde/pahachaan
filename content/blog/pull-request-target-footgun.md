@@ -2,7 +2,7 @@
 title: "pull_request_target and toJSON(secrets): the Actions footgun worms keep using"
 description: What the pull_request_target trigger actually does, what GitHub changed about it in 2025 and 2026, why a worm with a stolen token doesn't care, and a two-workflow template that keeps secrets away from pull request code.
 path: /blog/pull-request-target-footgun
-published: 2027-03-08T12:00:00.000Z
+published: 2026-12-03T12:00:00.000Z
 category: engineering
 cover: /blog/pull-request-target-footgun.png
 thumbnail: /blog/thumbnails/pull-request-target-footgun.png
