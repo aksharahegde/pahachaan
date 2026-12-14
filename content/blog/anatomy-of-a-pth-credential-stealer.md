@@ -2,7 +2,7 @@
 title: "Anatomy of a .pth credential stealer"
 description: The compromised agent-framework release on PyPI ran its stealer from a 28-byte .pth file, on every Python start. How .pth startup hooks work, what this payload did, and what Python 3.15's .start files do and don't change.
 path: /blog/anatomy-of-a-pth-credential-stealer
-published: 2027-03-06T12:00:00.000Z
+published: 2026-11-18T12:00:00.000Z
 category: engineering
 cover: /blog/anatomy-of-a-pth-credential-stealer.png
 thumbnail: /blog/thumbnails/anatomy-of-a-pth-credential-stealer.png
