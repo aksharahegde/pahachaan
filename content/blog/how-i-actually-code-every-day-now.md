@@ -55,9 +55,11 @@ The spec exists for the review. "Looks good" is not a review. Comparing the impl
 
 When I am away from my desk, I steer Claude sessions from Claude's official Android app. A session waiting for an answer no longer means walking back to the laptop, which is useful more often than I expected.
 
-## Knowledge: every project has a home
+## Knowledge: Obsidian is the center
 
-Every project has its own knowledge in Obsidian. The agent can access that project knowledge when it needs the context that would otherwise be scattered across old chats, README files and my memory.
+Obsidian is my main knowledge center. Every project has its own knowledge there, and the agent can access it when it needs the context that would otherwise be scattered across old chats, README files and my memory.
+
+I use [Fxidian](/blog/fxidian-local-ai-chat-for-obsidian), my own local AI chat plugin for Obsidian, for brainstorming and cleaning up that knowledge. I also capture articles directly into Obsidian with the Obsidian Web Clipper extension. The useful bits end up in the same place instead of getting lost in browser tabs or chat history.
 
 That gives the agent somewhere to look before it asks me a question. It also means the durable explanation of a project is not tied to one coding session or one particular model.
 
