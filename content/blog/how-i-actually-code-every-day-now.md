@@ -35,6 +35,8 @@ The routing rule is simple:
 
 Everything local is free and private. The only part of my day with an API bill attached is the code. That is deliberate: code is where the more capable models earn their keep.
 
+The subscriptions are straightforward: Claude Max at $100 a month is the main coding plan, OpenCode costs me $10, and Codex is on the free plan. I do not need every tool to have the same level of access. The paid plans earn their place by handling the work where better reasoning saves me time; the smaller jobs can stay cheap or free.
+
 ## Morning: one brief instead of five tabs
 
 I start the day with one brief instead of opening five tabs: upcoming meetings, what I did yesterday, what I should do today, and what today's coding has cost so far.
