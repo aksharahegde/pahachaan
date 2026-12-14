@@ -2,7 +2,7 @@
 title: "When your dependency pins a vulnerable transitive"
 description: Crawlboy's security CI went red twice for packages I never installed directly. I patched them after install, which fixed CI and the Docker image but not a plain pip install. Here's what that workaround covered, what it didn't, and how it went stale.
 path: /blog/when-your-dependency-pins-a-vulnerable-transitive
-published: 2027-01-25T12:00:00.000Z
+published: 2026-11-30T12:00:00.000Z
 category: open-source
 cover: /blog/when-your-dependency-pins-a-vulnerable-transitive.png
 thumbnail: /blog/thumbnails/when-your-dependency-pins-a-vulnerable-transitive.png
