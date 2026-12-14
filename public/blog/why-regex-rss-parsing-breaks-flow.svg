@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="62" font-size="26" font-weight="600" fill="#111">What happens to /api/rss?url=…</text>
   <rect x="60" y="250" width="200" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="84" y="292" font-size="19" font-weight="600" fill="#111">Browser</text>
   <text x="84" y="322" font-size="15" fill="#555">feed or article page</text>
-  <rect x="320" y="250" width="230" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="320" y="250" width="230" height="110" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="344" y="292" font-size="19" font-weight="600" fill="#111">fetch(feedUrl)</text>
   <text x="344" y="322" font-size="15" fill="#555">any URL, no checks,</text>
   <text x="344" y="344" font-size="15" fill="#555">follows redirects</text>
@@ -26,12 +26,12 @@
   <path d="M810 320 L845 320 L845 425 L876 425" fill="none" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <text x="852" y="250" font-size="14" fill="#777">yes</text>
   <text x="852" y="370" font-size="14" fill="#777">no</text>
-  <rect x="320" y="470" width="490" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="320" y="470" width="490" height="110" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="344" y="512" font-size="19" font-weight="600" fill="#111">Article page</text>
   <text x="344" y="542" font-size="15" fill="#555">refetches the feed, finds item by guid,</text>
   <text x="344" y="564" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#555">dangerouslySetInnerHTML(content)</text>
   <path d="M1010 480 L1010 525 L814 525" fill="none" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <path d="M1140 185 L1170 185 L1170 525 L1010 525" fill="none" stroke="#999" stroke-width="2"/>
-  <text x="60" y="150" font-size="16" fill="#777">Orange: where untrusted input</text>
+  <text x="60" y="150" font-size="16" fill="#777">Blue: where untrusted input</text>
   <text x="60" y="174" font-size="16" fill="#777">crosses into the server or the DOM.</text>
 </svg>

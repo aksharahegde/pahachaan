@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <text x="60" y="70" font-size="26" font-weight="600" fill="#111">Version one: dom-to-image</text>
 <text x="60" y="100" font-size="17" fill="#555">render on every change</text>
 <g font-size="18" fill="#111">
 <rect x="60" y="130" width="230" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="175" y="170" text-anchor="middle">config changes</text><text x="175" y="196" text-anchor="middle" font-size="15" fill="#666">deep watch, 300 ms</text>
 <rect x="340" y="130" width="250" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="465" y="170" text-anchor="middle">hidden node</text><text x="465" y="196" text-anchor="middle" font-size="15" fill="#666">at target size, e.g. 1200×675</text>
-<rect x="640" y="130" width="230" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/><text x="755" y="170" text-anchor="middle">toPng()</text><text x="755" y="196" text-anchor="middle" font-size="15" fill="#666">every edit</text>
+<rect x="640" y="130" width="230" height="90" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/><text x="755" y="170" text-anchor="middle">toPng()</text><text x="755" y="196" text-anchor="middle" font-size="15" fill="#666">every edit</text>
 <rect x="920" y="130" width="220" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="1030" y="170" text-anchor="middle">&lt;img&gt; preview</text><text x="1030" y="196" text-anchor="middle" font-size="15" fill="#666">= the download</text>
 </g>
 <g stroke="#999" stroke-width="2" marker-end="url(#a)"><line x1="292" y1="175" x2="336" y2="175"/><line x1="592" y1="175" x2="636" y2="175"/><line x1="872" y1="175" x2="916" y2="175"/></g>
@@ -18,7 +18,7 @@
 <rect x="60" y="420" width="230" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="175" y="460" text-anchor="middle">config changes</text><text x="175" y="486" text-anchor="middle" font-size="15" fill="#666">styles update</text>
 <rect x="340" y="420" width="250" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="465" y="460" text-anchor="middle">live div preview</text><text x="465" y="486" text-anchor="middle" font-size="15" fill="#666">w-full × 500px box</text>
 <rect x="640" y="420" width="230" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="755" y="460" text-anchor="middle">click Download</text><text x="755" y="486" text-anchor="middle" font-size="15" fill="#666">once</text>
-<rect x="920" y="420" width="220" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/><text x="1030" y="460" text-anchor="middle">domToPng()</text><text x="1030" y="486" text-anchor="middle" font-size="15" fill="#666">re-laid out at target</text>
+<rect x="920" y="420" width="220" height="90" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/><text x="1030" y="460" text-anchor="middle">domToPng()</text><text x="1030" y="486" text-anchor="middle" font-size="15" fill="#666">re-laid out at target</text>
 </g>
 <g stroke="#999" stroke-width="2" marker-end="url(#a)"><line x1="292" y1="465" x2="336" y2="465"/><line x1="592" y1="465" x2="636" y2="465"/><line x1="872" y1="465" x2="916" y2="465"/></g>
 <text x="60" y="552" font-size="17" fill="#333">Fast preview, one render. But the screen shows one layout and the PNG gets another.</text>

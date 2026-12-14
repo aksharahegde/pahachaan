@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Two publish paths, two different signals</text>
 <rect x="80" y="120" width="460" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -13,7 +13,7 @@
 <rect x="80" y="270" width="460" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="310.0" y="304.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">valid provenance</text>
 <text x="310.0" y="328.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">same workflow identity as earlier releases</text>
-<rect x="660" y="270" width="460" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="660" y="270" width="460" height="90" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="890.0" y="304.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">no provenance</text>
 <text x="890.0" y="328.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">"does not generate provenance" (Datadog)</text>
 <line x1="310" y1="360" x2="310" y2="420" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
@@ -21,7 +21,7 @@
 <rect x="80" y="420" width="460" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="310.0" y="454.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">trustPolicy: no-downgrade passes</text>
 <text x="310.0" y="478.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">trust evidence did not drop</text>
-<rect x="660" y="420" width="460" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="660" y="420" width="460" height="90" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="890.0" y="454.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">trustPolicy: no-downgrade fails</text>
 <text x="890.0" y="478.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">if earlier versions had provenance</text>
 <text x="600" y="575" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="middle" xml:space="preserve">The first path passes every signature and provenance check. Only the second leaves a gap to detect.</text>

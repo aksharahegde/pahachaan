@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Nuxt's interop mode: Vapor regions inside a virtual DOM app</text>
-<rect x="40" y="90" width="1120" height="470" rx="18" fill="none" stroke="#f19a2b" stroke-width="2" stroke-dasharray="8 6"/>
-<text x="60" y="122" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#f19a2b" text-anchor="start" xml:space="preserve">Vue 3.6 RC runtime (reactivity refactor included) under everything</text>
+<rect x="40" y="90" width="1120" height="470" rx="18" fill="none" stroke="#0ea5e9" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="60" y="122" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#0ea5e9" text-anchor="start" xml:space="preserve">Vue 3.6 RC runtime (reactivity refactor included) under everything</text>
 <rect x="480" y="150" width="240" height="64" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="600.0" y="171.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">App root</text>
 <text x="600.0" y="195.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">virtual DOM</text>
@@ -17,7 +17,7 @@
 <rect x="380" y="370" width="240" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="500.0" y="394.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">/about</text>
 <text x="500.0" y="418.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">virtual DOM</text>
-<rect x="670" y="350" width="430" height="190" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="670" y="350" width="430" height="190" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="885.0" y="445.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"></text>
 <text x="885" y="382" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="middle" xml:space="preserve">/dashboard  (script setup vapor)</text>
 <rect x="700" y="410" width="180" height="60" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>

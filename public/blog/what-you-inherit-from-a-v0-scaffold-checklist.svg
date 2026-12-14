@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="62" font-size="26" font-weight="600" fill="#111">Before you tag a generated app 1.0</text>
   <g font-size="18" fill="#111">
     <rect x="60" y="100" width="530" height="140" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -10,7 +10,7 @@
     <text x="634" y="140" font-weight="600">2. Dependencies</text>
     <text x="634" y="172" font-size="16" fill="#555">knip or an import scan</text>
     <text x="634" y="198" font-size="16" fill="#555">re-run after deleting components</text>
-    <rect x="60" y="260" width="530" height="140" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <rect x="60" y="260" width="530" height="140" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
     <text x="84" y="300" font-weight="600">3. Checks</text>
     <text x="84" y="332" font-size="16" fill="#555">drop ignoreBuildErrors / ignoreDuringBuilds</text>
     <text x="84" y="358" font-size="16" fill="#555">tsc --noEmit, install + configure ESLint</text>

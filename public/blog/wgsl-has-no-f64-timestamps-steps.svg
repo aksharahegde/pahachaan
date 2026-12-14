@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <text x="60" y="62" font-size="30" font-weight="700" fill="#111">Where an f32 can land near today's epoch</text>
 <text x="60" y="96" font-size="18" fill="#555">Every real timestamp between the ticks rounds to the nearest tick. Checked with Math.fround.</text>
 <line x1="100" y1="260" x2="1100" y2="260" stroke="#999" stroke-width="2"/>
@@ -7,11 +7,11 @@
 <text x="300.0" y="215" font-size="17" fill="#111" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">1772400000</text>
 <line x1="700.0" y1="230" x2="700.0" y2="290" stroke="#111" stroke-width="3"/>
 <text x="700.0" y="215" font-size="17" fill="#111" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">1772400128</text>
-<path d="M300.0 165 h400.0" stroke="#f19a2b" stroke-width="2"/>
-<text x="500.0" y="152" font-size="18" fill="#c97a12" text-anchor="middle">128 s between representable values</text>
-<circle cx="303.125" cy="260" r="7" fill="#fff" stroke="#f19a2b" stroke-width="2.5"/>
-<circle cx="496.875" cy="260" r="7" fill="#fff" stroke="#f19a2b" stroke-width="2.5"/>
-<circle cx="503.125" cy="260" r="7" fill="#fff" stroke="#f19a2b" stroke-width="2.5"/>
+<path d="M300.0 165 h400.0" stroke="#0ea5e9" stroke-width="2"/>
+<text x="500.0" y="152" font-size="18" fill="#0369a1" text-anchor="middle">128 s between representable values</text>
+<circle cx="303.125" cy="260" r="7" fill="#fff" stroke="#0ea5e9" stroke-width="2.5"/>
+<circle cx="496.875" cy="260" r="7" fill="#fff" stroke="#0ea5e9" stroke-width="2.5"/>
+<circle cx="503.125" cy="260" r="7" fill="#fff" stroke="#0ea5e9" stroke-width="2.5"/>
 <line x1="303.125" y1="268" x2="303.125" y2="374" stroke="#ccc" stroke-width="1.5"/>
 <text x="313.125" y="380" font-size="16" fill="#111">+1 s rounds down: error −1 s</text>
 <line x1="496.875" y1="268" x2="496.875" y2="414" stroke="#ccc" stroke-width="1.5"/>

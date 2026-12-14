@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <text x="60" y="64" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">What got checked, and what nothing checked</text>
 <rect x="40" y="100" width="520" height="500" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <rect x="640" y="100" width="520" height="500" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -23,25 +23,25 @@
 <text x="102" y="475" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">wrangler types --check</text>
 <circle cx="82" cy="521" r="7" fill="none" stroke="#111" stroke-width="2"/><path d="M78 521 l3 3 l6 -7" fill="none" stroke="#111" stroke-width="2"/>
 <text x="102" y="527" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">wrangler deploy --dry-run</text>
-<circle cx="682" cy="209" r="7" fill="none" stroke="#f19a2b" stroke-width="2"/>
+<circle cx="682" cy="209" r="7" fill="none" stroke="#0ea5e9" stroke-width="2"/>
 <text x="702" y="215" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">PDF attachment text</text>
 <text x="1135" y="215" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#777" text-anchor="end">only text/, json, xml</text>
-<circle cx="682" cy="261" r="7" fill="none" stroke="#f19a2b" stroke-width="2"/>
+<circle cx="682" cy="261" r="7" fill="none" stroke="#0ea5e9" stroke-width="2"/>
 <text x="702" y="267" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">AI cost figures</text>
 <text x="1135" y="267" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#777" text-anchor="end">chars / 4</text>
-<circle cx="682" cy="313" r="7" fill="none" stroke="#f19a2b" stroke-width="2"/>
+<circle cx="682" cy="313" r="7" fill="none" stroke="#0ea5e9" stroke-width="2"/>
 <text x="702" y="319" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">Model path vs fallback</text>
 <text x="1135" y="319" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#777" text-anchor="end">catch {} then regex</text>
-<circle cx="682" cy="365" r="7" fill="none" stroke="#f19a2b" stroke-width="2"/>
+<circle cx="682" cy="365" r="7" fill="none" stroke="#0ea5e9" stroke-width="2"/>
 <text x="702" y="371" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">Gmail webhook auth</text>
 <text x="1135" y="371" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#777" text-anchor="end">fixed in PR #25</text>
-<circle cx="682" cy="417" r="7" fill="none" stroke="#f19a2b" stroke-width="2"/>
+<circle cx="682" cy="417" r="7" fill="none" stroke="#0ea5e9" stroke-width="2"/>
 <text x="702" y="423" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">Tenant-scoped metrics</text>
 <text x="1135" y="423" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#777" text-anchor="end">fixed in PR #25</text>
-<circle cx="682" cy="469" r="7" fill="none" stroke="#f19a2b" stroke-width="2"/>
+<circle cx="682" cy="469" r="7" fill="none" stroke="#0ea5e9" stroke-width="2"/>
 <text x="702" y="475" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">Production deploy</text>
 <text x="1135" y="475" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#777" text-anchor="end">REPLACE_D1_PRODUCTION</text>
-<circle cx="682" cy="521" r="7" fill="none" stroke="#f19a2b" stroke-width="2"/>
+<circle cx="682" cy="521" r="7" fill="none" stroke="#0ea5e9" stroke-width="2"/>
 <text x="702" y="527" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">PR test plans</text>
 <text x="1135" y="527" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#777" text-anchor="end">17 of 23 with 0 ticked</text>
 </svg>

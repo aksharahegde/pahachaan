@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="66" font-size="28" font-weight="700" fill="#111">Where the theme value went (July, before the fix)</text>
   <g font-size="18" fill="#111">
     <rect x="60" y="120" width="240" height="96" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -9,7 +9,7 @@
     <text x="374" y="160" font-weight="700">Form CharField</text><text x="374" y="188" font-size="15" fill="#555">no validation</text>
     <rect x="640" y="120" width="240" height="96" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
     <text x="664" y="160" font-weight="700">UserPreferences</text><text x="664" y="188" font-size="15" fill="#555">theme, max 50 chars</text>
-    <rect x="930" y="120" width="210" height="96" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+    <rect x="930" y="120" width="210" height="96" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="1.5"/>
     <text x="954" y="160" font-weight="700">JsonResponse</text><text x="954" y="184" font-size="15" fill="#555">echoes the theme</text>
   </g>
   <g stroke="#999" stroke-width="2" marker-end="url(#a)">
@@ -18,7 +18,7 @@
     <path d="M1035 290 L620 290 L620 330" fill="none"/>
     <path d="M760 216 L760 250 L1000 250 L1000 330" fill="none"/>
   </g>
-  <text x="954" y="208" font-size="13" fill="#b26a10">CodeQL alert 17 here</text>
+  <text x="954" y="208" font-size="13" fill="#0369a1">CodeQL alert 17 here</text>
   <g font-size="17" fill="#111">
     <rect x="60" y="340" width="380" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
     <text x="84" y="378" font-weight="700">Preferences panel</text>

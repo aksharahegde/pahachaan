@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="66" font-size="28" font-weight="700" fill="#111">What a 2026 bump actually reaches</text>
   <text x="60" y="100" font-size="18" fill="#666">Searched in the committed bundle.min.js and the yarn.lock tree</text>
-  <rect x="60" y="140" width="520" height="420" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+  <rect x="60" y="140" width="520" height="420" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="1.5"/>
   <text x="84" y="184" font-size="20" font-weight="700" fill="#111">Ships to admin users</text>
   <text x="84" y="212" font-size="15" fill="#777">in bundle.min.js, CSS, or the Python package</text>
   <g font-size="18" fill="#222">

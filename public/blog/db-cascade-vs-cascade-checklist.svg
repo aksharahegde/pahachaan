@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Before switching a chain to DB_CASCADE</text>
-<rect x="60" y="100" width="530" height="108" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="60" y="100" width="530" height="108" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="84" y="144" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">1.  Receivers on every model in the chain</text>
 <text x="84" y="176" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">grep pre_delete / post_delete, include third-party apps</text>
 <rect x="610" y="100" width="530" height="108" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="634" y="144" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">2.  Code that reads delete() counts</text>
 <text x="634" y="176" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">logs, API responses, admin messages</text>
-<rect x="60" y="228" width="530" height="108" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="60" y="228" width="530" height="108" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="84" y="272" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">3.  File and storage cleanup</text>
 <text x="84" y="304" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">post_delete receivers that remove FileField files</text>
-<rect x="610" y="228" width="530" height="108" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="610" y="228" width="530" height="108" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="634" y="272" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">4.  Audit logs and history tables</text>
 <text x="634" y="304" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">"row deleted" records written from signals</text>
-<rect x="60" y="356" width="530" height="108" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="60" y="356" width="530" height="108" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="84" y="400" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">5.  Cache and search index invalidation</text>
 <text x="84" y="432" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">stale entries for rows that no longer exist</text>
 <rect x="610" y="356" width="530" height="108" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -26,5 +26,5 @@
 <rect x="610" y="484" width="530" height="108" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="634" y="528" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">8.  manage.py check, then sqlmigrate</text>
 <text x="634" y="560" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">fields.E323 for mixed chains; the migration rebuilds the FK</text>
-<text x="60" y="628" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">Orange: a hit here means keep CASCADE on that chain, or move the side effect into the database.</text>
+<text x="60" y="628" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">Blue: a hit here means keep CASCADE on that chain, or move the side effect into the database.</text>
 </svg>

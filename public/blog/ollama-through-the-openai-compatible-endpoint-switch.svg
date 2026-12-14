@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="62" font-size="26" font-weight="600" fill="#111">server/utils/ai.ts</text>
 
   <rect x="60" y="110" width="300" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -13,7 +13,7 @@
   <text x="80" y="322" font-size="15" fill="#333">written by settings page</text>
   <text x="80" y="348" font-size="15" fill="#333">overrides config</text>
 
-  <rect x="430" y="185" width="260" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="430" y="185" width="260" height="110" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="560" y="230" font-size="18" font-weight="600" fill="#111" text-anchor="middle">getAiModel(task)</text>
   <text x="560" y="260" font-size="15" fill="#555" text-anchor="middle">getProvider(name, model)</text>
 
@@ -24,7 +24,7 @@
   <text x="790" y="134" font-size="18" font-weight="600" fill="#111">ollama (and default)</text>
   <text x="790" y="164" font-size="14" fill="#333" font-family="ui-monospace, Menlo, monospace">createOpenAI({</text>
   <text x="810" y="186" font-size="14" fill="#333" font-family="ui-monospace, Menlo, monospace">baseURL: url + '/v1',</text>
-  <text x="810" y="208" font-size="14" fill="#f19a2b" font-family="ui-monospace, Menlo, monospace">apiKey: 'ollama' })</text>
+  <text x="810" y="208" font-size="14" fill="#0ea5e9" font-family="ui-monospace, Menlo, monospace">apiKey: 'ollama' })</text>
 
   <rect x="770" y="270" width="370" height="200" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="790" y="304" font-size="18" font-weight="600" fill="#111">Cloud providers</text>

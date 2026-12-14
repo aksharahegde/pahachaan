@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="64" font-size="26" font-weight="600" fill="#111">Google sign-in through 127.0.0.1:38473</text>
   <rect x="60" y="110" width="250" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="185" y="152" font-size="19" font-weight="600" fill="#111" text-anchor="middle">1. Plugin</text>
@@ -24,12 +24,12 @@
   <text x="85" y="368" font-size="15" fill="#555">The server sees the code in the query string</text>
   <text x="85" y="396" font-size="15" fill="#555">and calls exchangeCodeForSession(code).</text>
   <text x="85" y="436" font-size="14" fill="#777">Needs the verifier the plugin generated.</text>
-  <rect x="620" y="295" width="520" height="170" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="620" y="295" width="520" height="170" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="645" y="333" font-size="18" font-weight="600" fill="#111">#access_token=…  (implicit, the default)</text>
   <text x="645" y="368" font-size="15" fill="#555">The fragment never reaches the server. It serves</text>
   <text x="645" y="396" font-size="15" fill="#555">a page that reads location.hash and POSTs the</text>
   <text x="645" y="424" font-size="15" fill="#555">tokens to /auth/callback/post-tokens → setSession.</text>
-  <text x="645" y="450" font-size="14" fill="#b06a10">No state check on this endpoint.</text>
+  <text x="645" y="450" font-size="14" fill="#0369a1">No state check on this endpoint.</text>
   <line x1="320" y1="465" x2="520" y2="520" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <line x1="880" y1="465" x2="680" y2="520" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <rect x="380" y="525" width="440" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>

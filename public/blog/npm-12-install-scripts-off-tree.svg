@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Install scripts in one Nuxt app's dependency tree</text>
 <text x="60" y="110" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Has a postinstall script: npm 12 skips it unless approved</text>
-<rect x="60" y="130" width="340" height="120" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="60" y="130" width="340" height="120" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="230.0" y="168.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">esbuild@0.28.2</text>
 <text x="230.0" y="192.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">check binary, rescue if missing,</text>
 <text x="230.0" y="212.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">link native CLI</text>
-<rect x="430" y="130" width="340" height="120" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="430" y="130" width="340" height="120" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="600.0" y="168.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">workerd@1.20261207.1</text>
 <text x="600.0" y="192.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">same pattern as esbuild</text>
 <text x="600.0" y="212.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">(runtime for wrangler)</text>
-<rect x="800" y="130" width="340" height="120" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="800" y="130" width="340" height="120" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="970.0" y="168.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">vue-demi@0.14.10</text>
 <text x="970.0" y="192.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">switch Vue 2 / Vue 3 build</text>
 <text x="970.0" y="212.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">no-op on Vue 3</text>

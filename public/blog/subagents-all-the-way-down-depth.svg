@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Nesting: the default is three layers below main</text>
-<rect x="60" y="110" width="240" height="80" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="60" y="110" width="240" height="80" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="180.0" y="139.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">main conversation</text>
 <text x="180.0" y="163.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">your session</text>
 <rect x="360" y="110" width="240" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -30,7 +30,7 @@
 <text x="600" y="440" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="middle" xml:space="preserve">nesting off</text>
 <text x="600" y="505" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="400" fill="#555" text-anchor="middle" xml:space="preserve">2.1.217</text>
 <text x="600" y="528" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">July 21</text>
-<circle cx="1020" cy="470" r="9" fill="#f19a2b"/>
+<circle cx="1020" cy="470" r="9" fill="#0ea5e9"/>
 <text x="1020" y="440" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="middle" xml:space="preserve">3 layers</text>
 <text x="1020" y="505" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="400" fill="#555" text-anchor="middle" xml:space="preserve">2.1.219</text>
 <text x="1020" y="528" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">July 24</text>

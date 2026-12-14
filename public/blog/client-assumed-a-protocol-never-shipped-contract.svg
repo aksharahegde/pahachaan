@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <rect x="60" y="60" width="510" height="520" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5" stroke-dasharray="8 6"/>
   <text x="90" y="104" font-size="15" fill="#999" font-weight="600">ASSUMED IN docs/plan.md</text>
   <text x="90" y="140" font-size="24" font-weight="600" fill="#111">Agents SDK contract</text>
@@ -12,8 +12,8 @@
   <text x="90" y="446" font-size="17" fill="#333">Client tools run on the Mac</text>
   <text x="90" y="472" font-size="15" fill="#666">clipboard, screenshot, file picker</text>
   <text x="90" y="540" font-size="15" fill="#999">what the companion was built for</text>
-  <rect x="630" y="60" width="510" height="520" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
-  <text x="660" y="104" font-size="15" fill="#f19a2b" font-weight="600">SHIPPED IN src/index.ts</text>
+  <rect x="630" y="60" width="510" height="520" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="660" y="104" font-size="15" fill="#0ea5e9" font-weight="600">SHIPPED IN src/index.ts</text>
   <text x="660" y="140" font-size="24" font-weight="600" fill="#111">Four routes</text>
   <text x="660" y="200" font-size="17" fill="#333">POST /run</text>
   <text x="660" y="226" font-size="15" fill="#666">text/event-stream of JSON events</text>

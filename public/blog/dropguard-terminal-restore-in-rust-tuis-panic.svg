@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Panics: the hook decides where the message lands</text>
 <text x="60" y="115" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="start" xml:space="preserve">Hand-rolled setup, no hook</text>
@@ -15,13 +15,13 @@
 <text x="730.0" y="174.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">unwind drops guard</text>
 <text x="730.0" y="198.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">leave alt screen</text>
 <line x1="850" y1="185" x2="883" y2="185" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
-<rect x="885" y="140" width="240" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="885" y="140" width="240" height="90" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="1005.0" y="174.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">message gone</text>
 <text x="1005.0" y="198.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">vanishes with the alt screen</text>
 <rect x="60" y="400" width="240" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="180.0" y="445.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">panic!()</text>
 <line x1="300" y1="445" x2="333" y2="445" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
-<rect x="335" y="400" width="240" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="335" y="400" width="240" height="90" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="455.0" y="434.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">hook restores first</text>
 <text x="455.0" y="458.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">raw off, alt screen left</text>
 <line x1="575" y1="445" x2="608" y2="445" stroke="#999" stroke-width="2" marker-end="url(#a)"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="62" font-size="26" font-weight="600" fill="#111">How a share card gets made on Cloudflare Pages</text>
   <g font-size="19" fill="#111">
     <rect x="60" y="130" width="230" height="130" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -23,13 +23,13 @@
   <line x1="290" y1="195" x2="336" y2="195" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <line x1="570" y1="195" x2="616" y2="195" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <line x1="850" y1="195" x2="896" y2="195" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
-  <rect x="540" y="380" width="390" height="170" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="540" y="380" width="390" height="170" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="564" y="420" font-size="19" font-weight="600" fill="#111">@nuxt/fonts</text>
   <text x="564" y="452" font-size="16" fill="#555">resolves families with global: true</text>
   <text x="564" y="478" font-size="16" fill="#555">Playfair Display 500 + italic</text>
   <text x="564" y="504" font-size="16" fill="#555">Inter 300 / 400 / 500</text>
   <text x="564" y="530" font-size="16" fill="#555">-&gt; font files as buffers</text>
-  <line x1="735" y1="380" x2="735" y2="264" stroke="#f19a2b" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="735" y1="380" x2="735" y2="264" stroke="#0ea5e9" stroke-width="2" marker-end="url(#a)"/>
   <text x="60" y="420" font-size="17" fill="#555">Satori ignores stylesheets.</text>
   <text x="60" y="448" font-size="17" fill="#555">Only fonts passed in as data are used.</text>
   <text x="60" y="476" font-size="17" fill="#555">Bundled fallback: Inter 400 and 700.</text>

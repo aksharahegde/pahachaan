@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <text x="60" y="66" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="600" fill="#111">Same components, two histories</text>
-<text x="60" y="98" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#666">Orange = a change to the components or demo. Grey = tooling and dependency upgrades.</text>
+<text x="60" y="98" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#666">Blue = a change to the components or demo. Grey = tooling and dependency upgrades.</text>
 <line x1="130" y1="150" x2="130" y2="560" stroke="#e5e5e5" stroke-width="1.5" stroke-dasharray="4 6"/>
 <text x="130" y="590" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#999">Dec 2023</text>
 <line x1="507" y1="150" x2="507" y2="560" stroke="#e5e5e5" stroke-width="1.5" stroke-dasharray="4 6"/>
@@ -14,13 +14,13 @@
 <line x1="130" y1="250" x2="1145" y2="250" stroke="#999" stroke-width="2"/>
 <circle cx="130" cy="250" r="9" fill="#fff" stroke="#999" stroke-width="2"/>
 <text x="130" y="226" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#111">v1 release</text>
-<circle cx="217" cy="250" r="9" fill="#f19a2b" stroke="#c97a14" stroke-width="2"/>
+<circle cx="217" cy="250" r="9" fill="#0ea5e9" stroke="#0369a1" stroke-width="2"/>
 <text x="217" y="284" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#111">PR #3</text>
 <text x="217" y="304" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666">unmount guard</text>
-<circle cx="565" cy="250" r="9" fill="#f19a2b" stroke="#c97a14" stroke-width="2"/>
+<circle cx="565" cy="250" r="9" fill="#0ea5e9" stroke="#0369a1" stroke-width="2"/>
 <text x="565" y="206" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#111">PR #7 demo classes</text>
 <text x="565" y="226" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666">script setup + TS</text>
-<circle cx="1058" cy="250" r="9" fill="#f19a2b" stroke="#c97a14" stroke-width="2"/>
+<circle cx="1058" cy="250" r="9" fill="#0ea5e9" stroke="#0369a1" stroke-width="2"/>
 <text x="1058" y="284" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#111">PR #10 layerX fix</text>
 <text x="1058" y="304" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666">Tailwind v4 CSS-first</text>
 <text x="60" y="400" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="600" fill="#111">vue-glow</text>

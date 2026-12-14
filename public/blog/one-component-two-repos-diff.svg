@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <text x="60" y="62" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="600" fill="#111">vue-glow 2.0.0 vs nuxt-glow 2.0.1</text>
 <rect x="60" y="90" width="1080" height="510" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="90" y="132" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#999"></text>

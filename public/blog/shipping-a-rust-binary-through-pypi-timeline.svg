@@ -9,7 +9,7 @@
       .tick{stroke:#999;stroke-width:1.5}
     </style>
   </defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="40" y="52" style="font-size:22px;font-weight:600;fill:#111">man-tui 0.1.1, July 10 (UTC)</text>
 
   <text x="40" y="80" class="l">PYPI</text>
@@ -37,7 +37,7 @@
   <text x="80" y="196" class="s">not built by these runs</text>
 
   <line x1="830" y1="210" x2="830" y2="232" class="tick"/>
-  <rect x="680" y="92" width="300" height="118" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="680" y="92" width="300" height="118" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="700" y="124" class="t">13 wheels uploaded</text>
   <text x="700" y="150" class="s">about one second apart</text>
   <text x="700" y="176" class="s">each attested by run 29079717920</text>

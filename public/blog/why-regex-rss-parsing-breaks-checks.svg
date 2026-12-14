@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="62" font-size="26" font-weight="600" fill="#111">What a feed proxy should check, in order</text>
   <g font-size="18" fill="#111">
     <rect x="60" y="110" width="330" height="130" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -10,7 +10,7 @@
     <text x="459" y="150" font-weight="600">2. Resolve DNS</text>
     <text x="459" y="182" font-size="16" fill="#555">deny private, loopback,</text>
     <text x="459" y="206" font-size="16" fill="#555">link-local, reserved, mapped v6</text>
-    <rect x="810" y="110" width="330" height="130" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <rect x="810" y="110" width="330" height="130" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
     <text x="834" y="150" font-weight="600">3. redirect: "manual"</text>
     <text x="834" y="182" font-size="16" fill="#555">re-run 1 and 2 on</text>
     <text x="834" y="206" font-size="16" fill="#555">every Location header</text>

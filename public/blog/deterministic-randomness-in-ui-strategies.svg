@@ -6,11 +6,11 @@
       .m{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:18px;fill:#111}
       .s{font-size:14px;fill:#666}
       .ok{font-size:18px;font-weight:600;fill:#111}
-      .bad{font-size:18px;font-weight:600;fill:#b45309}
+      .bad{font-size:18px;font-weight:600;fill:#0369a1}
       .box{fill:#fff;stroke:#e5e5e5;stroke-width:1.5}
     </style>
   </defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="64" style="font-size:24px;font-weight:600;fill:#111">Does the card's angle change when…</text>
 
   <!-- header -->
@@ -51,7 +51,7 @@
   <text x="1020" y="416" class="bad" text-anchor="middle">differs</text>
 
   <!-- row 4 highlighted -->
-  <rect x="40" y="466" width="1120" height="86" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="40" y="466" width="1120" height="86" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="70" y="504" class="m">rotationFor(id)</text>
   <text x="70" y="530" class="s">pure function, no state</text>
   <text x="420" y="516" class="ok" text-anchor="middle">stable</text>

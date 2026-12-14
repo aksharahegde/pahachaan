@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="62" font-size="26" font-weight="600" fill="#111">Two workarounds, both made unnecessary on July 8</text>
   <line x1="100" y1="320" x2="1110" y2="320" stroke="#999" stroke-width="2"/>
   <circle cx="160" cy="320" r="10" fill="#111"/>
   <circle cx="600" cy="320" r="10" fill="#111"/>
-  <circle cx="760" cy="320" r="10" fill="#f19a2b"/>
+  <circle cx="760" cy="320" r="10" fill="#0ea5e9"/>
   <circle cx="1040" cy="320" r="10" fill="none" stroke="#999" stroke-width="3"/>
   <rect x="60" y="120" width="300" height="150" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="84" y="158" font-size="18" font-weight="600" fill="#111">May 29</text>
@@ -18,7 +18,7 @@
   <text x="464" y="216" font-size="17" fill="#333">Fix only exists as an rc.</text>
   <text x="464" y="242" font-size="17" fill="#333">Install v3.10.0-rc1 from git.</text>
   <line x1="600" y1="270" x2="600" y2="310" stroke="#999" stroke-width="2"/>
-  <rect x="600" y="370" width="340" height="150" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="600" y="370" width="340" height="150" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="624" y="408" font-size="18" font-weight="600" fill="#111">July 8</text>
   <text x="624" y="440" font-size="17" fill="#333">crawl4ai 0.9.1: lxml&gt;=5.3,&lt;7</text>
   <text x="624" y="466" font-size="17" fill="#333">nltk 3.10.0 on PyPI</text>

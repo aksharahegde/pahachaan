@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
 <defs>
-<radialGradient id="gl" r="0.5"><stop offset="0" stop-color="#f19a2b" stop-opacity="0.55"/><stop offset="1" stop-color="#f19a2b" stop-opacity="0"/></radialGradient>
+<radialGradient id="gl" r="0.5"><stop offset="0" stop-color="#0ea5e9" stop-opacity="0.55"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
 <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker>
 </defs>
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <g font-family="Inter, system-ui, sans-serif" fill="#111">
 <text x="60" y="66" font-size="26" font-weight="600">Where is the cursor? Depends on who you ask</text>
 <text x="60" y="98" font-size="18" fill="#666">Cursor over a position: relative badge inside a card.</text>
@@ -16,8 +16,8 @@
 <rect x="110" y="220" width="420" height="290" rx="14" fill="#fafafa" stroke="#e5e5e5" stroke-width="1.5"/>
 <rect x="340" y="400" width="150" height="56" rx="12" fill="#fff" stroke="#999" stroke-width="1.5" stroke-dasharray="5 4"/>
 <text x="354" y="433" font-size="15" fill="#555">relative badge</text>
-<circle cx="340" cy="400" r="6" fill="#f19a2b"/>
-<text x="250" y="390" font-size="14" fill="#c97a14">origin (0,0)</text>
+<circle cx="340" cy="400" r="6" fill="#0ea5e9"/>
+<text x="250" y="390" font-size="14" fill="#0369a1">origin (0,0)</text>
 <path d="M468,424 l0,22 l6,-6 l8,12 l4,-3 l-8,-11 l9,0 z" fill="#111" stroke="#fff" stroke-width="1.5"/>
 <text x="76" y="580" font-size="16" fill="#555">layerX, layerY = 128, 24 from the badge, so</text>
 <text x="76" y="604" font-size="16" fill="#555">the glow is drawn near the capture's corner</text>
@@ -27,8 +27,8 @@
 <text x="620" y="150" font-size="20" font-weight="600">After: clientX − rect.left</text>
 <rect x="620" y="170" width="520" height="380" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="636" y="196" font-size="14" fill="#999">GlowCapture</text>
-<circle cx="620" cy="170" r="6" fill="#f19a2b"/>
-<text x="634" y="216" font-size="14" fill="#c97a14">origin (0,0)</text>
+<circle cx="620" cy="170" r="6" fill="#0ea5e9"/>
+<text x="634" y="216" font-size="14" fill="#0369a1">origin (0,0)</text>
 <rect x="670" y="220" width="420" height="290" rx="14" fill="#fafafa" stroke="#e5e5e5" stroke-width="1.5"/>
 <rect x="900" y="400" width="150" height="56" rx="12" fill="#fff" stroke="#999" stroke-width="1.5" stroke-dasharray="5 4"/>
 <text x="914" y="433" font-size="15" fill="#555">relative badge</text>

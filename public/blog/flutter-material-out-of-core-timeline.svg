@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Material leaves the Flutter SDK</text>
 <line x1="80" y1="200" x2="1120" y2="200" stroke="#999" stroke-width="2"/>
@@ -17,9 +17,9 @@
 <text x="430.0" y="312.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">material_ui + cupertino_ui 1.0</text>
 <text x="430.0" y="332.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">match the frozen code</text>
 <line x1="430" y1="208" x2="430" y2="248" stroke="#999" stroke-width="2" stroke-dasharray="4 4"/>
-<circle cx="690" cy="200" r="8" fill="#f19a2b" stroke="#f19a2b" stroke-width="2"/>
+<circle cx="690" cy="200" r="8" fill="#0ea5e9" stroke="#0ea5e9" stroke-width="2"/>
 <text x="690" y="170" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700" fill="#111" text-anchor="middle" xml:space="preserve">Flutter 3.50</text>
-<rect x="575" y="250" width="230" height="120" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="575" y="250" width="230" height="120" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="690.0" y="288.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Deprecation</text>
 <text x="690.0" y="312.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">in-framework libraries</text>
 <text x="690.0" y="332.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">formally deprecated</text>

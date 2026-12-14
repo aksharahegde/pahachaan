@@ -10,11 +10,11 @@
       .l{font-size:13px;font-weight:600;letter-spacing:.08em;fill:#666}
       .box{fill:#fff;stroke:#e5e5e5;stroke-width:1.5}
       .chk{fill:#fff;stroke:#111;stroke-width:1.5}
-      .gap{fill:#fff;stroke:#f19a2b;stroke-width:2;stroke-dasharray:6 4}
+      .gap{fill:#fff;stroke:#0ea5e9;stroke-width:2;stroke-dasharray:6 4}
       .e{fill:none;stroke:#999;stroke-width:1.5}
     </style>
   </defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="40" y="52" style="font-size:22px;font-weight:600;fill:#111">One sitemap fetch in fetch_sitemap_bytes()</text>
 
   <!-- legend -->

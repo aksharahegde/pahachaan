@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="62" font-size="26" font-weight="600" fill="#111">Declared by the scaffold vs used by the app</text>
   <g font-size="19" fill="#111">
     <text x="60" y="150" font-weight="600">Runtime dependencies</text>
     <rect x="60" y="168" width="900" height="44" rx="10" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
-    <rect x="60" y="168" width="198" height="44" rx="10" fill="#f19a2b"/>
+    <rect x="60" y="168" width="198" height="44" rx="10" fill="#0ea5e9"/>
     <text x="976" y="198" font-size="18">50</text>
     <text x="74" y="197" font-size="16" fill="#fff" font-weight="600">11 used</text>
     <text x="60" y="290" font-weight="600">@radix-ui/* packages</text>
     <rect x="60" y="308" width="486" height="44" rx="10" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
-    <rect x="60" y="308" width="54" height="44" rx="10" fill="#f19a2b"/>
+    <rect x="60" y="308" width="54" height="44" rx="10" fill="#0ea5e9"/>
     <text x="562" y="338" font-size="18">27</text>
     <text x="134" y="337" font-size="16" fill="#555">3 used: slot, slider, select</text>
     <text x="60" y="430" font-weight="600">Generated UI components</text>
     <rect x="60" y="448" width="1026" height="44" rx="10" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
-    <rect x="60" y="448" width="90" height="44" rx="10" fill="#f19a2b"/>
+    <rect x="60" y="448" width="90" height="44" rx="10" fill="#0ea5e9"/>
     <text x="164" y="477" font-size="16" fill="#555">5 kept: button, card, input, select, slider</text><text x="1102" y="478" font-size="18">57</text>
   </g>
-  <text x="60" y="560" font-size="16" fill="#777">Bars to scale (18px per item). "Used" = referenced in a .ts, .tsx, .mjs or .css file. Orange = used.</text>
+  <text x="60" y="560" font-size="16" fill="#777">Bars to scale (18px per item). "Used" = referenced in a .ts, .tsx, .mjs or .css file. Blue = used.</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="62" font-size="26" font-weight="600" fill="#111">Where the post-install upgrade actually runs</text>
   <rect x="60" y="100" width="300" height="96" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="84" y="138" font-size="20" font-weight="600" fill="#111">crawlboy 1.2.x</text>
@@ -8,7 +8,7 @@
   <rect x="440" y="100" width="300" height="96" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="464" y="138" font-size="20" font-weight="600" fill="#111">crawl4ai 0.8.6</text>
   <text x="464" y="170" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#555">lxml~=5.3 (&lt;6)</text>
-  <rect x="820" y="100" width="320" height="96" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="820" y="100" width="320" height="96" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="844" y="138" font-size="20" font-weight="600" fill="#111">lxml 5.x</text>
   <text x="844" y="170" font-size="16" fill="#555">PYSEC-2026-87, fixed in 6.1.0</text>
   <line x1="360" y1="148" x2="436" y2="148" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
@@ -19,10 +19,10 @@
   <g font-size="19" fill="#111">
     <rect x="60" y="282" width="1080" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
     <text x="84" y="324">security.yml (pip-audit job)</text><text x="640" y="324">yes</text>
-    <circle cx="930" cy="317" r="7" fill="#f19a2b"/><text x="948" y="324">&gt;=6.1.0, patched</text>
+    <circle cx="930" cy="317" r="7" fill="#0ea5e9"/><text x="948" y="324">&gt;=6.1.0, patched</text>
     <rect x="60" y="364" width="1080" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
     <text x="84" y="406">Dockerfile (built from repo)</text><text x="640" y="406">yes</text>
-    <circle cx="930" cy="399" r="7" fill="#f19a2b"/><text x="948" y="406">&gt;=6.1.0, patched</text>
+    <circle cx="930" cy="399" r="7" fill="#0ea5e9"/><text x="948" y="406">&gt;=6.1.0, patched</text>
     <rect x="60" y="446" width="1080" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
     <text x="84" y="488">ci.yml (test job)</text><text x="640" y="488">no</text>
     <circle cx="930" cy="481" r="7" fill="none" stroke="#999" stroke-width="2"/><text x="948" y="488">whatever resolves</text>

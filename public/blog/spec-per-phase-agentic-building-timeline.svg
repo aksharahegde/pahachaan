@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <text x="60" y="70" font-family="Inter, system-ui, sans-serif" font-size="30" font-weight="700" fill="#111">brainmail phase merges, June 14 (IST)</text>
 <text x="60" y="108" font-family="Inter, system-ui, sans-serif" font-size="19" fill="#555">One branch and one pull request per phase. Times from the git log.</text>
 <rect x="40" y="160" width="300" height="300" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -68,12 +68,12 @@
 <text x="982.5" y="425" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">12:30</text>
 <line x1="1095.0" y1="395" x2="1095.0" y2="405" stroke="#bbb"/>
 <text x="1095.0" y="425" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">13:00</text>
-<circle cx="1117.5" cy="320" r="8" fill="#f19a2b"/>
-<text x="1117.5" y="295" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#c06f0c" text-anchor="end">#25 audit fixes</text>
+<circle cx="1117.5" cy="320" r="8" fill="#0ea5e9"/>
+<text x="1117.5" y="295" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#0369a1" text-anchor="end">#25 audit fixes</text>
 <text x="763.1" y="250" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#555" text-anchor="middle">phases 5 to 21: 17 merges in 113 minutes</text>
 <line x1="551.2" y1="262" x2="975.0" y2="262" stroke="#999" stroke-width="1.5"/>
 <text x="370" y="325" font-family="Inter, system-ui, sans-serif" font-size="22" fill="#999" text-anchor="middle">//</text>
 <rect x="40" y="500" width="1120" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="70" y="540" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">Phase 3 was written at 02:06 and merged at 10:04 after a polish commit. Every other phase merged within 15 minutes of its first commit.</text>
-<text x="70" y="568" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#555">Dots are merge times. Labels are phase numbers. The orange dot is the PR that fixed the audit findings.</text>
+<text x="70" y="568" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#555">Dots are merge times. Labels are phase numbers. The blue dot is the PR that fixed the audit findings.</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <g font-family="Inter, system-ui, sans-serif" fill="#111">
 <text x="60" y="66" font-size="26" font-weight="600">Where does var(--glow-color) get resolved?</text>
 <text x="60" y="98" font-size="18" fill="#666">&lt;GlowElement color="purple"&gt; sets --glow-color on its own copy, not on :root.</text>
@@ -24,10 +24,10 @@
 <text x="644" y="262" font-size="15" fill="#555">inlined into the utility, not kept on :root</text>
 <path d="M880,284 L880,330" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
 <text x="894" y="314" font-size="14" fill="#666">utility carries var() itself</text>
-<rect x="620" y="338" width="520" height="130" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="620" y="338" width="520" height="130" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="644" y="372" font-size="16" fill="#999">.glow-mask  (--glow-color: purple)</text>
 <text x="644" y="402" font-family="JetBrains Mono, ui-monospace, monospace" font-size="15">.text-glow { color: var(--glow-color) }</text>
-<text x="644" y="436" font-size="15" fill="#c97a14">resolved here → purple</text>
+<text x="644" y="436" font-size="15" fill="#0369a1">resolved here → purple</text>
 
 <text x="60" y="540" font-size="17" fill="#555">A custom property that contains var() is substituted on the element that declares it.</text>
 <text x="60" y="568" font-size="17" fill="#555">Declare it on :root and every descendant inherits the :root answer.</text>

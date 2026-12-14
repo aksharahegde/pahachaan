@@ -6,12 +6,12 @@
       .t{font-size:16px;font-weight:600;fill:#111}
       .m{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:14px;fill:#111}
       .s{font-size:14px;fill:#666}
-      .g{font-size:14px;fill:#b45309}
+      .g{font-size:14px;fill:#0369a1}
       .ok{font-size:14px;fill:#111}
       .box{fill:#fff;stroke:#e5e5e5;stroke-width:1.5}
     </style>
   </defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
 
   <text x="60" y="60" class="h">RISK</text>
   <text x="400" y="60" class="h">CONTROL IN CODE</text>
@@ -60,7 +60,7 @@
   <text x="800" y="460" class="g">resp.content is read in full first</text>
 
   <!-- R5 -->
-  <rect x="40" y="508" width="1120" height="96" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="40" y="508" width="1120" height="96" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="60" y="546" class="id">R5</text>
   <text x="110" y="546" class="t">Output location</text>
   <text x="110" y="570" class="s">writes outside out_dir</text>

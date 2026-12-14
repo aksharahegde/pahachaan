@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <text x="60" y="60" font-size="24" font-weight="600" fill="#111">Claude Haiku 5.5: input cost by prompt length (all fresh tokens)</text>
 <rect x="60" y="90" width="1080" height="470" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <!-- axes: x 0..150K -> 140..1100 ; y 0..$0.08 -> 500..140 -->
@@ -18,9 +18,9 @@
 <!-- $0.10/M: at 100K = 0.01 -> y=455 -->
 <polyline points="140,500 780,455" fill="none" stroke="#111" stroke-width="3"/>
 <!-- $0.50/M: at 100K = 0.05 -> y=275 ; at 150K = 0.075 -> y=162.5 -->
-<polyline points="780,275 1100,162.5" fill="none" stroke="#f19a2b" stroke-width="3"/>
-<line x1="780" y1="455" x2="780" y2="275" stroke="#f19a2b" stroke-width="3"/>
-<circle cx="774" cy="455.5" r="6" fill="#111"/><circle cx="786" cy="272.7" r="6" fill="#f19a2b"/>
+<polyline points="780,275 1100,162.5" fill="none" stroke="#0ea5e9" stroke-width="3"/>
+<line x1="780" y1="455" x2="780" y2="275" stroke="#0ea5e9" stroke-width="3"/>
+<circle cx="774" cy="455.5" r="6" fill="#111"/><circle cx="786" cy="272.7" r="6" fill="#0ea5e9"/>
 <text x="758" y="440" font-size="15" fill="#111" text-anchor="end">99K: $0.0099</text>
 <text x="800" y="268" font-size="15" fill="#111">101K: $0.0505</text>
 <text x="300" y="300" font-size="16" fill="#333">$0.10 per MTok on the whole prompt</text>
