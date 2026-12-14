@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410">
+<rect width="1200" height="410" fill="#fafafa"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Two kinds of cleanup</text>
+<text x="60" y="112" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#0369a1" text-anchor="start" font-weight="700">AUTOMATIC</text>
+<rect x="60" y="125" width="320" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="220.0" y="153.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">PR merged</text>
+<text x="220.0" y="177.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">work is in main</text>
+<rect x="440" y="125" width="320" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600.0" y="153.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">remove worktree</text>
+<text x="600.0" y="177.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">hook fires</text>
+<line x1="380" y1="165" x2="438" y2="165" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="820" y="125" width="320" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="980.0" y="153.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">delete branch</text>
+<text x="980.0" y="177.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">feature / bugfix</text>
+<line x1="760" y1="165" x2="818" y2="165" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="60" y="272" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#0369a1" text-anchor="start" font-weight="700">SUGGEST ONLY</text>
+<rect x="60" y="285" width="240" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="180.0" y="313.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">scan the disk</text>
+<text x="180.0" y="337.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">uv, Docker, npm, pnpm, bun</text>
+<rect x="340" y="285" width="240" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="460.0" y="313.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">suggestions</text>
+<text x="460.0" y="337.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">caches + build folders</text>
+<line x1="300" y1="325" x2="338" y2="325" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="620" y="285" width="240" height="80" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
+<text x="740.0" y="313.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">I decide</text>
+<text x="740.0" y="337.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">delete or keep</text>
+<line x1="580" y1="325" x2="618" y2="325" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="900" y="285" width="240" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1020.0" y="313.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">clean</text>
+<text x="1020.0" y="337.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">only what I picked</text>
+<line x1="860" y1="325" x2="898" y2="325" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+</svg>

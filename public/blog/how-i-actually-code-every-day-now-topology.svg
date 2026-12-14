@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580">
+<rect width="1200" height="580" fill="#fafafa"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Who runs what</text>
+<rect x="60" y="100" width="1080" height="100" rx="14" fill="#f4f4f5" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="90" y="142" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#111" text-anchor="start" font-weight="700">Ollama</text>
+<text x="90" y="168" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="start">local, free, private</text>
+<rect x="380" y="120" width="330" height="60" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="545.0" y="138.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">bonsai-2</text>
+<text x="545.0" y="162.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">small: titles</text>
+<rect x="750" y="120" width="360" height="60" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="930.0" y="138.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">mimo-v2.6</text>
+<text x="930.0" y="162.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">big: summaries, News fetcher</text>
+<rect x="60" y="270" width="400" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="260.0" y="308.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">MacBook Pro · M4 Pro 16 GB</text>
+<text x="260.0" y="332.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">own Ollama</text>
+<rect x="740" y="270" width="400" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="940.0" y="308.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">Mac mini · M4 16 GB</text>
+<text x="940.0" y="332.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">own Ollama, exposed on the LAN</text>
+<line x1="462" y1="320" x2="738" y2="320" stroke="#999" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#a)"/>
+<text x="600" y="306" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">sometimes, over the LAN</text>
+<line x1="260" y1="270" x2="260" y2="202" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="940" y1="270" x2="940" y2="202" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="60" y="450" width="840" height="90" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
+<text x="480.0" y="483.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">Claude Code + Codex</text>
+<text x="480.0" y="507.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">driven through their CLIs · the code · the only API bill</text>
+<line x1="260" y1="370" x2="260" y2="448" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="800" y1="370" x2="800" y2="448" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="940" y="450" width="200" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1040.0" y="483.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">Claude app</text>
+<text x="1040.0" y="507.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Android: steer sessions</text>
+<line x1="940" y1="495" x2="902" y2="495" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+</svg>

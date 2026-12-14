@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+<rect width="1200" height="520" fill="#fafafa"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Where the day actually went</text>
+<rect x="60" y="110" width="300" height="75" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="210.0" y="135.5" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">coding sessions</text>
+<text x="210.0" y="159.5" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">automatic</text>
+<line x1="360" y1="147" x2="478" y2="225" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="60" y="205" width="300" height="75" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="210.0" y="230.5" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">app usage</text>
+<text x="210.0" y="254.5" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">automatic</text>
+<line x1="360" y1="242" x2="478" y2="262" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="60" y="300" width="300" height="75" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="210.0" y="325.5" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">calendar meetings</text>
+<text x="210.0" y="349.5" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">automatic</text>
+<line x1="360" y1="337" x2="478" y2="299" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="60" y="395" width="300" height="75" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="210.0" y="420.5" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">ad-hoc work</text>
+<text x="210.0" y="444.5" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">manual entry</text>
+<line x1="360" y1="432" x2="478" y2="336" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="480" y="200" width="260" height="160" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
+<text x="610.0" y="268.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">timeline</text>
+<text x="610.0" y="292.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">vertical, one place</text>
+<rect x="860" y="160" width="280" height="85" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1000.0" y="190.5" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">day · week · month</text>
+<text x="1000.0" y="214.5" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">where the time went</text>
+<rect x="860" y="315" width="280" height="85" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1000.0" y="345.5" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">morning brief</text>
+<text x="1000.0" y="369.5" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">+ today's API cost estimate</text>
+<line x1="740" y1="260" x2="858" y2="205" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="740" y1="300" x2="858" y2="355" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+</svg>
