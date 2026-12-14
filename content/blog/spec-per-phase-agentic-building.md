@@ -2,7 +2,7 @@
 title: "22 phases in twelve hours: what spec-per-phase agent building skips"
 description: I built an email intelligence app with a coding agent, one spec doc and one pull request per phase. The commit history shows what that method gets right and what it quietly skips.
 path: /blog/spec-per-phase-agentic-building
-published: 2026-12-24T12:00:00.000Z
+published: 2026-06-16T12:00:00.000Z
 category: ai
 cover: /blog/spec-per-phase-agentic-building.png
 thumbnail: /blog/thumbnails/spec-per-phase-agentic-building.png
