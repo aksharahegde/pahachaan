@@ -2,7 +2,7 @@
 title: "Chat history saved as a note is an injection surface"
 description: fxidian saves every chat as a Markdown note in your Obsidian vault. That makes the model's output something Obsidian will render later, with all your plugins. Here's how the plugin neutralizes it, and what it still doesn't cover.
 path: /blog/chat-history-is-an-injection-surface
-published: 2026-12-26T12:00:00.000Z
+published: 2026-12-09T12:00:00.000Z
 category: ai
 cover: /blog/chat-history-is-an-injection-surface.png
 thumbnail: /blog/thumbnails/chat-history-is-an-injection-surface.png
