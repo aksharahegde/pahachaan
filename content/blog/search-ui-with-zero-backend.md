@@ -2,7 +2,7 @@
 title: "A search product with zero backend"
 description: easynpm searches npm straight from the browser, with no server of its own. Here's what that buys, and what it costs when the API underneath changes and nobody tells your app.
 path: /blog/search-ui-with-zero-backend
-published: 2027-01-09T12:00:00.000Z
+published: 2026-12-14T12:00:00.000Z
 category: engineering
 cover: /blog/search-ui-with-zero-backend.png
 thumbnail: /blog/thumbnails/search-ui-with-zero-backend.png
