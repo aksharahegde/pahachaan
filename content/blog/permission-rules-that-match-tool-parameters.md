@@ -2,7 +2,7 @@
 title: "Writing agent permission rules that match tool parameters"
 description: Claude Code deny and ask rules can match a tool's input parameters with Tool(param:value). What the syntax matches, what it deliberately refuses to match, and copy-paste rules for subagents, background commands and skills.
 path: /blog/permission-rules-that-match-tool-parameters
-published: 2027-02-15T12:00:00.000Z
+published: 2026-11-24T12:00:00.000Z
 category: ai
 cover: /blog/permission-rules-that-match-tool-parameters.png
 thumbnail: /blog/thumbnails/permission-rules-that-match-tool-parameters.png
