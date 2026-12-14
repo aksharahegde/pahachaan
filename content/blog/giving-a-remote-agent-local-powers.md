@@ -2,7 +2,7 @@
 title: "Giving a remote agent local powers, carefully"
 description: My Flutter menu-bar app lets a cloud browser agent ask for my clipboard, my screen and my files. The first version said yes to all of it. Here's what changed, and where the gates still don't reach.
 path: /blog/giving-a-remote-agent-local-powers
-published: 2026-12-31T12:00:00.000Z
+published: 2026-06-15T12:00:00.000Z
 category: ai
 cover: /blog/giving-a-remote-agent-local-powers.png
 thumbnail: /blog/thumbnails/giving-a-remote-agent-local-powers.png
