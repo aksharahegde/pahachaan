@@ -2,7 +2,7 @@
 title: "When a model that can't write prose is the better fit"
 description: should-we-meet explains every call in a sentence, and the model behind it can't write sentences. Eleven typed questions in one request, a templated rationale, and a 0.7 bar before anything is stated as fact.
 path: /blog/when-a-non-generative-model-fits
-published: 2027-01-19T12:00:00.000Z
+published: 2026-09-22T12:00:00.000Z
 category: ai
 cover: /blog/when-a-non-generative-model-fits.png
 thumbnail: /blog/thumbnails/when-a-non-generative-model-fits.png
