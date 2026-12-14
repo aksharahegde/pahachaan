@@ -74,14 +74,16 @@
               class="overflow-hidden bg-zinc-200 dark:bg-zinc-900"
               :style="{ aspectRatio: photo.aspect || '4 / 5' }"
             >
-              <img
+              <NuxtImg
                 :src="photo.src"
                 :alt="photo.alt"
+                format="webp"
+                sizes="sm:100vw md:50vw lg:400px"
                 loading="lazy"
                 class="size-full object-cover grayscale transition duration-500 hover:contrast-125"
                 :class="{ 'opacity-0': isGridPhotoHidden(photo) }"
                 :style="getGridPhotoStyle(photo)"
-              >
+              />
             </div>
             <span class="mt-3 flex items-start justify-between gap-4 text-[11px] leading-5">
               <span class="font-medium text-zinc-800 dark:text-zinc-200">{{ photo.title }}</span>

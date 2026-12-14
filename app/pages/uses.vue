@@ -13,12 +13,14 @@
         </p>
       </div>
 
-      <img
+      <NuxtImg
         v-if="pageMeta.cover"
         :src="pageMeta.cover"
         alt="Workspace development environment"
+        format="webp"
+        sizes="sm:100vw md:768px"
         class="w-full rounded-lg border border-zinc-100 dark:border-zinc-900"
-      >
+      />
 
       <aside>
         <h2 class="mb-4 text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-950 dark:text-zinc-50">

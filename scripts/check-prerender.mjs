@@ -9,6 +9,7 @@ const postCategories = new Set();
 const maxBlogHtmlBytes = 250 * 1024;
 let htmlCount = 0;
 let largestBlog = { path: "", bytes: 0 };
+const ipxUrls = new Set();
 
 for (const file of blogFiles) {
   const source = await readFile(join(blogDir, file), "utf8");
@@ -49,13 +50,25 @@ async function inspect(directory) {
       await inspect(path);
     } else if (entry.name.endsWith(".html")) {
       htmlCount++;
-      if ((await readFile(path, "utf8")).includes("sql_dump")) {
+      const html = await readFile(path, "utf8");
+      if (html.includes("sql_dump")) {
         throw new Error(`${relative(publicDir, path)} references sql_dump`);
       }
+      for (const [url] of html.matchAll(/\/_ipx\/[^"'\s)]+/g)) ipxUrls.add(url);
     }
   }
 }
 
 await inspect(publicDir);
+
+// ipxStatic only works for images generated at prerender time; a missing file is a broken image on Workers.
+for (const url of ipxUrls) {
+  try {
+    await stat(join(publicDir, decodeURIComponent(url.replaceAll("&amp;", "&"))));
+  } catch {
+    throw new Error(`Referenced optimized image was not generated: ${url}`);
+  }
+}
 console.log(`Checked ${blogFiles.length} blog routes, ${postCategories.size} categories, and ${htmlCount} prerendered HTML files.`);
+console.log(`Verified ${ipxUrls.size} optimized image URLs exist.`);
 console.log(`Largest blog HTML: ${largestBlog.path} (${largestBlog.bytes} bytes; limit ${maxBlogHtmlBytes}).`);
