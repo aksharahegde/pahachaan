@@ -2,7 +2,7 @@
 title: "Previewing Nuxt 5 today"
 description: One line in nuxt.config turns on most of Nuxt 5's defaults while you're still on Nuxt 4. What it flips, what it leaves out, what it would hit on this site, and how Node's new yearly releases fit into the same plan.
 path: /blog/previewing-nuxt-5-today
-published: 2027-03-13T12:00:00.000Z
+published: 2026-12-07T12:00:00.000Z
 category: engineering
 cover: /blog/previewing-nuxt-5-today.png
 thumbnail: /blog/thumbnails/previewing-nuxt-5-today.png
@@ -84,7 +84,7 @@ And some I can't predict by reading. The Vite Environment API change depends on 
 
 The [Nuxt 5 upgrade guide](https://nuxt.com/docs/5.x/getting-started/upgrade) says Nuxt 5 supports Node.js `^22.22.0`, `^24.15.0` and `>=26.0.0`. On Node 24, anything from 24.11 to 24.14 has to move up.
 
-If you're on a recent Nuxt 4, you've mostly paid this already. Nuxt 4.6 requires `^22.22.3 || ^24.15.0 || >=26.0.0`. The catch is in that first range. Node's [release schedule](https://github.com/nodejs/Release) puts Node 22's end of life at April 30, 2027. A Nuxt 5 app that still builds on Node 22 is building on a line with weeks of support left, as this post goes out.
+If you're on a recent Nuxt 4, you've mostly paid this already. Nuxt 4.6 requires `^22.22.3 || ^24.15.0 || >=26.0.0`. The catch is in that first range. Node's [release schedule](https://github.com/nodejs/Release) puts Node 22's end of life at April 30, 2027. A Nuxt 5 app that still builds on Node 22 is building on a line with less than five months of support left, as this post goes out.
 
 ### Node goes yearly
 
