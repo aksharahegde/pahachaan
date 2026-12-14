@@ -2,7 +2,7 @@
 title: "Moving Nuxt Content from Vercel to Cloudflare Workers and D1"
 description: What it took to move this site from Vercel to Cloudflare Workers. A D1 binding, a one-character query fix in 13 files, a geo shim, a WASM image renderer, and config that survives a deploy.
 path: /blog/nuxt-content-vercel-to-cloudflare-d1
-published: 2026-12-17T12:00:00.000Z
+published: 2026-12-07T12:00:00.000Z
 category: engineering
 cover: /blog/nuxt-content-vercel-to-cloudflare-d1.png
 thumbnail: /blog/thumbnails/nuxt-content-vercel-to-cloudflare-d1.png
