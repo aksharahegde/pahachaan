@@ -2,7 +2,7 @@
 title: "When the client plan assumed a protocol the server never shipped"
 description: I planned a macOS companion app around a WebSocket contract my browser agent never exposed. Probing /status rescued it, the event names drifted the same afternoon, and a later security fix quietly undid the rescue.
 path: /blog/client-assumed-a-protocol-never-shipped
-published: 2026-12-30T12:00:00.000Z
+published: 2026-06-14T12:00:00.000Z
 category: engineering
 cover: /blog/client-assumed-a-protocol-never-shipped.png
 thumbnail: /blog/thumbnails/client-assumed-a-protocol-never-shipped.png
