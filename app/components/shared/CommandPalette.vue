@@ -36,34 +36,24 @@ const colorMode = useColorMode();
 const searchTerm = ref("");
 
 const { isCommandPaletteOpen, closeCommandPalette, openCommandPalette } = useCommandPalette();
+const commandIndex = useState<any>("command-index", () => null);
+let commandIndexRequest: Promise<any> | undefined;
 
-const { data: projects } = await useAsyncData("command-projects", () =>
-  queryCollection("projects").all()
-);
+const loadCommandIndex = () => {
+  if (commandIndex.value) return Promise.resolve(commandIndex.value);
+  commandIndexRequest ??= $fetch("/api/command-index.json").then((index) => {
+    commandIndex.value = index;
+    return index;
+  });
+  return commandIndexRequest;
+};
 
-const { data: articles } = await useAsyncData("command-articles", () =>
-  queryCollection("blog")
-    .select("path", "title", "description", "published")
-    .where("title", "<>", "Blog")
-    .order("published", "DESC")
-    .all()
-);
-
-const { data: resources } = await useAsyncData("command-resources", () =>
-  queryCollection("resources").all()
-);
-
-const { data: photos } = await useAsyncData("command-photos", () =>
-  queryCollection("photos").all()
-);
-
-const { data: contactData } = await useAsyncData("command-contact", () =>
-  queryCollection("contact").first()
-);
-
-const { data: footerData } = await useAsyncData("command-footer", () =>
-  queryCollection("footer").first()
-);
+const projects = computed(() => commandIndex.value?.projects || []);
+const articles = computed(() => commandIndex.value?.articles || []);
+const resources = computed(() => commandIndex.value?.resources || []);
+const photos = computed(() => commandIndex.value?.photos || []);
+const contactData = computed(() => commandIndex.value?.contact || null);
+const footerData = computed(() => commandIndex.value?.footer || null);
 
 const hasSearchTerm = computed(() => searchTerm.value.trim().length > 0);
 const siteUrl = computed(() => config.public.baseURL || "");
@@ -96,7 +86,7 @@ const copyText = async (text?: string) => {
 };
 
 const getContactUrl = (name: string) =>
-  contactData.value?.contact?.find((item) => item.name.toLowerCase() === name.toLowerCase())?.url;
+  contactData.value?.contact?.find((item: any) => item.name.toLowerCase() === name.toLowerCase())?.url;
 
 const getEmailAddress = () => getContactUrl("Email")?.replace(/^mailto:/, "");
 
@@ -270,6 +260,7 @@ onBeforeUnmount(() => {
 });
 
 watch(isCommandPaletteOpen, (isOpen) => {
+  if (isOpen) void loadCommandIndex();
   if (!isOpen) {
     searchTerm.value = "";
   }

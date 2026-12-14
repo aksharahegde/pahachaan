@@ -75,22 +75,27 @@
   </main>
 </template>
 <script setup>
-import { createMarkdownParser } from "comark";
 import { useDateFormat } from "@vueuse/core";
 import { defineArticle } from "@unhead/schema-org/vue";
-import { articlePlugins, ArticleRenderer } from "~/composables/comark";
-
-const parseMarkdown = createMarkdownParser({ plugins: articlePlugins });
+import { ArticleRenderer } from "~/composables/comark-renderer";
 
 const route = useRoute();
 const { slug } = route.params;
 const config = useRuntimeConfig();
 
 const { data: page } = await useAsyncData(route.path, async () => {
-  const doc = await queryCollection("blog").where("path", "=", route.path).first();
+  const doc = await queryCollection("blog")
+    .select("path", "title", "description", "published", "updated", "category", "cover", "rawbody")
+    .where("path", "=", route.path)
+    .first();
   if (!doc?.rawbody) return null;
-  const tree = await parseMarkdown(doc.rawbody);
-  return { doc, tree };
+  const [{ createMarkdownParser }, { articlePlugins }] = await Promise.all([
+    import("comark"),
+    import("~/composables/comark"),
+  ]);
+  const tree = await createMarkdownParser({ plugins: articlePlugins })(doc.rawbody);
+  const { rawbody: _rawbody, ...metadata } = doc;
+  return { doc: metadata, tree };
 });
 
 if (!page.value) {

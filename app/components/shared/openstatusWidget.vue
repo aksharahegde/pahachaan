@@ -70,7 +70,7 @@ const dictionary: any = {
 } as const;
 
 if (config.public.statusSiteSlug) {
-  const { data } = await useFetch("/api/site-status");
+  const { data } = await useFetch("/api/site-status", { server: false });
   const key = statusEnum.includes(data.value?.status)
     ? data.value?.status
     : "unknown";

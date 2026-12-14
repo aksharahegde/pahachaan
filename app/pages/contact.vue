@@ -20,10 +20,7 @@
   </main>
 </template>
 <script setup>
-import { createMarkdownParser } from "comark";
-import { ArticleRenderer, articlePlugins } from "~/composables/comark";
-
-const parseMarkdown = createMarkdownParser({ plugins: articlePlugins });
+import { ArticleRenderer } from "~/composables/comark-renderer";
 
 const route = useRoute();
 const config = useRuntimeConfig();
@@ -36,7 +33,13 @@ if (!doc.value?.rawbody) {
   throw createError({ statusCode: 404, statusMessage: "Not found" });
 }
 
-const { data: tree } = await useAsyncData("contact-tree", () => parseMarkdown(doc.value.rawbody));
+const { data: tree } = await useAsyncData("contact-tree", async () => {
+  const [{ createMarkdownParser }, { articlePlugins }] = await Promise.all([
+    import("comark"),
+    import("~/composables/comark"),
+  ]);
+  return createMarkdownParser({ plugins: articlePlugins })(doc.value.rawbody);
+});
 
 const pageMeta = computed(() => ({
   title: "Contact",

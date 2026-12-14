@@ -9,7 +9,6 @@ const isCloudflare = process.env.NITRO_PRESET?.startsWith("cloudflare");
 
 export default defineNuxtConfig({
   experimental: {
-    payloadExtraction: false,
     writeEarlyHints: true,
     defaults: {
       nuxtLink: {
@@ -36,6 +35,12 @@ export default defineNuxtConfig({
     "nuxt-llms",
     ...(studioEnabled ? ["nuxt-studio"] : []),
   ],
+
+  // Markdown requests are served by the site's middleware below; disable the
+  // SEO module's competing redirect-based negotiation to the .md twin.
+  aiReady: {
+    contentNegotiation: false,
+  },
 
   css: ["~/assets/css/main.css"],
 
@@ -75,12 +80,15 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
-    // No swr/prerender here: these pages go through markdown content negotiation
-    // (Accept: text/markdown) in server/middleware/00.markdown-negotiation.ts, and
-    // Vercel's edge/ISR cache does not vary its cache key by the Accept header —
-    // caching a route here previously caused the markdown variant to get served to
-    // every visitor regardless of what they asked for (a real production incident).
-    // These routes render per-request instead.
+    // Content pages are prerendered at build time. Cloudflare runs the Worker first
+    // for page routes so the markdown negotiation middleware can select a variant.
+  },
+
+  nitro: {
+    prerender: {
+      crawlLinks: true,
+      routes: ["/", "/blog", "/rss.xml", "/sitemap.xml", "/api/command-index.json"],
+    },
   },
 
   content: {

@@ -60,7 +60,7 @@
   </main>
 </template>
 <script setup>
-import { UsesComark } from "~/composables/comark";
+const UsesComark = defineAsyncComponent(() => import("~/components/content/UsesComark.vue"));
 
 const route = useRoute();
 const config = useRuntimeConfig();

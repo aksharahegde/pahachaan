@@ -12,21 +12,30 @@ export default defineEventHandler(async (event) => {
   const url = getRequestURL(event);
   const path = url.pathname;
 
-  // Skip API routes, internal/build routes, and any path that already
-  // resolves to its own file (rss.xml, sitemap.xml, DESIGN.md, assets, ...).
+  // Skip API routes, internal/build routes, and paths with an explicit extension.
   if (path.startsWith("/api/") || path.startsWith("/_") || path.startsWith("/__") || path.includes(".")) {
     return;
   }
 
   appendHeader(event, "Vary", "Accept");
-  // Never let a shared/edge cache store these responses: Vercel's edge and ISR
-  // cache does not partition its cache key by the Accept header, so caching a
-  // negotiated response here can serve the wrong variant (e.g. markdown) to
-  // every subsequent visitor regardless of what they asked for.
-  setHeader(event, "Cache-Control", "private, no-store");
+  // A public, immediately stale response permits storage while requiring each
+  // cache to revalidate the Accept-varying HTML or markdown representation.
+  setHeader(event, "Cache-Control", "public, max-age=0, must-revalidate");
 
   const accept = getRequestHeader(event, "accept");
-  if (!prefersMarkdown(accept)) return;
+  if (!prefersMarkdown(accept)) {
+    const assets = (event.context as any).cloudflare?.env?.ASSETS;
+    if (assets) {
+      const response = await assets.fetch(new Request(url, { method: event.method, headers: event.headers }));
+      if (response.status !== 404) {
+        const headers = new Headers(response.headers);
+        headers.set("Vary", headers.has("Vary") ? `${headers.get("Vary")}, Accept` : "Accept");
+        headers.set("Cache-Control", "public, max-age=0, must-revalidate");
+        return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+      }
+    }
+    return;
+  }
 
   const config = useRuntimeConfig(event);
   const baseURL = (config.public.baseURL ?? "").replace(/\/+$/, "");

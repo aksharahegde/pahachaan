@@ -20,6 +20,7 @@
     "predev": "cp DESIGN.md public/DESIGN.md && bun scripts/build-be-like-akshara-skills.mjs",
     "build": "nuxt build",
     "build:cf": "bun run prebuild && NITRO_PRESET=cloudflare_module NUXT_PUBLIC_SITE_URL=https://akshara.dev OWNER_NAME='Akshara Hegde' TWITTER_HANDLE=@akshara_dev STATUS_SITE_SLUG=akshara NUXT_PUBLIC_MINIMAL_MODE=true nuxt build",
+    "check:prerender": "bun scripts/check-prerender.mjs",
     "deploy:cf": "bun run build:cf && wrangler deploy",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
