@@ -2,7 +2,7 @@
 title: "Scrub previews without a video pipeline"
 description: How the Screendrop Worker gives recordings hover-scrub thumbnails with one sprite-sheet JPEG, five numbers of grid metadata, and a WebVTT file generated per request on a Cloudflare Worker.
 path: /blog/sprite-sheet-scrub-previews
-published: 2027-01-13T12:00:00.000Z
+published: 2026-11-23T12:00:00.000Z
 category: engineering
 cover: /blog/sprite-sheet-scrub-previews.png
 thumbnail: /blog/thumbnails/sprite-sheet-scrub-previews.png
