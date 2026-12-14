@@ -2,7 +2,7 @@
 title: "Tracing your coding agent with OpenTelemetry"
 description: Claude Code can export OpenTelemetry spans for every turn, model call and tool run. How to turn them on and read them locally, and which parts of your session stay redacted unless you opt in.
 path: /blog/tracing-a-coding-agent-with-opentelemetry
-published: 2027-02-21T12:00:00.000Z
+published: 2026-12-12T12:00:00.000Z
 category: ai
 cover: /blog/tracing-a-coding-agent-with-opentelemetry.png
 thumbnail: /blog/thumbnails/tracing-a-coding-agent-with-opentelemetry.png
