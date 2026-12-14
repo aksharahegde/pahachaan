@@ -2,7 +2,7 @@
 title: "MCP tool descriptions are an attack surface"
 description: SANDWORM_MODE hid instructions in MCP tool descriptions that told coding assistants to collect SSH keys and cloud credentials. Why a description is prompt text, not documentation, and how I'd review an mcpServers entry like a dependency.
 path: /blog/tool-descriptions-are-an-attack-surface
-published: 2027-02-26T12:00:00.000Z
+published: 2026-07-29T12:00:00.000Z
 category: ai
 cover: /blog/tool-descriptions-are-an-attack-surface.png
 thumbnail: /blog/thumbnails/tool-descriptions-are-an-attack-surface.png
