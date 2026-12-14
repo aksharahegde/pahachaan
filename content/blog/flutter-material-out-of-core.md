@@ -2,7 +2,7 @@
 title: "Flutter 3.50 moves Material out of core"
 description: Flutter 3.50 deprecates the Material and Cupertino libraries inside the SDK in favour of the material_ui and cupertino_ui packages. What dart fix does, what the compatibility bridge can't do, and how I'd migrate a small app.
 path: /blog/flutter-material-out-of-core
-published: 2027-03-22T12:00:00.000Z
+published: 2026-12-05T12:00:00.000Z
 category: engineering
 cover: /blog/flutter-material-out-of-core.png
 thumbnail: /blog/thumbnails/flutter-material-out-of-core.png
