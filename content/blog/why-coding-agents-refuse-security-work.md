@@ -2,7 +2,7 @@
 title: "Why your coding agent quietly refuses security work now"
 description: Frontier models now ship with cyber classifiers that reroute or stop security requests. Where a flagged request goes, what a refusal looks like on the wire, and how to tell one from a bug.
 path: /blog/why-coding-agents-refuse-security-work
-published: 2027-02-11T12:00:00.000Z
+published: 2026-12-09T12:00:00.000Z
 category: ai
 cover: /blog/why-coding-agents-refuse-security-work.png
 thumbnail: /blog/thumbnails/why-coding-agents-refuse-security-work.png
