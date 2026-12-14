@@ -2,7 +2,7 @@
 title: "MLX, llama.cpp and Ollama: a map of local inference on Apple Silicon"
 description: Ollama, LM Studio and llama.cpp all run models on a Mac, but underneath there are really two engines. Who builds what, how Ollama picks between them, how M5 Neural Accelerators get used, and how to check which engine is running.
 path: /blog/apple-silicon-local-inference-map
-published: 2027-02-28T12:00:00.000Z
+published: 2026-12-09T12:00:00.000Z
 category: ai
 cover: /blog/apple-silicon-local-inference-map.png
 thumbnail: /blog/thumbnails/apple-silicon-local-inference-map.png
