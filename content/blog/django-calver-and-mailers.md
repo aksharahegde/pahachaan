@@ -2,7 +2,7 @@
 title: "Django's move to CalVer and MAILERS: clearing deprecation warnings now"
 description: Django 6.1 deprecates every EMAIL_* setting in favour of MAILERS, and the warnings it raises are the kind your CI probably hides. How to surface them, what to change, and what the switch to calendar versions means for upgrade planning.
 path: /blog/django-calver-and-mailers
-published: 2027-03-23T12:00:00.000Z
+published: 2026-08-07T12:00:00.000Z
 category: engineering
 cover: /blog/django-calver-and-mailers.png
 thumbnail: /blog/thumbnails/django-calver-and-mailers.png
