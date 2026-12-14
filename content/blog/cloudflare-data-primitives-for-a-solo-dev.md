@@ -2,7 +2,7 @@
 title: "Cloudflare's 2026 data primitives for a solo developer"
 description: Cloudflare's Birthday Week added Workers KV Instant, K2 and Basin next to D1, KV and R2. I went through what each one is for, its limits, and which of them would replace anything in the Nuxt-on-Workers stack behind this site.
 path: /blog/cloudflare-data-primitives-for-a-solo-dev
-published: 2027-03-24T12:00:00.000Z
+published: 2026-12-07T12:00:00.000Z
 category: engineering
 cover: /blog/cloudflare-data-primitives-for-a-solo-dev.png
 thumbnail: /blog/thumbnails/cloudflare-data-primitives-for-a-solo-dev.png
