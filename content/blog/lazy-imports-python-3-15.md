@@ -2,7 +2,7 @@
 title: "Lazy imports in Python 3.15 for a slow CLI"
 description: Python 3.15 adds a lazy keyword for imports. I tried it on lci, a CLI that still supports 3.11, and found the one rule about __lazy_modules__ that the docs make easy to miss.
 path: /blog/lazy-imports-python-3-15
-published: 2027-03-17T12:00:00.000Z
+published: 2026-12-09T12:00:00.000Z
 category: engineering
 cover: /blog/lazy-imports-python-3-15.png
 thumbnail: /blog/thumbnails/lazy-imports-python-3-15.png
