@@ -2,6 +2,9 @@
 <rect width="1200" height="430" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">One line for every coding request</text>
+<rect x="300" y="78" width="600" height="38" rx="12" fill="#ecfeff" stroke="#0ea5e9" stroke-width="1.5"/>
+<text x="600" y="97" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#075985" text-anchor="middle" dominant-baseline="middle">Obsidian project knowledge · notes + captured articles</text>
+<line x1="600" y1="116" x2="380" y2="128" stroke="#0ea5e9" stroke-width="2" marker-end="url(#a)"/>
 <rect x="60" y="130" width="200" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="160.0" y="163.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">intake</text>
 <text x="160.0" y="187.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">task over MCP</text>

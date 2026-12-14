@@ -24,6 +24,8 @@ The hardware is a MacBook Pro M4 Pro and a Mac mini M4, both with 16 GB of unifi
 
 Each Mac runs its own Ollama. I also expose the Mac mini's instance on my local network, so the MacBook can use it instead of loading another model. On a 16 GB laptop, not loading a model is often the best optimisation available. It is not glamorous, but neither is watching memory pressure turn the rest of the machine into soup.
 
+I also offload heavier coding work to the Mac mini when I can. That gives the MacBook some relief during long coding sessions: fewer builds, agent processes and background jobs competing for the same memory while I am still using it as my main machine.
+
 The routing rule is simple:
 
 - **Small model, frequent jobs.** `bonsai-2` (3.2 GB) generates session titles. It's a small, frequent job that needs to be fast, not clever.

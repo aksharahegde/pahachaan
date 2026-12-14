@@ -25,6 +25,11 @@
 <line x1="584" y1="175" x2="614" y2="175" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
 <line x1="776" y1="175" x2="806" y2="175" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
 <line x1="968" y1="175" x2="998" y2="175" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="300" width="500" height="90" rx="14" fill="#ecfeff" stroke="#0ea5e9" stroke-width="1.5"/>
+<text x="290.0" y="333.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">Obsidian knowledge</text>
+<text x="290.0" y="357.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">project notes + captured articles</text>
+<path d="M540 300 C680 240 850 230 998 200" fill="none" stroke="#0ea5e9" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#a)"/>
+<text x="690" y="250" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#0369a1" text-anchor="middle">project context</text>
 <rect x="616" y="300" width="160" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="696.0" y="333.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle">rejected</text>
 <text x="696.0" y="357.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">never reaches an agent</text>
