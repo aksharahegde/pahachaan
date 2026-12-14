@@ -2,7 +2,7 @@
 title: "Vite 8's bundled dev mode: what it is and when to try it"
 description: Vite built its dev server on not bundling. Vite 8.1 added an experimental mode that bundles anyway. Here's why, how to turn it on, what it breaks, and why I'm not using it on this site yet.
 path: /blog/vite-8-bundled-dev-mode
-published: 2027-03-11T12:00:00.000Z
+published: 2026-12-09T12:00:00.000Z
 category: engineering
 cover: /blog/vite-8-bundled-dev-mode.png
 thumbnail: /blog/thumbnails/vite-8-bundled-dev-mode.png
