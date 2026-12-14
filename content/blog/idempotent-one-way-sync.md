@@ -2,7 +2,7 @@
 title: "Designing an idempotent one-way sync from Obsidian"
 description: How SupaSync makes "press Full Sync again" a safe answer to any failure, using a local hash map, an upsert key and a strict rule about when state moves. Plus the one place it can still delete something it shouldn't.
 path: /blog/idempotent-one-way-sync
-published: 2027-02-02T12:00:00.000Z
+published: 2026-02-15T12:00:00.000Z
 category: engineering
 cover: /blog/idempotent-one-way-sync.png
 thumbnail: /blog/thumbnails/idempotent-one-way-sync.png
