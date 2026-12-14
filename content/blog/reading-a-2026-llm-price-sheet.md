@@ -2,7 +2,7 @@
 title: "How to read an LLM price sheet in 2026"
 description: The headline input and output rates are the least useful numbers on a model's rate card. Cache-hit ratios, fast-mode multipliers and long-context cliffs decide the bill. Worked arithmetic from Anthropic's and OpenAI's published prices.
 path: /blog/reading-a-2026-llm-price-sheet
-published: 2027-02-09T12:00:00.000Z
+published: 2026-12-12T12:00:00.000Z
 category: ai
 cover: /blog/reading-a-2026-llm-price-sheet.png
 thumbnail: /blog/thumbnails/reading-a-2026-llm-price-sheet.png
