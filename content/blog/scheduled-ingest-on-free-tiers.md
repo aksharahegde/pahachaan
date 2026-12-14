@@ -2,7 +2,7 @@
 title: "Scheduled ingest on serverless free tiers"
 description: ThreatPkg syncs every 30 minutes on my machine and once a day on Vercel Hobby. What that gap costs when each run has a per-ecosystem cap, and why its in-memory rate limiter only limits per instance.
 path: /blog/scheduled-ingest-on-free-tiers
-published: 2027-01-04T12:00:00.000Z
+published: 2026-12-14T12:00:00.000Z
 category: engineering
 cover: /blog/scheduled-ingest-on-free-tiers.png
 thumbnail: /blog/thumbnails/scheduled-ingest-on-free-tiers.png
