@@ -2,7 +2,7 @@
 title: "Dependency cooldowns would have dodged most of 2026's worms"
 description: The malicious package versions of 2026 were mostly caught within hours. A package manager that refuses anything younger than a few days never installs them. Here's the setting in each tool, and what a cooldown doesn't cover.
 path: /blog/dependency-cooldowns
-published: 2027-03-04T12:00:00.000Z
+published: 2026-11-21T12:00:00.000Z
 category: engineering
 cover: /blog/dependency-cooldowns.png
 thumbnail: /blog/thumbnails/dependency-cooldowns.png
@@ -14,7 +14,7 @@ PyPI's [incident report on the LiteLLM and Telnyx compromises](https://blog.pypi
 
 Nobody needed a smarter scanner to avoid those installs. They needed to be a few hours late.
 
-That's the whole idea behind a dependency cooldown: tell your package manager to ignore any version published in the last few days. By the end of 2026, every package manager I use had a setting for it. They all picked a different name and a different unit.
+That's the whole idea behind a dependency cooldown: tell your package manager to ignore any version published in the last few days. By late 2026, every package manager I use had a setting for it. They all picked a different name and a different unit.
 
 ### The window is short
 
