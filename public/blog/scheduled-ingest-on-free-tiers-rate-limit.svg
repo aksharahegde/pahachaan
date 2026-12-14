@@ -2,7 +2,7 @@
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker>
   </defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <g font-family="Inter, system-ui, sans-serif" fill="#111">
     <text x="40" y="52" font-size="24" font-weight="600">One client, one limit per instance</text>
     <text x="40" y="80" font-size="16" fill="#666">server/middleware/rate-limit.ts keeps its buckets in a module-level Map</text>
@@ -25,7 +25,7 @@
       <rect x="644" y="110" width="320" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
       <text x="664" y="146" font-size="17" font-weight="600">Instance A</text>
       <text x="664" y="172" font-size="14" font-family="ui-monospace, Menlo, monospace">buckets: ip:GET → 120/120</text>
-      <text x="664" y="194" font-size="13" fill="#c26a00">next request: 429</text>
+      <text x="664" y="194" font-size="13" fill="#0369a1">next request: 429</text>
 
       <rect x="644" y="245" width="320" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
       <text x="664" y="281" font-size="17" font-weight="600">Instance B</text>
@@ -45,7 +45,7 @@
     <text x="1010" y="220" font-size="14" fill="#666">not used for</text>
     <text x="1010" y="244" font-size="14" fill="#666">limits</text>
 
-    <rect x="40" y="520" width="1120" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <rect x="40" y="520" width="1120" height="90" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
     <text x="64" y="556" font-size="16">Effective limit ≈ 120 per minute × instances that happen to serve you. A cold start resets the count.</text>
     <text x="64" y="584" font-size="16">Within one instance it holds, and with fluid compute one instance serves many concurrent requests.</text>
   </g>

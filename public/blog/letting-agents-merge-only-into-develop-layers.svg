@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="600" y="50" text-anchor="middle" font-size="26" font-weight="600" fill="#111">Which layer stops a merge into main?</text>
   <g font-size="16" fill="#555" font-weight="600">
     <text x="640" y="110" text-anchor="middle">PreToolUse guard</text>
@@ -24,11 +24,11 @@
     <text x="60" y="516">git push origin develop:main</text>
   </g>
   <g font-size="16" text-anchor="middle">
-    <text x="640" y="196" fill="#111" font-weight="600">blocked</text><text x="840" y="196" fill="#999">no rule</text><text x="1040" y="196" fill="#f19a2b" font-weight="600">needs a PR + review</text>
-    <text x="640" y="276" fill="#999">not seen</text><text x="840" y="276" fill="#111" font-weight="600">denied</text><text x="1040" y="276" fill="#f19a2b" font-weight="600">needs a PR + review</text>
-    <text x="640" y="356" fill="#999">allowed</text><text x="840" y="356" fill="#999">no rule</text><text x="1040" y="356" fill="#f19a2b" font-weight="600">that repo's own rules</text>
-    <text x="640" y="436" fill="#999">allowed</text><text x="840" y="436" fill="#999">no rule</text><text x="1040" y="436" fill="#f19a2b" font-weight="600">needs a PR + review</text>
-    <text x="640" y="516" fill="#111" font-weight="600">blocked</text><text x="840" y="516" fill="#999">asks first</text><text x="1040" y="516" fill="#f19a2b" font-weight="600">push rejected</text>
+    <text x="640" y="196" fill="#111" font-weight="600">blocked</text><text x="840" y="196" fill="#999">no rule</text><text x="1040" y="196" fill="#0ea5e9" font-weight="600">needs a PR + review</text>
+    <text x="640" y="276" fill="#999">not seen</text><text x="840" y="276" fill="#111" font-weight="600">denied</text><text x="1040" y="276" fill="#0ea5e9" font-weight="600">needs a PR + review</text>
+    <text x="640" y="356" fill="#999">allowed</text><text x="840" y="356" fill="#999">no rule</text><text x="1040" y="356" fill="#0ea5e9" font-weight="600">that repo's own rules</text>
+    <text x="640" y="436" fill="#999">allowed</text><text x="840" y="436" fill="#999">no rule</text><text x="1040" y="436" fill="#0ea5e9" font-weight="600">needs a PR + review</text>
+    <text x="640" y="516" fill="#111" font-weight="600">blocked</text><text x="840" y="516" fill="#999">asks first</text><text x="1040" y="516" fill="#0ea5e9" font-weight="600">push rejected</text>
   </g>
   <text x="600" y="600" text-anchor="middle" font-size="15" fill="#999">Branch protection column assumes a rule on main that requires a reviewed PR and that the agent's token can't bypass.</text>
 </svg>

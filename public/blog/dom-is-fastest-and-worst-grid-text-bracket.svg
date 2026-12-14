@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="70" font-size="30" font-weight="700" fill="#111">What the performance.now() bracket sees</text>
   <text x="60" y="106" font-size="19" fill="#555">One frame, 2,400 cells. Horizontal scale: milliseconds since the rAF callback started.</text>
 
@@ -13,14 +13,14 @@
     <text x="820" y="546">16.6 ms</text>
     <text x="1100" y="546">25 ms</text>
   </g>
-  <line x1="820" y1="140" x2="820" y2="520" stroke="#f19a2b" stroke-width="2" stroke-dasharray="6 6"/>
-  <text x="830" y="160" font-size="16" fill="#c97a12">frame budget</text>
+  <line x1="820" y1="140" x2="820" y2="520" stroke="#0ea5e9" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="830" y="160" font-size="16" fill="#0369a1">frame budget</text>
 
   <!-- DOM lane -->
   <text x="60" y="235" font-size="22" font-weight="700" fill="#111">DOM</text>
   <text x="60" y="262" font-size="15" fill="#666">1.2 ms timed</text>
   <text x="60" y="284" font-size="15" fill="#666">180 / 180 dropped</text>
-  <rect x="240" y="200" width="42" height="70" rx="8" fill="#fff" stroke="#f19a2b" stroke-width="2.5"/>
+  <rect x="240" y="200" width="42" height="70" rx="8" fill="#fff" stroke="#0ea5e9" stroke-width="2.5"/>
   <text x="261" y="241" font-size="14" fill="#111" text-anchor="middle">JS</text>
   <rect x="288" y="200" width="250" height="70" rx="8" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="413" y="241" font-size="16" fill="#111" text-anchor="middle">style recalc + layout</text>
@@ -28,8 +28,8 @@
   <text x="644" y="241" font-size="16" fill="#111" text-anchor="middle">paint</text>
   <rect x="750" y="200" width="120" height="70" rx="8" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="810" y="241" font-size="16" fill="#111" text-anchor="middle">composite</text>
-  <path d="M240 186 v-10 h42 v10" fill="none" stroke="#f19a2b" stroke-width="2"/>
-  <text x="300" y="182" font-size="15" fill="#c97a12">timer stops here</text>
+  <path d="M240 186 v-10 h42 v10" fill="none" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="300" y="182" font-size="15" fill="#0369a1">timer stops here</text>
   <text x="890" y="232" font-size="16" fill="#111">misses the frame</text>
   <text x="890" y="254" font-size="14" fill="#777">(illustrative widths)</text>
 
@@ -37,13 +37,13 @@
   <text x="60" y="395" font-size="22" font-weight="700" fill="#111">Canvas2D</text>
   <text x="60" y="422" font-size="15" fill="#666">2.9 ms timed</text>
   <text x="60" y="444" font-size="15" fill="#666">0 / 180 dropped</text>
-  <rect x="240" y="360" width="100" height="70" rx="8" fill="#fff" stroke="#f19a2b" stroke-width="2.5"/>
+  <rect x="240" y="360" width="100" height="70" rx="8" fill="#fff" stroke="#0ea5e9" stroke-width="2.5"/>
   <text x="290" y="393" font-size="14" fill="#111" text-anchor="middle">JS +</text>
   <text x="290" y="411" font-size="14" fill="#111" text-anchor="middle">fillText</text>
   <rect x="346" y="360" width="60" height="70" rx="8" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="376" y="401" font-size="13" fill="#111" text-anchor="middle">comp.</text>
-  <path d="M240 346 v-10 h100 v10" fill="none" stroke="#f19a2b" stroke-width="2"/>
-  <text x="350" y="342" font-size="15" fill="#c97a12">timer sees the drawing</text>
+  <path d="M240 346 v-10 h100 v10" fill="none" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="350" y="342" font-size="15" fill="#0369a1">timer sees the drawing</text>
   <text x="430" y="401" font-size="16" fill="#111">done with ~4.5x headroom</text>
 
   <text x="60" y="600" font-size="17" fill="#555">Timed and dropped-frame figures from spikes/grid-text-budget.md. Block widths after the JS block are a sketch, not measurements.</text>

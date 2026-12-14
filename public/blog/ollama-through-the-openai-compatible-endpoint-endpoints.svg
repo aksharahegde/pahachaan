@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="62" font-size="26" font-weight="600" fill="#111">Which Ollama endpoint gets called</text>
   <text x="60" y="96" font-size="17" fill="#555">@ai-sdk/openai since AI SDK 5: calling the provider directly means the Responses API</text>
 
@@ -12,7 +12,7 @@
   <text x="80" y="420" font-size="16" fill="#111" font-family="ui-monospace, Menlo, monospace">ollamaProvider.chat(id)</text>
   <text x="80" y="448" font-size="14" fill="#777">the documented fix</text>
 
-  <rect x="500" y="150" width="300" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="500" y="150" width="300" height="90" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="520" y="190" font-size="16" fill="#111" font-family="ui-monospace, Menlo, monospace">POST /v1/responses</text>
   <text x="520" y="218" font-size="14" fill="#555">Ollama v0.13.3+, non-stateful</text>
 

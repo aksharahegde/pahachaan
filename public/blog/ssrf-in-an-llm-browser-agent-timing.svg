@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
   <text x="60" y="70" font-size="28" font-weight="600" fill="#111">When each URL is checked</text>
   <rect x="60" y="120" width="210" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="165" y="160" font-size="19" font-weight="600" fill="#111" text-anchor="middle">Model</text>
   <text x="165" y="186" font-size="15" fill="#666" text-anchor="middle">navigate(url)</text>
-  <rect x="340" y="120" width="230" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+  <rect x="340" y="120" width="230" height="90" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="1.5"/>
   <text x="455" y="160" font-size="19" font-weight="600" fill="#111" text-anchor="middle">validateSafeUrl</text>
   <text x="455" y="186" font-size="15" fill="#666" text-anchor="middle">before the request</text>
   <rect x="640" y="120" width="230" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -21,7 +21,7 @@
   <text x="755" y="460" font-size="19" font-weight="600" fill="#111" text-anchor="middle">Subresources</text>
   <text x="755" y="486" font-size="15" fill="#666" text-anchor="middle">img, script, iframe, fetch</text>
   <line x1="755" y1="362" x2="755" y2="416" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
-  <rect x="940" y="270" width="210" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+  <rect x="940" y="270" width="210" height="90" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="1.5"/>
   <text x="1045" y="310" font-size="19" font-weight="600" fill="#111" text-anchor="middle">page.url() check</text>
   <text x="1045" y="336" font-size="15" fill="#666" text-anchor="middle">after the request</text>
   <line x1="872" y1="315" x2="936" y2="315" stroke="#999" stroke-width="2" marker-end="url(#a)"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="66" font-size="28" font-weight="700" fill="#111">What #139 moved</text>
   <text x="60" y="100" font-size="18" fill="#666">Same Nuxt app. Four assumptions that don't hold in a Worker.</text>
   <text x="200" y="150" font-size="16" font-weight="700" fill="#888" text-anchor="middle" letter-spacing="1">ON VERCEL</text>
@@ -15,7 +15,7 @@
     <rect x="60" y="490" width="290" height="84" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
     <text x="84" y="524" font-weight="700">Config</text><text x="84" y="552" font-size="15" fill="#555">env vars, push to deploy</text>
 
-    <rect x="830" y="172" width="310" height="84" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+    <rect x="830" y="172" width="310" height="84" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="1.5"/>
     <text x="854" y="206" font-weight="700">D1 binding "DB"</text><text x="854" y="234" font-size="15" fill="#555">dump imported on first query</text>
     <rect x="830" y="278" width="310" height="84" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
     <text x="854" y="312" font-weight="700">request.cf</text><text x="854" y="340" font-size="15" fill="#555">shimmed into the old header shape</text>
@@ -29,9 +29,9 @@
     <line x1="360" y1="426" x2="820" y2="426"/><line x1="360" y1="532" x2="820" y2="532"/>
   </g>
   <g font-size="14" fill="#777" text-anchor="middle">
-    <rect x="490" y="196" width="200" height="34" rx="17" fill="#f6f5f3"/><text x="590" y="218">no file system</text>
-    <rect x="490" y="302" width="200" height="34" rx="17" fill="#f6f5f3"/><text x="590" y="324">different platform</text>
-    <rect x="490" y="408" width="200" height="34" rx="17" fill="#f6f5f3"/><text x="590" y="430">no native addons</text>
-    <rect x="490" y="514" width="200" height="34" rx="17" fill="#f6f5f3"/><text x="590" y="536">deploy drops dashboard vars</text>
+    <rect x="490" y="196" width="200" height="34" rx="17" fill="#fafafa"/><text x="590" y="218">no file system</text>
+    <rect x="490" y="302" width="200" height="34" rx="17" fill="#fafafa"/><text x="590" y="324">different platform</text>
+    <rect x="490" y="408" width="200" height="34" rx="17" fill="#fafafa"/><text x="590" y="430">no native addons</text>
+    <rect x="490" y="514" width="200" height="34" rx="17" fill="#fafafa"/><text x="590" y="536">deploy drops dashboard vars</text>
   </g>
 </svg>

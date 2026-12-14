@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Unbundled dev vs bundled dev: one page load</text>
 <text x="60" y="110" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#777" text-anchor="start" xml:space="preserve">UNBUNDLED (default)</text>
@@ -29,13 +29,13 @@
 <line x1="395" y1="292" x2="395" y2="310" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
 <line x1="395" y1="362" x2="395" y2="380" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
 <text x="300" y="470" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">…one request per module, discovered import by import</text>
-<text x="300" y="496" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#f19a2b" text-anchor="start" xml:space="preserve">thousands of requests on a large app</text>
+<text x="300" y="496" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#0ea5e9" text-anchor="start" xml:space="preserve">thousands of requests on a large app</text>
 <line x1="800" y1="100" x2="800" y2="590" stroke="#e5e5e5" stroke-width="1.5" stroke-dasharray="6 6"/>
 <text x="840" y="110" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#777" text-anchor="start" xml:space="preserve">BUNDLED (experimental)</text>
 <rect x="840" y="130" width="300" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="990.0" y="154.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Browser</text>
 <text x="990.0" y="178.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">GET /</text>
-<rect x="840" y="250" width="300" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="840" y="250" width="300" height="90" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="990.0" y="273.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Lazy bundle</text>
 <text x="990.0" y="297.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">only what this page needs</text>
 <text x="990.0" y="317.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">dep optimizer skipped</text>
@@ -49,5 +49,5 @@
 <rect x="840" y="480" width="300" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="990.0" y="504.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">HMR patch</text>
 <text x="990.0" y="528.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">in memory, sent to client</text>
-<text x="840" y="590" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#f19a2b" text-anchor="start" xml:space="preserve">a few chunk requests per page</text>
+<text x="840" y="590" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#0ea5e9" text-anchor="start" xml:space="preserve">a few chunk requests per page</text>
 </svg>

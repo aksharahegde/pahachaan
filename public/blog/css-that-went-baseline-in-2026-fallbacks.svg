@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">What a browser without support does</text>
 <text x="60" y="120" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#777" text-anchor="start" xml:space="preserve">Feature</text>
@@ -13,7 +13,7 @@
 <text x="84" y="277" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">sibling-index(), progress()</text>
 <text x="470" y="277" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">declaration dropped at parse</text>
 <text x="850" y="277" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">plain value on the line before</text>
-<rect x="60" y="324" width="1080" height="76" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="60" y="324" width="1080" height="76" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="84" y="369" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">alpha(from var(--x) / 50%)</text>
 <text x="470" y="369" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">invalid at computed time: initial value</text>
 <text x="850" y="369" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">@supports block</text>
@@ -25,5 +25,5 @@
 <text x="84" y="553" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">column-rule / row-rule on grid</text>
 <text x="470" y="553" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">plain gaps</text>
 <text x="850" y="553" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">nothing to add</text>
-<text x="60" y="620" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">Orange: the case where "fallback declaration first" silently fails.</text>
+<text x="60" y="620" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">Blue: the case where "fallback declaration first" silently fails.</text>
 </svg>

@@ -12,7 +12,7 @@
       .e{fill:none;stroke:#999;stroke-width:1.5}
     </style>
   </defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
 
   <rect x="40" y="250" width="200" height="110" rx="14" class="box"/>
   <text x="140" y="292" class="t" text-anchor="middle">User taps delete</text>
@@ -57,7 +57,7 @@
   <text x="1050" y="106" class="t" text-anchor="middle">Nothing changes</text>
   <text x="1050" y="130" class="s" text-anchor="middle">file and Room row kept</text>
 
-  <rect x="940" y="180" width="220" height="130" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="940" y="180" width="220" height="130" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="1050" y="220" class="m" text-anchor="middle">forgetMeta(ids)</text>
   <text x="1050" y="248" class="s" text-anchor="middle">deletes photo_meta rows</text>
   <text x="1050" y="272" class="s" text-anchor="middle">(not collection or</text>

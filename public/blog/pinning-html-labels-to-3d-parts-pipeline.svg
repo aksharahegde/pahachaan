@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="70" font-size="28" font-weight="600" fill="#111">One anchor, every render</text>
   <text x="60" y="104" font-size="18" fill="#555">UsbSectionCanvas.vue, TresCanvas @render</text>
 
@@ -10,7 +10,7 @@
     <text x="80" y="230" font-size="16" fill="#333">empty TresGroup</text>
     <text x="80" y="256" font-size="16" fill="#333">at the pin, same Z()</text>
     <text x="80" y="282" font-size="16" fill="#333">as its mesh</text>
-    <text x="80" y="312" font-size="15" fill="#f19a2b" font-family="ui-monospace, Menlo, monospace">c_vbus</text>
+    <text x="80" y="312" font-size="15" fill="#0ea5e9" font-family="ui-monospace, Menlo, monospace">c_vbus</text>
   </g>
   <g>
     <rect x="340" y="160" width="230" height="170" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -40,14 +40,14 @@
 
   <rect x="60" y="390" width="1080" height="200" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="80" y="424" font-size="18" font-weight="600" fill="#111">Overlay</text>
-  <rect x="80" y="450" width="220" height="120" rx="10" fill="#f6f5f3"/>
+  <rect x="80" y="450" width="220" height="120" rx="10" fill="#fafafa"/>
   <text x="100" y="490" font-size="16" font-weight="700" fill="#111">VBUS</text>
   <text x="100" y="514" font-size="14" fill="#555">+5V power rail</text>
   <text x="100" y="552" font-size="13" fill="#777">label: fixed rail slot</text>
   <rect x="380" y="440" width="700" height="135" rx="10" fill="none" stroke="#e5e5e5" stroke-width="1.5" stroke-dasharray="6 6"/>
   <text x="396" y="466" font-size="13" fill="#777">canvas</text>
-  <rect x="760" y="486" width="140" height="60" rx="6" fill="#ecebe8" stroke="#ccc"/>
-  <circle cx="790" cy="516" r="7" fill="#f19a2b"/>
+  <rect x="760" y="486" width="140" height="60" rx="6" fill="#f4f4f5" stroke="#ccc"/>
+  <circle cx="790" cy="516" r="7" fill="#0ea5e9"/>
   <polyline points="300,500 470,500 784,514" fill="none" stroke="#111" stroke-width="2" marker-end="url(#a)"/>
   <text x="820" y="574" font-size="13" fill="#777">endpoint moves every frame</text>
 </svg>

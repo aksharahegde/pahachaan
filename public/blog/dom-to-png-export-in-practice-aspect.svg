@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <text x="60" y="60" font-size="22" font-weight="600" fill="#111">On screen: preview box</text>
 <text x="60" y="88" font-size="16" fill="#666">full column width × 500px, heading 38px</text>
 <rect x="60" y="110" width="560" height="300" rx="14" fill="#184e77"/>
@@ -21,5 +21,5 @@
 <rect x="60" y="490" width="660" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="84" y="530" font-size="17" fill="#111">Text is sized in px, not relative to the frame.</text>
 <text x="84" y="560" font-size="17" fill="#111">The export reflows, so the composition changes.</text>
-<rect x="84" y="576" width="8" height="8" rx="2" fill="#f19a2b"/><text x="100" y="585" font-size="14" fill="#666">Illustrative, scaled to fit. Not a captured export.</text>
+<rect x="84" y="576" width="8" height="8" rx="2" fill="#0ea5e9"/><text x="100" y="585" font-size="14" fill="#666">Illustrative, scaled to fit. Not a captured export.</text>
 </svg>

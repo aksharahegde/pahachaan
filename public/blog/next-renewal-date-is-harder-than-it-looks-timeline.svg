@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="64" font-size="26" font-weight="600" fill="#111">Checked on Dec 14, 2026: where each answer lands</text>
   <!-- axis: 2023-01 at x=100, 2028-07 at x=1140 ; per year ~ 189 px -->
   <line x1="100" y1="330" x2="1140" y2="330" stroke="#999" stroke-width="2"/>
@@ -12,22 +12,22 @@
     <line x1="1045" y1="322" x2="1045" y2="338" stroke="#999" stroke-width="2"/><text x="1045" y="362">2028</text>
   </g>
   <!-- today: 2026-12-14 -> 667+189*0.95 = 847 -->
-  <line x1="847" y1="110" x2="847" y2="560" stroke="#f19a2b" stroke-width="2.5" stroke-dasharray="6 5"/>
-  <text x="847" y="100" font-size="16" font-weight="600" fill="#b06a10" text-anchor="middle">today</text>
+  <line x1="847" y1="110" x2="847" y2="560" stroke="#0ea5e9" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="847" y="100" font-size="16" font-weight="600" fill="#0369a1" text-anchor="middle">today</text>
   <!-- monthly row -->
   <text x="60" y="160" font-size="18" font-weight="600" fill="#111">Monthly, first paid Mar 10, 2023</text>
   <circle cx="139" cy="200" r="7" fill="#999"/><text x="139" y="230" font-size="14" fill="#555" text-anchor="middle">first</text>
   <circle cx="291" cy="200" r="9" fill="#fff" stroke="#111" stroke-width="2.5"/>
   <text x="291" y="182" font-size="14" fill="#111" text-anchor="middle">original: Jan 10, 2024</text>
   <text x="291" y="232" font-size="14" fill="#777" text-anchor="middle">in the past → always "soon"</text>
-  <circle cx="861" cy="200" r="9" fill="#f19a2b"/>
+  <circle cx="861" cy="200" r="9" fill="#0ea5e9"/>
   <text x="875" y="205" font-size="14" fill="#111">correct: Jan 10, 2027</text>
   <!-- yearly row -->
   <text x="60" y="440" font-size="18" font-weight="600" fill="#111">Yearly, renews every Dec 16</text>
-  <circle cx="851" cy="480" r="9" fill="#f19a2b"/>
+  <circle cx="851" cy="480" r="9" fill="#0ea5e9"/>
   <text x="836" y="485" font-size="14" fill="#111" text-anchor="end">correct: Dec 16, 2026 (2 days)</text>
   <circle cx="1052" cy="480" r="9" fill="#fff" stroke="#111" stroke-width="2.5"/>
   <text x="1052" y="512" font-size="14" fill="#111" text-anchor="middle">original: Jan 16, 2028</text>
   <text x="1052" y="534" font-size="14" fill="#777" text-anchor="middle">too far → never "soon"</text>
-  <text x="60" y="600" font-size="16" fill="#555">Window for "renewing soon": today to today + 3 days. Only the orange dots fall where they should.</text>
+  <text x="60" y="600" font-size="16" fill="#555">Window for "renewing soon": today to today + 3 days. Only the blue dots fall where they should.</text>
 </svg>

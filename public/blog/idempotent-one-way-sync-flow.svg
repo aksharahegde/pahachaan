@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="64" font-size="26" font-weight="600" fill="#111">Full sync: remote write first, local state second</text>
   <!-- row 1 -->
   <rect x="60" y="110" width="230" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -20,7 +20,7 @@
   <line x1="290" y1="165" x2="345" y2="165" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <line x1="580" y1="165" x2="635" y2="165" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <!-- upsert -->
-  <rect x="930" y="110" width="210" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="930" y="110" width="210" height="110" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="1035" y="152" font-size="20" font-weight="600" fill="#111" text-anchor="middle">Upsert batch</text>
   <text x="1035" y="180" font-size="16" fill="#555" text-anchor="middle">50 notes per request</text>
   <text x="1035" y="203" font-size="14" fill="#777" text-anchor="middle">onConflict user_id,path</text>
@@ -40,6 +40,6 @@
   <text x="1055" y="408" font-size="16" fill="#555" text-anchor="middle">path in failedPaths</text>
   <text x="1055" y="432" font-size="14" fill="#777" text-anchor="middle">old hash stays</text>
   <!-- retry loop -->
-  <path d="M1055,455 L1055,560 L175,560 L175,225" fill="none" stroke="#f19a2b" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#a)"/>
+  <path d="M1055,455 L1055,560 L175,560 L175,225" fill="none" stroke="#0ea5e9" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#a)"/>
   <text x="615" y="595" font-size="17" fill="#111" text-anchor="middle">Next run sees it as new or modified again. Re-sending a row that already landed just overwrites it.</text>
 </svg>

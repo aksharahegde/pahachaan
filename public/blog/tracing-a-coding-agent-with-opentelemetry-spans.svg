@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">One turn as spans</text>
 <rect x="60" y="100" width="380" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -17,7 +17,7 @@
 <line x1="210" y1="360" x2="210" y2="580" stroke="#999" stroke-width="2"/>
 <line x1="210" y1="420" x2="258" y2="420" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
 <line x1="210" y1="505" x2="258" y2="505" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
-<rect x="260" y="385" width="380" height="70" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="260" y="385" width="380" height="70" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="450.0" y="409.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">tool.blocked_on_user</text>
 <text x="450.0" y="433.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">waiting for a permission decision</text>
 <rect x="260" y="470" width="380" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -30,7 +30,7 @@
 <text x="770" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">interaction</text>
 <rect x="760" y="200" width="90" height="26" rx="6" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="768" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">llm</text>
-<rect x="850" y="245" width="150" height="26" rx="6" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="850" y="245" width="150" height="26" rx="6" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="858" y="263" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">blocked</text>
 <rect x="1000" y="245" width="70" height="26" rx="6" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="1006" y="263" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">exec</text>

@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="62" font-size="26" font-weight="600" fill="#111">Where each status comes from</text>
   <rect x="60" y="110" width="300" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="210" y="155" font-size="20" font-weight="600" fill="#111" text-anchor="middle">act in Docker</text>
   <text x="210" y="185" font-size="15" fill="#555" text-anchor="middle">stdout + stderr, exit code</text>
   <line x1="360" y1="140" x2="820" y2="140" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <text x="590" y="128" font-size="15" fill="#555" text-anchor="middle">exit code only</text>
-  <rect x="830" y="100" width="310" height="80" rx="14" fill="#fdf1e0" stroke="#f19a2b" stroke-width="1.5"/>
+  <rect x="830" y="100" width="310" height="80" rx="14" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
   <text x="985" y="135" font-size="19" font-weight="600" fill="#111" text-anchor="middle">run status</text>
   <text x="985" y="162" font-size="15" fill="#333" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">0 = success, else failure</text>
   <line x1="210" y1="220" x2="210" y2="285" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
@@ -23,9 +23,9 @@
   <line x1="620" y1="435" x2="820" y2="435" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <rect x="830" y="290" width="310" height="290" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="985" y="332" font-size="19" font-weight="600" fill="#111" text-anchor="middle">job + step status</text>
-  <rect x="860" y="360" width="250" height="56" rx="12" fill="#f6f5f3" stroke="#e5e5e5" stroke-width="1.5"/>
+  <rect x="860" y="360" width="250" height="56" rx="12" fill="#fafafa" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="985" y="394" font-size="16" fill="#111" text-anchor="middle">success</text>
-  <rect x="860" y="490" width="250" height="56" rx="12" fill="#fdf1e0" stroke="#f19a2b" stroke-width="1.5"/>
+  <rect x="860" y="490" width="250" height="56" rx="12" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
   <text x="985" y="524" font-size="16" fill="#111" text-anchor="middle">failure (sticky)</text>
   <line x1="950" y1="416" x2="950" y2="485" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <text x="940" y="458" font-size="14" fill="#555" text-anchor="end">later failure</text>

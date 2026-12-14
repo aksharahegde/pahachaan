@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <g font-family="Inter, system-ui, sans-serif" fill="#111">
     <text x="40" y="52" font-size="24" font-weight="600">Same runSyncAll(), two schedules</text>
     <text x="40" y="80" font-size="16" fill="#666">One day, 00:00 to 24:00 UTC. Each run takes at most the 40 newest MAL-* IDs per ecosystem.</text>
@@ -19,8 +19,8 @@
     <text x="64" y="328" font-size="18" font-weight="600">Vercel Hobby</text>
     <text x="64" y="352" font-size="14" fill="#666">vercel.json cron '0 6 * * *' calls GET /api/cron/sync, maxDuration 300s</text>
     <line x1="64" y1="410" x2="1136" y2="410" stroke="#999" stroke-width="2"/>
-    <rect x="332" y="392" width="44" height="36" rx="6" fill="#f19a2b" opacity="0.25"/>
-    <rect x="331" y="390" width="3" height="40" fill="#f19a2b"/>
+    <rect x="332" y="392" width="44" height="36" rx="6" fill="#0ea5e9" opacity="0.25"/>
+    <rect x="331" y="390" width="3" height="40" fill="#0ea5e9"/>
     <text x="300" y="452" font-size="14" fill="#666">06:00, fires anywhere in 06:00 to 06:59</text>
     <text x="760" y="452" font-size="14" fill="#666">1 run a day, up to 40 npm IDs</text>
     <g font-size="12" fill="#999">
@@ -28,7 +28,7 @@
     </g>
 
     <!-- evidence -->
-    <rect x="40" y="484" width="1120" height="126" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <rect x="40" y="484" width="1120" height="126" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
     <text x="64" y="518" font-size="18" font-weight="600">What 40 a day misses</text>
     <text x="64" y="546" font-size="15" fill="#333">OSV's npm modified_id.csv, Nov 13 to Dec 13, 2026: 15 of 31 UTC days had more than 40 MAL-* rows.</text>
     <text x="64" y="572" font-size="15" fill="#333">Busiest day: 1,181. These are modifications, not all new reports, but the cap applies to both.</text>

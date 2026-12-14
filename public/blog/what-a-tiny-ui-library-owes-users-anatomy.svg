@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="64" font-size="26" font-weight="600" fill="#111">One injected message, five promises</text>
   <!-- the message box mock -->
   <rect x="330" y="240" width="540" height="130" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -8,7 +8,7 @@
   <text x="380" y="312" font-size="18" fill="#fff"><tspan font-weight="700">✓ Success:</tspan> Operation completed</text>
   <text x="818" y="300" font-size="22" fill="#fff">×</text>
   <!-- callouts -->
-  <rect x="60" y="110" width="330" height="96" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="60" y="110" width="330" height="96" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="80" y="144" font-size="18" font-weight="600" fill="#111">1. Escaping</text>
   <text x="80" y="172" font-size="15" fill="#555">message goes into innerHTML</text>
   <text x="80" y="194" font-size="15" fill="#555">fix: textContent</text>

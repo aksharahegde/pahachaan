@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Nuxt releases vs this site's upgrades, 2026</text>
 <text x="80" y="130" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#777" text-anchor="start" xml:space="preserve">RELEASE</text>
@@ -26,10 +26,10 @@
 <text x="330" y="436" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">Nov 2</text>
 <text x="580" y="436" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">Nov 5</text>
 <text x="850" y="436" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">3 days</text>
-<rect x="60" y="478" width="1080" height="66" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="60" y="478" width="1080" height="66" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="80" y="518" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">4.7  (Nitro v3 opt-in)</text>
 <text x="330" y="518" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">Nov 23</text>
-<text x="580" y="518" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#f19a2b" text-anchor="start" xml:space="preserve">not yet</text>
+<text x="580" y="518" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#0ea5e9" text-anchor="start" xml:space="preserve">not yet</text>
 <text x="850" y="518" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve"></text>
 <text x="60" y="600" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">Starting point: 4.4.8, July 2. Feature releases got weeks of lag; security releases got days.</text>
 </svg>

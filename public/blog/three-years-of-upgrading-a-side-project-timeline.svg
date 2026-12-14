@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="62" font-size="26" font-weight="600" fill="#111">easynpm, July 2023 to December 2026</text>
   <line x1="80" y1="330" x2="1130" y2="330" stroke="#999" stroke-width="2"/>
-  <rect x="420" y="318" width="330" height="24" rx="6" fill="#ecebe8"/>
+  <rect x="420" y="318" width="330" height="24" rx="6" fill="#f4f4f5"/>
   <text x="585" y="372" font-size="15" fill="#555" text-anchor="middle">no commits for 25 months</text>
   <g font-size="14" fill="#555" text-anchor="middle">
     <text x="100" y="360">2023</text><text x="380" y="360">2024</text><text x="790" y="360">2026</text>
@@ -27,8 +27,8 @@
   <text x="580" y="206" font-size="14" fill="#333">stays on Svelte 4</text>
   <text x="580" y="229" font-size="14" fill="#333">Node 18 → 20 → 22 in 8 min</text>
   <line x1="790" y1="270" x2="790" y2="321" stroke="#999" stroke-width="1.5"/>
-  <circle cx="1000" cy="330" r="11" fill="#f19a2b"/>
-  <rect x="820" y="420" width="320" height="150" rx="14" fill="#fdf1e0" stroke="#f19a2b" stroke-width="1.5"/>
+  <circle cx="1000" cy="330" r="11" fill="#0ea5e9"/>
+  <rect x="820" y="420" width="320" height="150" rx="14" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
   <text x="840" y="455" font-size="17" font-weight="600" fill="#111">Oct 2026: 2.0.0</text>
   <text x="840" y="483" font-size="14" fill="#333">Svelte 5, Kit 3, Vite 8,</text>
   <text x="840" y="506" font-size="14" fill="#333">Tailwind 4, Flowbite 4, TS 6</text>

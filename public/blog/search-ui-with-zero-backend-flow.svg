@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="600" y="60" text-anchor="middle" font-size="26" font-weight="600" fill="#111">easynpm: the browser talks to npm directly</text>
   <!-- Netlify -->
   <rect x="70" y="130" width="300" height="170" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -9,7 +9,7 @@
   <text x="220" y="240" text-anchor="middle" font-size="17" fill="#555">+ hard-coded sitemap.xml</text>
   <text x="220" y="275" text-anchor="middle" font-size="15" fill="#999">the only server code</text>
   <!-- Browser -->
-  <rect x="70" y="380" width="300" height="190" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="70" y="380" width="300" height="190" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="220" y="425" text-anchor="middle" font-size="22" font-weight="600" fill="#111">Your browser</text>
   <text x="220" y="462" text-anchor="middle" font-size="17" fill="#555">debounce 750 ms</text>
   <text x="220" y="492" text-anchor="middle" font-size="17" fill="#555">build install command</text>
@@ -21,12 +21,12 @@
   <rect x="760" y="130" width="380" height="440" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="950" y="175" text-anchor="middle" font-size="22" font-weight="600" fill="#111">registry.npmjs.com</text>
   <text x="950" y="203" text-anchor="middle" font-size="15" fill="#999">access-control-allow-origin: *</text>
-  <rect x="790" y="235" width="320" height="140" rx="12" fill="#f6f5f3" stroke="#e5e5e5" stroke-width="1.5"/>
+  <rect x="790" y="235" width="320" height="140" rx="12" fill="#fafafa" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="950" y="272" text-anchor="middle" font-size="18" font-family="ui-monospace, Menlo, monospace" fill="#111">GET /-/v1/search</text>
   <text x="950" y="305" text-anchor="middle" font-size="16" fill="#555">result cards: name, version,</text>
   <text x="950" y="330" text-anchor="middle" font-size="16" fill="#555">downloads, dependents, score</text>
   <text x="950" y="357" text-anchor="middle" font-size="15" fill="#999">cache-control: max-age=300</text>
-  <rect x="790" y="400" width="320" height="140" rx="12" fill="#f6f5f3" stroke="#e5e5e5" stroke-width="1.5"/>
+  <rect x="790" y="400" width="320" height="140" rx="12" fill="#fafafa" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="950" y="437" text-anchor="middle" font-size="18" font-family="ui-monospace, Menlo, monospace" fill="#111">GET /&lt;name&gt;</text>
   <text x="950" y="470" text-anchor="middle" font-size="16" fill="#555">full packument: README,</text>
   <text x="950" y="495" text-anchor="middle" font-size="16" fill="#555">dist-tags, every version</text>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <!-- state -->
   <rect x="40" y="70" width="300" height="250" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="64" y="108" font-size="21" font-weight="600" fill="#111">state</text>
@@ -24,7 +24,7 @@
   <!-- jev -->
   <line x1="342" y1="195" x2="452" y2="300" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <line x1="342" y1="470" x2="452" y2="350" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
-  <rect x="456" y="250" width="220" height="140" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="456" y="250" width="220" height="140" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="566" y="304" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Jev</text>
   <text x="566" y="334" font-size="16" fill="#555" text-anchor="middle">one request</text>
   <text x="566" y="358" font-size="16" fill="#555" text-anchor="middle">no text output</text>

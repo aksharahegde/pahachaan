@@ -80,7 +80,7 @@ None of that is hard. But it's seven changes to a file whose whole appeal was be
 
 <img src="/blog/mcp-went-stateless-checklist.svg" alt="Checklist for a small hand-written MCP server: initialize for legacy clients still works; modern tools/call works by accident; server/discover missing; header validation missing; ttlMs and cacheScope missing on list results; GET should be 405 for modern-only; Origin validation missing">
 
-*My server against the new revision. Green is fine, orange is work.*
+*My server against the new revision. Green is fine, blue is work.*
 
 ### Two ways to migrate
 

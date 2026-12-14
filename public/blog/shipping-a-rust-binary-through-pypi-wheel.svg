@@ -10,10 +10,10 @@
       .l{font-size:13px;font-weight:600;letter-spacing:.08em;fill:#666}
       .box{fill:#fff;stroke:#e5e5e5;stroke-width:1.5}
       .e{fill:none;stroke:#999;stroke-width:1.5}
-      .chip{fill:#f6f5f3;stroke:#e5e5e5;stroke-width:1}
+      .chip{fill:#fafafa;stroke:#e5e5e5;stroke-width:1}
     </style>
   </defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
 
   <rect x="40" y="70" width="260" height="150" rx="14" class="box"/>
   <text x="60" y="104" class="t">Cargo binary</text>
@@ -29,7 +29,7 @@
   <text x="380" y="178" class="s">binary as a wheel "script"</text>
 
   <path d="M640 145 H698" class="e" marker-end="url(#a)"/>
-  <rect x="700" y="50" width="460" height="230" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="700" y="50" width="460" height="230" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="720" y="84" class="t">One wheel per platform</text>
   <text x="720" y="112" class="m" style="font-size:13px">man_tui-0.1.1-py3-none-manylinux_2_17_x86_64.whl</text>
   <text x="740" y="142" class="m" style="font-size:13px">.data/scripts/man-tui   1.5 MB binary</text>
@@ -60,9 +60,9 @@
 
   <text x="40" y="496" class="t">Windows</text>
   <g class="m" text-anchor="middle">
-    <rect x="200" y="474" width="110" height="34" rx="8" fill="#fff" stroke="#f19a2b" stroke-width="1.5" stroke-dasharray="4 3"/><text x="255" y="497">x64</text>
-    <rect x="320" y="474" width="110" height="34" rx="8" fill="#fff" stroke="#f19a2b" stroke-width="1.5" stroke-dasharray="4 3"/><text x="375" y="497">x86</text>
-    <rect x="440" y="474" width="110" height="34" rx="8" fill="#fff" stroke="#f19a2b" stroke-width="1.5" stroke-dasharray="4 3"/><text x="495" y="497">aarch64</text>
+    <rect x="200" y="474" width="110" height="34" rx="8" fill="#fff" stroke="#0ea5e9" stroke-width="1.5" stroke-dasharray="4 3"/><text x="255" y="497">x64</text>
+    <rect x="320" y="474" width="110" height="34" rx="8" fill="#fff" stroke="#0ea5e9" stroke-width="1.5" stroke-dasharray="4 3"/><text x="375" y="497">x86</text>
+    <rect x="440" y="474" width="110" height="34" rx="8" fill="#fff" stroke="#0ea5e9" stroke-width="1.5" stroke-dasharray="4 3"/><text x="495" y="497">aarch64</text>
   </g>
   <text x="570" y="497" class="s">installs, but needs man and col to load a page</text>
 

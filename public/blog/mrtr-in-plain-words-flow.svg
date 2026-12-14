@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Asking the user mid-call: 2025-11-25 vs 2026-07-28</text>
 <text x="60" y="100" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">BEFORE: server-initiated request on a held-open stream</text>
@@ -33,12 +33,12 @@
 <line x1="280" y1="368" x2="560" y2="368" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
 <text x="420" y="360" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">tools/call (id 1)</text>
 <line x1="560" y1="385" x2="280" y2="385" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
-<text x="420" y="404" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#f19a2b" text-anchor="start" xml:space="preserve">input_required + requestState</text>
+<text x="420" y="404" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#0ea5e9" text-anchor="start" xml:space="preserve">input_required + requestState</text>
 <line x1="280" y1="448" x2="560" y2="448" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
 <text x="420" y="440" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">tools/call (id 2) + inputResponses + requestState</text>
 <text x="60" y="520" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">Request 1 ends when the server returns input_required. Nothing is held open.</text>
 <text x="60" y="546" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">The retry carries everything needed: the original arguments, the answers, and the echoed requestState.</text>
 <text x="60" y="572" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">Whichever instance gets it can finish the call.</text>
-<rect x="60" y="596" width="12" height="12" fill="#f19a2b"/>
+<rect x="60" y="596" width="12" height="12" fill="#0ea5e9"/>
 <text x="82" y="607" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">requestState: opaque to the client, verified by the server</text>
 </svg>

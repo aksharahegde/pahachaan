@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker>
-  <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f19a2b"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0ea5e9"/></marker></defs>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="66" font-size="26" font-weight="700" fill="#111">CAUTION = ['drop', 'wait', 'async', 'meet']</text>
   <text x="60" y="100" font-size="19" fill="#555">cap(max) lowers the call to max if it is above it. There is no raise().</text>
   <g font-size="24" font-weight="600" fill="#111">
@@ -27,11 +27,11 @@
   <line x1="310" y1="306" x2="415" y2="400" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <line x1="300" y1="336" x2="415" y2="505" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
   <!-- caps down -->
-  <path d="M800 183 C 880 183, 880 293, 800 293" fill="none" stroke="#f19a2b" stroke-width="2.5" marker-end="url(#o)"/>
+  <path d="M800 183 C 880 183, 880 293, 800 293" fill="none" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#o)"/>
   <text x="890" y="245" font-size="18" fill="#111">cap('async')</text>
-  <path d="M800 300 C 880 300, 880 403, 800 403" fill="none" stroke="#f19a2b" stroke-width="2.5" marker-end="url(#o)"/>
+  <path d="M800 300 C 880 300, 880 403, 800 403" fill="none" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#o)"/>
   <text x="890" y="358" font-size="18" fill="#111">cap('wait')</text>
-  <path d="M800 410 C 900 410, 900 513, 800 513" fill="none" stroke="#f19a2b" stroke-width="2.5" marker-end="url(#o)"/>
+  <path d="M800 410 C 900 410, 900 513, 800 513" fill="none" stroke="#0ea5e9" stroke-width="2.5" marker-end="url(#o)"/>
   <text x="910" y="468" font-size="18" fill="#111">cap('drop')</text>
   <!-- crossed up arrow -->
   <line x1="1070" y1="500" x2="1070" y2="200" stroke="#ccc" stroke-width="2.5" stroke-dasharray="6 6"/>

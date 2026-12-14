@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Permission modes, from most to least cautious</text>
 <line x1="80" y1="250" x2="1120" y2="250" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
@@ -20,11 +20,11 @@
 <text x="597.5" y="352.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">auto-approves edits</text>
 <text x="597.5" y="372.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">in working dir</text>
 <circle cx="597" cy="250" r="7" fill="#fff" stroke="#999" stroke-width="2"/>
-<rect x="715" y="290" width="195" height="120" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="715" y="290" width="195" height="120" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="812.5" y="328.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">auto</text>
 <text x="812.5" y="352.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">classifier reviews</text>
 <text x="812.5" y="372.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">risky actions</text>
-<circle cx="812" cy="250" r="7" fill="#f19a2b" stroke="#999" stroke-width="2"/>
+<circle cx="812" cy="250" r="7" fill="#0ea5e9" stroke="#999" stroke-width="2"/>
 <rect x="930" y="290" width="195" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="1027.5" y="328.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">bypass</text>
 <text x="1027.5" y="352.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">skips most checks</text>

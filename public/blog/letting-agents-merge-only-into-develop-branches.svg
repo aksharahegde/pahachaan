@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker>
-  <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f19a2b"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0ea5e9"/></marker></defs>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="600" y="52" text-anchor="middle" font-size="26" font-weight="600" fill="#111">Who merges where</text>
   <rect x="60" y="110" width="1080" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="90" y="152" font-size="22" font-weight="600" fill="#111">main</text>
@@ -20,7 +20,7 @@
     <path d="M570 390 L570 452" marker-end="url(#a)"/>
   </g>
   <text x="140" y="430" font-size="14" fill="#777">cut from</text>
-  <g stroke="#f19a2b" stroke-width="2" fill="none">
+  <g stroke="#0ea5e9" stroke-width="2" fill="none">
     <path d="M300 460 L300 398" marker-end="url(#o)"/>
   </g>
   <text x="312" y="430" font-size="14" fill="#111">agent squash-merges when green</text>

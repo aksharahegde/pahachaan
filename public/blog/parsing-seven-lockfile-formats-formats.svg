@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <g font-family="Inter, system-ui, sans-serif" fill="#111">
     <text x="40" y="52" font-size="24" font-weight="600">Seven files, three ways of reading them</text>
     <text x="40" y="80" font-size="16" fill="#666">What parse-dependency-files.ts does with each, and where it gives up</text>
@@ -15,37 +15,37 @@
       <text x="300" y="184">JSON.parse</text>
       <text x="520" y="184">packages{} by path, or v1 tree</text>
       <text x="820" y="184">nested paths become names</text>
-      <line x1="56" y1="204" x2="1144" y2="204" stroke="#f0efec"/>
+      <line x1="56" y1="204" x2="1144" y2="204" stroke="#f4f4f5"/>
 
       <text x="64" y="240" font-family="ui-monospace, Menlo, monospace">bun.lock</text>
       <text x="300" y="240">JSON.parse</text>
       <text x="520" y="240">packages{} "name@version"</text>
-      <text x="820" y="240" fill="#c26a00" font-weight="600">JSONC: trailing commas fail</text>
-      <line x1="56" y1="260" x2="1144" y2="260" stroke="#f0efec"/>
+      <text x="820" y="240" fill="#0369a1" font-weight="600">JSONC: trailing commas fail</text>
+      <line x1="56" y1="260" x2="1144" y2="260" stroke="#f4f4f5"/>
 
       <text x="64" y="296" font-family="ui-monospace, Menlo, monospace">yarn.lock</text>
       <text x="300" y="296">line scanner</text>
       <text x="520" y="296">header line + version line</text>
       <text x="820" y="296">Berry __metadata counted</text>
-      <line x1="56" y1="316" x2="1144" y2="316" stroke="#f0efec"/>
+      <line x1="56" y1="316" x2="1144" y2="316" stroke="#f4f4f5"/>
 
       <text x="64" y="352" font-family="ui-monospace, Menlo, monospace">pnpm-lock.yaml</text>
       <text x="300" y="352">line scanner</text>
       <text x="520" y="352">2-space keys under packages:</text>
       <text x="820" y="352">v5 /name/1.2.3 keys skipped</text>
-      <line x1="56" y1="372" x2="1144" y2="372" stroke="#f0efec"/>
+      <line x1="56" y1="372" x2="1144" y2="372" stroke="#f4f4f5"/>
 
       <text x="64" y="408" font-family="ui-monospace, Menlo, monospace">poetry.lock</text>
       <text x="300" y="408">regex per block</text>
       <text x="520" y="408">[[package]] name / version</text>
       <text x="820" y="408">simplest of the seven</text>
-      <line x1="56" y1="428" x2="1144" y2="428" stroke="#f0efec"/>
+      <line x1="56" y1="428" x2="1144" y2="428" stroke="#f4f4f5"/>
 
       <text x="64" y="464" font-family="ui-monospace, Menlo, monospace">requirements.txt</text>
       <text x="300" y="464">regex per line</text>
       <text x="520" y="464">== or === pins only</text>
       <text x="820" y="464">extras like pkg[x]==1 skipped</text>
-      <line x1="56" y1="484" x2="1144" y2="484" stroke="#f0efec"/>
+      <line x1="56" y1="484" x2="1144" y2="484" stroke="#f4f4f5"/>
 
       <text x="64" y="520" font-family="ui-monospace, Menlo, monospace">package.json</text>
       <text x="300" y="520">JSON.parse</text>

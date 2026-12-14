@@ -12,7 +12,7 @@
       .e{fill:none;stroke:#999;stroke-width:1.5}
     </style>
   </defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
 
   <!-- system side -->
   <text x="40" y="70" class="l">OWNED BY THE SYSTEM</text>
@@ -49,7 +49,7 @@
   <!-- merge -->
   <path d="M710 175 C 760 175, 760 300, 798 300" class="e" marker-end="url(#a)"/>
   <path d="M710 465 C 760 465, 760 350, 798 350" class="e" marker-end="url(#a)"/>
-  <rect x="800" y="240" width="360" height="170" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="800" y="240" width="360" height="170" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="824" y="280" class="m">combine(photos, metas)</text>
   <text x="824" y="314" class="s">for each live photo:</text>
   <text x="824" y="342" class="m">byId[p.id] ?: PhotoMeta(p.id)</text>

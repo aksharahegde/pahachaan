@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="64" font-size="26" font-weight="600" fill="#111">Three ways a reader might import it</text>
   <g font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#111">
     <rect x="60" y="110" width="560" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
     <text x="85" y="150">import { MessageComponent }</text><text x="85" y="178">  from 'msginjector';</text>
     <rect x="60" y="250" width="560" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
     <text x="85" y="290">import { MessageComponent }</text><text x="85" y="318">  from 'message-injector';</text>
-    <rect x="60" y="390" width="560" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <rect x="60" y="390" width="560" height="110" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
     <text x="85" y="430">import MessageComponent</text><text x="85" y="458">  from 'message-injector';</text>
   </g>
   <text x="600" y="205" font-size="13" fill="#777" text-anchor="end" font-family="Inter, system-ui, sans-serif">the README</text>
@@ -20,7 +20,7 @@
   <rect x="705" y="250" width="435" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
   <text x="730" y="292" font-size="18" font-weight="600" fill="#111">Fails: no named export</text>
   <text x="730" y="322" font-size="15" fill="#555">index.js only has export default</text>
-  <rect x="705" y="390" width="435" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <rect x="705" y="390" width="435" height="110" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
   <text x="730" y="432" font-size="18" font-weight="600" fill="#111">Works, by inference</text>
   <text x="730" y="462" font-size="15" fill="#555">bundlers, and Node with syntax detection;</text>
   <text x="730" y="484" font-size="15" fill="#555">package.json never says it is ESM</text>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Where a model reply gets rendered</text>
 <rect x="40" y="250" width="200" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
@@ -20,7 +20,7 @@
 <text x="730.0" y="468.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">fxidian-chats/*.md</text>
 <line x1="510" y1="285" x2="598" y2="180" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
 <line x1="510" y1="325" x2="598" y2="450" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
-<rect x="920" y="120" width="250" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="920" y="120" width="250" height="110" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="1045.0" y="153.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">inert renderer</text>
 <text x="1045.0" y="177.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">marked lexer, DOM by hand</text>
 <text x="1045.0" y="197.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">images become links</text>
@@ -30,6 +30,6 @@
 <text x="1045.0" y="477.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">renders on every open</text>
 <line x1="860" y1="175" x2="918" y2="175" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
 <line x1="860" y1="455" x2="918" y2="455" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
-<text x="735" y="380" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#c06f0c" text-anchor="middle" xml:space="preserve">neutralize() with U+2060 on save</text>
+<text x="735" y="380" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#0369a1" text-anchor="middle" xml:space="preserve">neutralize() with U+2060 on save</text>
 <text x="60" y="590" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#555" text-anchor="start" xml:space="preserve">The panel is fxidian's to control. The file is rendered by Obsidian later, so the saved text itself has to be inert.</text>
 </svg>

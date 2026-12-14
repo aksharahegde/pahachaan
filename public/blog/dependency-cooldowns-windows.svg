@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Documented exposure windows vs a 3-day cooldown</text>
 <line x1="300" y1="520" x2="1100" y2="520" stroke="#999" stroke-width="1.5"/>
@@ -32,7 +32,7 @@
 <rect x="300" y="380" width="11.111111111111086" height="34" rx="6" fill="#111"/>
 <rect x="311.1111111111111" y="380" width="100.0" height="34" rx="6" fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="5 5"/>
 <text x="427.1111111111111" y="402" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">reportedly under 1h (press)</text>
-<line x1="1100.0" y1="110" x2="1100.0" y2="520" stroke="#f19a2b" stroke-width="3"/>
+<line x1="1100.0" y1="110" x2="1100.0" y2="520" stroke="#0ea5e9" stroke-width="3"/>
 <text x="1090.0" y="110" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#111" text-anchor="end" xml:space="preserve">3-day cooldown: versions younger than this are ignored</text>
 <text x="300" y="470" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#999" text-anchor="start" xml:space="preserve">Dashed: removal time not published. Solid bars end at quarantine.</text>
 </svg>

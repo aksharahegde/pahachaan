@@ -2,7 +2,7 @@
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker>
   </defs>
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <g font-family="Inter, system-ui, sans-serif" fill="#111">
     <text x="60" y="62" font-size="26" font-weight="600">September: Noto listed second</text>
     <text x="60" y="92" font-size="17" fill="#666">CSS stack as written, then as @nuxt/fonts rewrote it</text>
@@ -16,7 +16,7 @@
     <text x="80" y="236" font-size="18" font-weight="600">Libre Baskerville</text>
     <text x="80" y="262" font-size="15" fill="#666">web font, Latin only</text>
 
-    <rect x="330" y="202" width="400" height="84" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <rect x="330" y="202" width="400" height="84" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
     <text x="350" y="236" font-size="18" font-weight="600">"Libre Baskerville Fallback: Noto…"</text>
     <text x="350" y="262" font-size="15" fill="#666">generated alias, local() only, inserted here</text>
 
@@ -34,7 +34,7 @@
     <rect x="60" y="444" width="1080" height="54" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
     <text x="84" y="478" font-size="18" font-family="ui-monospace, Menlo, monospace">"Tiro Kannada", "Libre Baskerville", ui-serif, Georgia, serif</text>
 
-    <rect x="60" y="522" width="520" height="84" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <rect x="60" y="522" width="520" height="84" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
     <text x="80" y="556" font-size="18" font-weight="600">Tiro Kannada (kannada subset)</text>
     <text x="80" y="582" font-size="15" fill="#666">unicode-range U+0C80–0CF3, ZWNJ/ZWJ, ₹, ◌ …</text>
 

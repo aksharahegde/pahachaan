@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">When EMAIL_* goes away</text>
 <line x1="100" y1="300" x2="1100" y2="300" stroke="#999" stroke-width="2"/>
@@ -11,7 +11,7 @@
 <text x="450" y="260" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="middle" xml:space="preserve">6.2 LTS</text>
 <text x="450" y="340" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="middle" xml:space="preserve">Apr 2027</text>
 <text x="450" y="368" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#111" text-anchor="middle" xml:space="preserve">still works, warns</text>
-<circle cx="760" cy="300" r="9" fill="#f19a2b"/>
+<circle cx="760" cy="300" r="9" fill="#0ea5e9"/>
 <text x="760" y="260" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="middle" xml:space="preserve">2028.0</text>
 <text x="760" y="340" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="middle" xml:space="preserve">Jan 2028</text>
 <text x="760" y="368" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#111" text-anchor="middle" xml:space="preserve">EMAIL_* removed</text>

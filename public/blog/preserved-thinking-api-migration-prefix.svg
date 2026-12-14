@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <g font-size="20" font-weight="600" fill="#111" text-anchor="middle">
 <text x="220" y="60">Append a message</text><text x="600" y="60">Edit turn 2</text><text x="980" y="60">Edit system or tools</text>
 </g>
@@ -10,14 +10,14 @@
 <rect x="80" y="166" width="280" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="100" y="200">turn 1</text><rect x="250" y="180" width="90" height="28" rx="8" fill="#e8f3e8"/><text x="295" y="199" text-anchor="middle" font-size="13">valid</text>
 <rect x="80" y="242" width="280" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="100" y="276">turn 2</text><rect x="250" y="256" width="90" height="28" rx="8" fill="#e8f3e8"/><text x="295" y="275" text-anchor="middle" font-size="13">valid</text>
 <rect x="80" y="318" width="280" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="100" y="352">turn 3</text><rect x="250" y="332" width="90" height="28" rx="8" fill="#e8f3e8"/><text x="295" y="351" text-anchor="middle" font-size="13">valid</text>
-<rect x="80" y="394" width="280" height="56" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/><text x="100" y="428">turn 4, appended</text><rect x="250" y="408" width="90" height="28" rx="8" fill="#e8f3e8"/><text x="295" y="427" text-anchor="middle" font-size="13">valid</text>
+<rect x="80" y="394" width="280" height="56" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/><text x="100" y="428">turn 4, appended</text><rect x="250" y="408" width="90" height="28" rx="8" fill="#e8f3e8"/><text x="295" y="427" text-anchor="middle" font-size="13">valid</text>
 </g>
 <rect x="460" y="90" width="280" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="480" y="124">system + tools</text>
 <rect x="460" y="166" width="280" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="480" y="200">turn 1</text><rect x="630" y="180" width="90" height="28" rx="8" fill="#e8f3e8"/><text x="675" y="199" text-anchor="middle" font-size="13">valid</text>
-<rect x="460" y="242" width="280" height="56" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/><text x="480" y="276">turn 2, edited</text><rect x="630" y="256" width="90" height="28" rx="8" fill="#fbe0d8"/><text x="675" y="275" text-anchor="middle" font-size="13">invalid</text>
+<rect x="460" y="242" width="280" height="56" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/><text x="480" y="276">turn 2, edited</text><rect x="630" y="256" width="90" height="28" rx="8" fill="#fbe0d8"/><text x="675" y="275" text-anchor="middle" font-size="13">invalid</text>
 <rect x="460" y="318" width="280" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="480" y="352">turn 3</text><rect x="630" y="332" width="90" height="28" rx="8" fill="#fbe0d8"/><text x="675" y="351" text-anchor="middle" font-size="13">invalid</text>
 <rect x="460" y="394" width="280" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="480" y="428">turn 4, new</text><rect x="630" y="408" width="90" height="28" rx="8" fill="#e8f3e8"/><text x="675" y="427" text-anchor="middle" font-size="13">valid</text>
-<rect x="840" y="90" width="280" height="56" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/><text x="860" y="124">system + tools, edited</text>
+<rect x="840" y="90" width="280" height="56" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/><text x="860" y="124">system + tools, edited</text>
 <rect x="840" y="166" width="280" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="860" y="200">turn 1</text><rect x="1010" y="180" width="90" height="28" rx="8" fill="#fbe0d8"/><text x="1055" y="199" text-anchor="middle" font-size="13">invalid</text>
 <rect x="840" y="242" width="280" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="860" y="276">turn 2</text><rect x="1010" y="256" width="90" height="28" rx="8" fill="#fbe0d8"/><text x="1055" y="275" text-anchor="middle" font-size="13">invalid</text>
 <rect x="840" y="318" width="280" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/><text x="860" y="352">turn 3</text><rect x="1010" y="332" width="90" height="28" rx="8" fill="#fbe0d8"/><text x="1055" y="351" text-anchor="middle" font-size="13">invalid</text>

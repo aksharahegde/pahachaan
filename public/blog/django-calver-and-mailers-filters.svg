@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
 <text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Which -W filter catches which Django warning (6.1)</text>
 <rect x="480" y="100" width="240" height="60" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="600.0" y="130.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Warning</text>
 <rect x="150" y="220" width="360" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="330.0" y="255.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">DeprecationWarning</text>
-<rect x="690" y="220" width="360" height="70" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="690" y="220" width="360" height="70" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="870.0" y="255.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">PendingDeprecationWarning</text>
 <line x1="560" y1="160" x2="360" y2="218" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
 <line x1="640" y1="160" x2="840" y2="218" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
 <rect x="150" y="340" width="360" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="330.0" y="369.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">RemovedInNextVersionWarning</text>
 <text x="330.0" y="393.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">removed in the next release</text>
-<rect x="690" y="340" width="360" height="80" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="690" y="340" width="360" height="80" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="870.0" y="369.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">RemovedInDjango2028Warning</text>
 <text x="870.0" y="393.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">EMAIL_* settings, get_connection(), ...</text>
 <line x1="330" y1="290" x2="330" y2="338" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
@@ -21,7 +21,7 @@
 <rect x="150" y="470" width="360" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
 <text x="330.0" y="499.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">-W error::DeprecationWarning</text>
 <text x="330.0" y="523.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">catches this branch only</text>
-<rect x="690" y="470" width="360" height="80" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="690" y="470" width="360" height="80" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="870.0" y="499.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">filterwarnings("error", ...)</text>
 <text x="870.0" y="523.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">or -W error::PendingDeprecationWarning</text>
 <line x1="330" y1="468" x2="330" y2="422" stroke="#999" stroke-width="2" marker-end="url(#a)"/>

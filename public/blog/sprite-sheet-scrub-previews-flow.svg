@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
-<rect width="1200" height="640" fill="#f6f5f3"/>
+<rect width="1200" height="640" fill="#fafafa"/>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
 <g font-family="Inter, system-ui, sans-serif" fill="#111">
 <text x="60" y="64" font-size="26" font-weight="600">Scrub previews in Screendrop Worker</text>
@@ -15,7 +15,7 @@
 <text x="312" y="212" font-size="14" fill="#666">POST</text>
 <text x="312" y="250" font-size="14" fill="#666">/api/assets</text>
 
-<rect x="405" y="140" width="290" height="170" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<rect x="405" y="140" width="290" height="170" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
 <text x="429" y="180" font-size="20" font-weight="600">Worker</text>
 <text x="429" y="212" font-size="16" fill="#555">validates the pair:</text>
 <text x="429" y="236" font-size="16" fill="#555">sprite ≤ 12 MiB plus</text>

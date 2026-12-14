@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
-  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <rect width="1200" height="640" fill="#fafafa"/>
   <text x="60" y="62" font-size="26" font-weight="600" fill="#111">Five effort levels on Opus 5.5, as documented</text>
   <text x="60" y="94" font-size="16" fill="#555">More tokens, more checking, more autonomy as you move right</text>
   <line x1="60" y1="130" x2="1130" y2="130" stroke="#999" stroke-width="2"/>
@@ -13,9 +13,9 @@
     <text x="84" y="328">you review each time</text>
     <text x="84" y="352">A rename, a sketch</text>
 
-    <rect x="278" y="160" width="200" height="400" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <rect x="278" y="160" width="200" height="400" rx="14" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
     <text x="302" y="200" font-size="24" font-weight="600" fill="#111" font-family="ui-monospace, Menlo, monospace">medium</text>
-    <rect x="302" y="218" width="120" height="26" rx="13" fill="#fdf1e0"/>
+    <rect x="302" y="218" width="120" height="26" rx="13" fill="#e0f2fe"/>
     <text x="362" y="236" font-size="13" fill="#111" text-anchor="middle">Opus 5.5 default</text>
     <text x="302" y="280">Scoped engineering</text>
     <text x="302" y="304">work, like a new</text>
