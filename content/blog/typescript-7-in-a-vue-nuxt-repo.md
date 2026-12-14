@@ -2,7 +2,7 @@
 title: "TypeScript 7 in a Vue/Nuxt repo: why you can't fully switch yet"
 description: TypeScript 7 ships without a programmatic API, and Vue's type-checking tooling is built on that API. What breaks in a Nuxt project, the two-version setup Microsoft recommends, what the Go compiler can and can't check today, and the tsconfig errors to expect.
 path: /blog/typescript-7-in-a-vue-nuxt-repo
-published: 2027-03-10T12:00:00.000Z
+published: 2026-12-05T12:00:00.000Z
 category: engineering
 cover: /blog/typescript-7-in-a-vue-nuxt-repo.png
 thumbnail: /blog/thumbnails/typescript-7-in-a-vue-nuxt-repo.png
