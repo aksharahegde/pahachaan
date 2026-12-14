@@ -2,7 +2,7 @@
 title: "My first benchmark measured vsync, not my runtime"
 description: A WebGPU benchmark reported that my shared-device runtime was slower than the alternative. It had encoded nothing for 300 frames. How it happened, the two rounds after it, and the checks I now run on any frame benchmark.
 path: /blog/my-benchmark-measured-vsync
-published: 2026-12-21T12:00:00.000Z
+published: 2026-09-15T12:00:00.000Z
 category: engineering
 cover: /blog/my-benchmark-measured-vsync.png
 thumbnail: /blog/thumbnails/my-benchmark-measured-vsync.png
