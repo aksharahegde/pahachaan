@@ -2,7 +2,7 @@
 title: "The day my homepage served raw markdown to everyone"
 description: I added Accept-header content negotiation so agents could read my site as markdown. A cache that ignored Accept then served the markdown version to every browser. Here's how it happened and what the fix cost.
 path: /blog/homepage-served-raw-markdown-edge-cache
-published: 2026-12-15T12:00:00.000Z
+published: 2026-12-07T12:00:00.000Z
 category: engineering
 cover: /blog/homepage-served-raw-markdown-edge-cache.png
 thumbnail: /blog/thumbnails/homepage-served-raw-markdown-edge-cache.png
