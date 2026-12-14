@@ -2,7 +2,7 @@
 title: "What actually fits in 16GB"
 description: Memory arithmetic for running open-weight models on a 16GB Mac, from real file sizes and model configs. Why a 35B-A3B model is not 3B of RAM, and why the KV cache decides more than people expect.
 path: /blog/what-fits-in-16gb
-published: 2027-02-27T12:00:00.000Z
+published: 2026-08-27T12:00:00.000Z
 category: ai
 cover: /blog/what-fits-in-16gb.png
 thumbnail: /blog/thumbnails/what-fits-in-16gb.png
