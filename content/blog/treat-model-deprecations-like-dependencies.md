@@ -2,7 +2,7 @@
 title: "Treat model deprecations like dependency upgrades"
 description: Models and model features now retire on a schedule, and aliases move under you. Pinned IDs, retirement dates and fallbackModel, and why a fallback chain won't save you from a retired model.
 path: /blog/treat-model-deprecations-like-dependencies
-published: 2027-02-12T12:00:00.000Z
+published: 2026-12-01T12:00:00.000Z
 category: ai
 cover: /blog/treat-model-deprecations-like-dependencies.png
 thumbnail: /blog/thumbnails/treat-model-deprecations-like-dependencies.png
