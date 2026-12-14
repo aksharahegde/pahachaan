@@ -2,7 +2,7 @@
 title: "Your local LLM server is listening, and so is malware"
 description: The SANDWORM_MODE npm worm probed the ports Ollama and LM Studio listen on. What binding to localhost protects you from, what it doesn't, and how to check what your machine is actually exposing.
 path: /blog/local-llm-server-is-listening
-published: 2027-03-02T12:00:00.000Z
+published: 2026-02-21T12:00:00.000Z
 category: ai
 cover: /blog/local-llm-server-is-listening.png
 thumbnail: /blog/thumbnails/local-llm-server-is-listening.png
@@ -20,7 +20,7 @@ http://localhost:8000/v1/models
 http://localhost:8080/v1/models
 ```
 
-The first two are the default ports for Ollama and LM Studio, the two local model servers most Mac setups end up with. I've written about wiring apps to Ollama before, so I read Socket's [write-up](https://socket.dev/blog/sandworm-mode-npm-worm-ai-toolchain-poisoning) closely to see what the worm actually did with them, and then went back over how these servers are configured.
+The first two are the default ports for Ollama and LM Studio, the two local model servers most Mac setups end up with. I wire my own apps to Ollama, so I read Socket's [write-up](https://socket.dev/blog/sandworm-mode-npm-worm-ai-toolchain-poisoning) closely to see what the worm actually did with them, and then went back over how these servers are configured.
 
 The short version: binding to localhost matters, but not against this.
 
