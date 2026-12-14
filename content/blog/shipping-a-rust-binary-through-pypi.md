@@ -2,7 +2,7 @@
 title: "Shipping a Rust binary through PyPI with maturin"
 description: How man-tui, a Rust TUI, became pip-installable with maturin's bin bindings and a 15-wheel build matrix, three attempts at publish auth, and why PyPI's record of the release doesn't match the workflow that was supposed to produce it.
 path: /blog/shipping-a-rust-binary-through-pypi
-published: 2027-01-23T12:00:00.000Z
+published: 2026-10-09T12:00:00.000Z
 category: open-source
 cover: /blog/shipping-a-rust-binary-through-pypi.png
 thumbnail: /blog/thumbnails/shipping-a-rust-binary-through-pypi.png
