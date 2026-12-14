@@ -2,7 +2,7 @@
 title: "Effort is the new model picker"
 description: With Opus 5.5, the setting that changes cost and behavior day to day is effort, not the model name. What each level is documented to do, how Claude Code resolves and caps it, and how I'd choose.
 path: /blog/effort-is-the-new-model-picker
-published: 2027-02-08T12:00:00.000Z
+published: 2026-12-09T12:00:00.000Z
 category: ai
 cover: /blog/effort-is-the-new-model-picker.png
 thumbnail: /blog/thumbnails/effort-is-the-new-model-picker.png
