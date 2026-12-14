@@ -2,7 +2,7 @@
 title: "Count tokens before you switch models"
 description: Newer Claude models use a tokenizer that counts the same text as more tokens. Why that matters more than the price table suggests, and a small script to measure your own prompts before you migrate.
 path: /blog/count-tokens-before-you-migrate
-published: 2027-02-13T12:00:00.000Z
+published: 2026-10-08T12:00:00.000Z
 category: ai
 cover: /blog/count-tokens-before-you-migrate.png
 thumbnail: /blog/thumbnails/count-tokens-before-you-migrate.png
