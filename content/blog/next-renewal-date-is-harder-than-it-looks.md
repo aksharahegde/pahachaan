@@ -2,7 +2,7 @@
 title: "Next renewal date is harder than it looks"
 description: The "renewing soon" banner in my subscription tracker was fifteen lines of date math, and three of its four branches were wrong. What went wrong, a version that rolls forward correctly, and a quieter bug in the spend totals.
 path: /blog/next-renewal-date-is-harder-than-it-looks
-published: 2027-02-04T12:00:00.000Z
+published: 2026-12-14T12:00:00.000Z
 category: engineering
 cover: /blog/next-renewal-date-is-harder-than-it-looks.png
 thumbnail: /blog/thumbnails/next-renewal-date-is-harder-than-it-looks.png
