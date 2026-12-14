@@ -2,7 +2,7 @@
 title: "Why regex RSS parsing breaks, and why a feed proxy is an SSRF"
 description: My newspaper-style feed reader parses XML with regular expressions and fetches any URL you give it. I ran its parser against four tiny feeds and read the proxy line by line. Here's what breaks, and what I'd validate instead.
 path: /blog/why-regex-rss-parsing-breaks
-published: 2027-01-27T12:00:00.000Z
+published: 2026-06-09T12:00:00.000Z
 category: engineering
 cover: /blog/why-regex-rss-parsing-breaks.png
 thumbnail: /blog/thumbnails/why-regex-rss-parsing-breaks.png
@@ -118,7 +118,7 @@ For parsing: use a real XML parser and handle both `<item>` and `<entry>`. Let t
 ### What I never verified
 
 - **I didn't build an exploit.** The XSS reasoning comes from reading the render path, not from a test page with a hostile feed.
-- **I don't know what the server could reach.** The repo doesn't include deployment config. The live URL, herald.akshara.dev, currently answers with Vercel's `402 DEPLOYMENT_DISABLED`, so as far as I can tell, nothing is serving this route right now. The code is still public, and the pattern is common.
+- **I don't know what the server could reach.** The repo doesn't include deployment config. I haven't probed the live deployment at herald.akshara.dev to see what this route can reach from there. The code is still public, and the pattern is common.
 - **DNS rebinding.** Even with the checks above, resolving the name, checking it, and then letting `fetch` resolve it again leaves a gap. Closing it means connecting to the IP you checked. Crawlboy has the same gap: it checks the resolved addresses, then the browser resolves the name again. I haven't closed it there either.
 
 The comment was right. I just read it as a note about XML.
