@@ -45,7 +45,7 @@ The cost line estimates what the coding sessions would cost at API rates. Titles
 
 ## Work: every request runs the same line
 
-I treat coding requests like a small factory. That sounds more grand than it is. It just means that a typo fix and a new feature go through the same five stages instead of each becoming a new little process I have to remember.
+I treat coding requests like a small factory. That sounds more grand than it is. It just means that a new feature or bug fix go through the same five stages instead of each becoming a new little process I have to remember.
 
 <img src="/blog/how-i-actually-code-every-day-now-factory.svg" alt="The factory line: a task picked up over MCP goes to intake, then spec, then build with Claude Code or Codex, then review of the code and of the spec against the implementation, then ship. A merged PR triggers the cleanup hook, which removes the worktree and branch">
 
@@ -112,7 +112,7 @@ I have two kinds of cleanup, and they have different rules.
 None of this is finished. A few things still annoy me every week:
 
 - **Package upgrades are manual.** Regular dependency bumps across projects are exactly the kind of job the factory should run on its own. That's next.
-- **Clicking a filename in a session doesn't open the file.** Small, constant friction.
+- **Clicking a filename in a session doesn't open the file and few other UI twerks.** Small, constant friction.
 - **Source control needs a pasted token** instead of an OAuth sign-in.
 - **No headless mode.**
 - **No mobile companion app.** The Claude app covers steering sessions, but not the brief, tasks or memory review.
