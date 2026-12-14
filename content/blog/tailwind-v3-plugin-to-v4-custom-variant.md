@@ -2,7 +2,7 @@
 title: "Porting a Tailwind v3 plugin to v4's CSS-first config"
 description: How nuxt-glow's JavaScript Tailwind plugin became four lines of CSS on v4, why "the same plugin still works" was wrong, and the Vite transform that injects the CSS into your build.
 path: /blog/tailwind-v3-plugin-to-v4-custom-variant
-published: 2027-01-15T12:00:00.000Z
+published: 2026-08-21T12:00:00.000Z
 category: open-source
 cover: /blog/tailwind-v3-plugin-to-v4-custom-variant.png
 thumbnail: /blog/thumbnails/tailwind-v3-plugin-to-v4-custom-variant.png
