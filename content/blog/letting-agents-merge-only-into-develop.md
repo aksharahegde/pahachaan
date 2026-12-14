@@ -2,7 +2,7 @@
 title: "Letting agents merge, but only into develop"
 description: claude-factory lets a coding agent merge its own pull requests, as long as they target develop. Here's how the guard checks that, the commands it can't see, and which layer actually keeps main human.
 path: /blog/letting-agents-merge-only-into-develop
-published: 2027-01-12T12:00:00.000Z
+published: 2026-12-09T12:00:00.000Z
 category: ai
 cover: /blog/letting-agents-merge-only-into-develop.png
 thumbnail: /blog/thumbnails/letting-agents-merge-only-into-develop.png
