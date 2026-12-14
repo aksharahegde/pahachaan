@@ -2,7 +2,7 @@
 title: "Thinking you can't turn off: migrating an API integration"
 description: Claude Opus 5.5 always thinks, and its thinking blocks are bound to everything that came before them. A walk through the migration docs, and the prompt and integration habits that stop working.
 path: /blog/preserved-thinking-api-migration
-published: 2027-02-10T12:00:00.000Z
+published: 2026-09-23T12:00:00.000Z
 category: ai
 cover: /blog/preserved-thinking-api-migration.png
 thumbnail: /blog/thumbnails/preserved-thinking-api-migration.png
@@ -48,7 +48,7 @@ The docs' rule is to build `system` and `tools` once per conversation and send t
 {
   "role": "user",
   "content": [
-    { "type": "text", "text": "Environment update: the date is now 2026-12-15." },
+    { "type": "text", "text": "Environment update: the date is now 2026-09-24." },
     { "type": "text", "text": "Did my refund go through?" }
   ]
 }
@@ -120,7 +120,7 @@ It won't find a serialiser that drops blocks or a system prompt built from a tem
 
 ### What I haven't verified
 
-- **None of this is from running it.** It's a reading of Anthropic's docs as of December 2026, not a migration I've done on live traffic.
+- **None of this is from running it.** It's a reading of Anthropic's docs as of late September 2026, not a migration I've done on live traffic.
 - **Which accounts it applies to.** The announcement says preserved thinking "applies to Fable 5.1 and Opus 5.5 for API accounts created on or after August 31, 2026". The preserved thinking page lists it as always on for the Messages API, and the prefix checks page says the 400 on Bedrock and Google-managed Vertex depends on when the account first used Claude there. I'd write code as if it applies to me either way.
 - **The betas.** `prefix_mismatch_behavior`, `display: "updates"` and the tool-change blocks all sit behind dated beta headers, and those tend to move.
 
