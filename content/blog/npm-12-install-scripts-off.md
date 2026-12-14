@@ -2,7 +2,7 @@
 title: "npm 12 turned off install scripts: what breaks in a Nuxt project"
 description: npm 12 no longer runs dependency install scripts unless you approve them. I went through the installed tree of this site's Nuxt app to see which packages actually depend on one, and what it costs when they're skipped.
 path: /blog/npm-12-install-scripts-off
-published: 2027-03-03T12:00:00.000Z
+published: 2026-12-08T12:00:00.000Z
 category: engineering
 cover: /blog/npm-12-install-scripts-off.png
 thumbnail: /blog/thumbnails/npm-12-install-scripts-off.png
