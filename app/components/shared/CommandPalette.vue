@@ -44,6 +44,9 @@ const loadCommandIndex = () => {
   commandIndexRequest ??= $fetch("/api/command-index.json").then((index) => {
     commandIndex.value = index;
     return index;
+  }).catch((error) => {
+    commandIndexRequest = undefined; // allow a retry on next open
+    throw error;
   });
   return commandIndexRequest;
 };
@@ -260,7 +263,7 @@ onBeforeUnmount(() => {
 });
 
 watch(isCommandPaletteOpen, (isOpen) => {
-  if (isOpen) void loadCommandIndex();
+  if (isOpen) loadCommandIndex().catch(() => {});
   if (!isOpen) {
     searchTerm.value = "";
   }
