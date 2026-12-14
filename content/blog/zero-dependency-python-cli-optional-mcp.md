@@ -2,7 +2,7 @@
 title: "A zero-dependency Python CLI with an optional MCP extra"
 description: lci's core runs on the Python standard library alone, including its dashboard. The one feature that needs a third-party package, the MCP server, is an extra imported in exactly one function. Here's what that rule bought and what it cost.
 path: /blog/zero-dependency-python-cli-optional-mcp
-published: 2027-01-06T12:00:00.000Z
+published: 2026-12-12T12:00:00.000Z
 category: engineering
 cover: /blog/zero-dependency-python-cli-optional-mcp.png
 thumbnail: /blog/thumbnails/zero-dependency-python-cli-optional-mcp.png
