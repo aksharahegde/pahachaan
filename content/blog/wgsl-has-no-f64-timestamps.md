@@ -2,7 +2,7 @@
 title: "WGSL has no f64, so my timestamps lost a second"
 description: A GPU timeline stored epoch timestamps as 32-bit floats and lost precision before the data reached the GPU. The fix was to subtract one number at pack time. My own spike also undersold how bad it was.
 path: /blog/wgsl-has-no-f64-timestamps
-published: 2026-12-22T12:00:00.000Z
+published: 2026-08-31T12:00:00.000Z
 category: engineering
 cover: /blog/wgsl-has-no-f64-timestamps.png
 thumbnail: /blog/thumbnails/wgsl-has-no-f64-timestamps.png
