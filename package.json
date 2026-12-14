@@ -57,6 +57,7 @@
     "@iconify-json/simple-icons": "^1.2.106",
     "@iconify-json/solar": "^1.2.18",
     "@nuxt/content": "^3.17.0",
+    "@nuxt/image": "^2.2.1",
     "@nuxt/kit": "4.6.4",
     "@nuxt/ui": "^4.13.1",
     "@resvg/resvg-js": "^2.6.2",

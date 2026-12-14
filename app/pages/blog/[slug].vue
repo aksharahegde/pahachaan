@@ -30,12 +30,15 @@
           {{ doc.description }}
         </p>
 
-        <img
+        <NuxtImg
           v-if="cover"
           :src="cover"
           :alt="doc.title"
+          format="webp"
+          sizes="sm:100vw md:768px"
+          fetchpriority="high"
           class="mt-8 w-full rounded-lg lg:hidden"
-        >
+        />
 
       </header>
 

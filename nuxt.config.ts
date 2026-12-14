@@ -32,6 +32,7 @@ export default defineNuxtConfig({
     "@nuxtjs/seo",
     "@nuxt/fonts",
     "@nuxt/content",
+    "@nuxt/image",
     "nuxt-llms",
     ...(studioEnabled ? ["nuxt-studio"] : []),
   ],
@@ -40,6 +41,18 @@ export default defineNuxtConfig({
   // SEO module's competing redirect-based negotiation to the .md twin.
   aiReady: {
     contentNegotiation: false,
+  },
+
+  // Images are optimized at build time while pages prerender (no runtime image
+  // service on Workers). Only use <NuxtImg> in SSR-rendered markup: an image that
+  // first renders client-side gets a /_ipx URL that was never generated.
+  image: {
+    provider: "ipxStatic",
+    // Same name overrides the runtime URL builder; the module's ipxStatic build setup still runs.
+    providers: {
+      ipxStatic: { provider: "~/providers/ipx-comma" },
+    },
+    quality: 75,
   },
 
   css: ["~/assets/css/main.css"],
@@ -85,6 +98,14 @@ export default defineNuxtConfig({
   },
 
   nitro: {
+    hooks: {
+      // See app/providers/ipx-comma.ts: encode the IPX modifier separator in HTML so
+      // Cloudflare's asset server doesn't redirect every image request.
+      "prerender:generate"(route) {
+        if (!route.fileName?.endsWith(".html") || !route.contents?.includes("/_ipx/")) return;
+        route.contents = route.contents.replace(/\/_ipx\/[^/"'\s]+/g, (m) => m.replaceAll(",", "%2C"));
+      },
+    },
     prerender: {
       crawlLinks: true,
       routes: ["/", "/blog", "/rss.xml", "/sitemap.xml", "/api/command-index.json"],
