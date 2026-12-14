@@ -2,7 +2,7 @@
 title: "SSRF in an LLM-driven browser: four rounds, and still not closed"
 description: My browser agent lets a model choose which URLs a real Chrome visits. Closing the SSRF hole took four rounds of commits in one day, and reading the code again for this post, it still lets bracketed IPv6 literals through.
 path: /blog/ssrf-in-an-llm-browser-agent
-published: 2026-12-28T12:00:00.000Z
+published: 2026-06-14T12:00:00.000Z
 category: ai
 cover: /blog/ssrf-in-an-llm-browser-agent.png
 thumbnail: /blog/thumbnails/ssrf-in-an-llm-browser-agent.png
