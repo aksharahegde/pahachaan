@@ -35,7 +35,9 @@
     "cross-spawn": "^7.1.2",
     "ws": "^8.23.1",
     "minimatch": "^11.0.11",
-    "vite": "8.3.8"
+    "vite": "8.3.8",
+    "tar": "^8.1.8",
+    "css-what": "^8.1.0"
   },
   "devDependencies": {
     "@iconify-json/heroicons": "^1.2.3",
@@ -72,7 +74,7 @@
     "micromatch": "^4.0.8",
     "mime": "^4.1.2",
     "nuxt-llms": "^0.3.2",
-    "satori": "^0.63.2",
+    "satori": "~0.64.3",
     "shiki": "^4.6.1"
   }
 }
