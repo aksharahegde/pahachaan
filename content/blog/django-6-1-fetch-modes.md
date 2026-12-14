@@ -2,7 +2,7 @@
 title: "Django 6.1 fetch modes: kill N+1 with FETCH_PEERS, catch it with FETCH_RAISE"
 description: Django 6.1 lets a queryset decide what happens when you touch a field it didn't load. Here's how I'd use FETCH_PEERS to fix N+1 queries, FETCH_RAISE to make tests fail on them, and the case neither one covers.
 path: /blog/django-6-1-fetch-modes
-published: 2027-03-18T12:00:00.000Z
+published: 2026-12-03T12:00:00.000Z
 category: engineering
 cover: /blog/django-6-1-fetch-modes.png
 thumbnail: /blog/thumbnails/django-6-1-fetch-modes.png
