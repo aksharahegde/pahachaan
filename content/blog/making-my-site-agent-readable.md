@@ -2,7 +2,7 @@
 title: "Making a personal site readable by agents"
 description: What one PR added so agents could use akshara.dev, real 404s with a markdown body, markdown for every page, llms.txt notes and a small MCP endpoint, and what the site actually serves three months later.
 path: /blog/making-my-site-agent-readable
-published: 2026-12-16T12:00:00.000Z
+published: 2026-12-08T12:00:00.000Z
 category: ai
 cover: /blog/making-my-site-agent-readable.png
 thumbnail: /blog/thumbnails/making-my-site-agent-readable.png
