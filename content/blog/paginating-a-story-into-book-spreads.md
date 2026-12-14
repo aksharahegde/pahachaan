@@ -2,7 +2,7 @@
 title: "Paginating a story into book spreads in the browser"
 description: How Ink's book mode splits a long story into two-page spreads by measuring overflow in a hidden page, where that simple loop holds up, and the image bug a live check turned up.
 path: /blog/paginating-a-story-into-book-spreads
-published: 2027-01-02T12:00:00.000Z
+published: 2026-09-21T12:00:00.000Z
 category: engineering
 cover: /blog/paginating-a-story-into-book-spreads.png
 thumbnail: /blog/thumbnails/paginating-a-story-into-book-spreads.png
