@@ -2,7 +2,7 @@
 title: "Auto mode, explained: between permission prompts and YOLO"
 description: Claude Code's auto mode replaces most permission prompts with a classifier, and it's now where new sessions start. What it checks, what it's documented to block, how it fails, and where I'd still keep a prompt.
 path: /blog/claude-code-auto-mode-explained
-published: 2027-02-14T12:00:00.000Z
+published: 2026-09-26T12:00:00.000Z
 category: ai
 cover: /blog/claude-code-auto-mode-explained.png
 thumbnail: /blog/thumbnails/claude-code-auto-mode-explained.png
