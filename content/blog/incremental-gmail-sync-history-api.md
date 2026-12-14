@@ -2,7 +2,7 @@
 title: "Incremental Gmail sync with the History API"
 description: How YuktiMail mirrors Gmail into local SQLite with history.list, the history ID comparison bug I fixed, and the pagination gap I only found when reading the code back.
 path: /blog/incremental-gmail-sync-history-api
-published: 2027-01-30T12:00:00.000Z
+published: 2026-03-16T12:00:00.000Z
 category: engineering
 cover: /blog/incremental-gmail-sync-history-api.png
 thumbnail: /blog/thumbnails/incremental-gmail-sync-history-api.png
