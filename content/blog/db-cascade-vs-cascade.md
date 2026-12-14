@@ -2,7 +2,7 @@
 title: "DB_CASCADE vs CASCADE in Django: when to push deletes into Postgres"
 description: Django 6.1 can hand cascading deletes to the database with DB_CASCADE. It's cheaper, and it stops pre_delete and post_delete for every child row. Here's what changes and a checklist before you switch.
 path: /blog/db-cascade-vs-cascade
-published: 2027-03-19T12:00:00.000Z
+published: 2026-08-06T12:00:00.000Z
 category: engineering
 cover: /blog/db-cascade-vs-cascade.png
 thumbnail: /blog/thumbnails/db-cascade-vs-cascade.png
