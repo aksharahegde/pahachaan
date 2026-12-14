@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="62" font-size="26" font-weight="600" fill="#111">Which Ollama endpoint gets called</text>
+  <text x="60" y="96" font-size="17" fill="#555">@ai-sdk/openai since AI SDK 5: calling the provider directly means the Responses API</text>
+
+  <rect x="60" y="150" width="330" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="80" y="190" font-size="16" fill="#111" font-family="ui-monospace, Menlo, monospace">ollamaProvider(id)</text>
+  <text x="80" y="218" font-size="14" fill="#777">what ai.ts does today</text>
+
+  <rect x="60" y="380" width="330" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="80" y="420" font-size="16" fill="#111" font-family="ui-monospace, Menlo, monospace">ollamaProvider.chat(id)</text>
+  <text x="80" y="448" font-size="14" fill="#777">the documented fix</text>
+
+  <rect x="500" y="150" width="300" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <text x="520" y="190" font-size="16" fill="#111" font-family="ui-monospace, Menlo, monospace">POST /v1/responses</text>
+  <text x="520" y="218" font-size="14" fill="#555">Ollama v0.13.3+, non-stateful</text>
+
+  <rect x="500" y="380" width="300" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="520" y="420" font-size="16" fill="#111" font-family="ui-monospace, Menlo, monospace">POST /v1/chat/completions</text>
+  <text x="520" y="448" font-size="14" fill="#555">the long-standing compat route</text>
+
+  <line x1="392" y1="195" x2="494" y2="195" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="392" y1="425" x2="494" y2="425" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="880" y="150" width="260" height="320" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="900" y="186" font-size="17" font-weight="600" fill="#111">Ollama server</text>
+  <text x="900" y="216" font-size="14" fill="#333" font-family="ui-monospace, Menlo, monospace">localhost:11434</text>
+  <text x="900" y="262" font-size="14" fill="#333" font-family="ui-monospace, Menlo, monospace">/v1/*</text>
+  <text x="900" y="284" font-size="14" fill="#555">generation</text>
+  <text x="900" y="330" font-size="14" fill="#333" font-family="ui-monospace, Menlo, monospace">/api/tags</text>
+  <text x="900" y="352" font-size="14" fill="#555">model list, status check</text>
+  <text x="900" y="404" font-size="14" fill="#777">no num_ctx over /v1:</text>
+  <text x="900" y="426" font-size="14" fill="#777">set it in a Modelfile</text>
+  <line x1="802" y1="195" x2="874" y2="250" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="802" y1="425" x2="874" y2="290" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+
+  <text x="60" y="560" font-size="16" fill="#333">Older Ollama without /v1/responses: the top path fails, the bottom one works.</text>
+</svg>

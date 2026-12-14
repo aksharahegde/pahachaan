@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="62" font-size="26" font-weight="600" fill="#111">Before you tag a generated app 1.0</text>
+  <g font-size="18" fill="#111">
+    <rect x="60" y="100" width="530" height="140" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="84" y="140" font-weight="600">1. Identity</text>
+    <text x="84" y="172" font-size="16" fill="#555">rename "my-v0-project"</text>
+    <text x="84" y="198" font-size="16" fill="#555">grep for the generator's name</text>
+    <rect x="610" y="100" width="530" height="140" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="634" y="140" font-weight="600">2. Dependencies</text>
+    <text x="634" y="172" font-size="16" fill="#555">knip or an import scan</text>
+    <text x="634" y="198" font-size="16" fill="#555">re-run after deleting components</text>
+    <rect x="60" y="260" width="530" height="140" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <text x="84" y="300" font-weight="600">3. Checks</text>
+    <text x="84" y="332" font-size="16" fill="#555">drop ignoreBuildErrors / ignoreDuringBuilds</text>
+    <text x="84" y="358" font-size="16" fill="#555">tsc --noEmit, install + configure ESLint</text>
+    <rect x="610" y="260" width="530" height="140" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="634" y="300" font-weight="600">4. Duplicates</text>
+    <text x="634" y="332" font-size="16" fill="#555">providers, global CSS, configs, icons</text>
+    <text x="634" y="358" font-size="16" fill="#555">keep yours, delete theirs</text>
+    <rect x="60" y="420" width="530" height="140" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="84" y="460" font-weight="600">5. Claims</text>
+    <text x="84" y="492" font-size="16" fill="#555">README vs LICENSE, stack, features</text>
+    <text x="84" y="518" font-size="16" fill="#555">read it as a stranger</text>
+    <rect x="610" y="420" width="530" height="140" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="634" y="460" font-weight="600">6. Security</text>
+    <text x="634" y="492" font-size="16" fill="#555">inputs, fetches, raw HTML rendering</text>
+    <text x="634" y="518" font-size="16" fill="#555">the happy path is all you got</text>
+  </g>
+</svg>

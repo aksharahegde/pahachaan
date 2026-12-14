@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#999"/>
+    </marker>
+    <style>
+      .t{font-size:16px;font-weight:600;fill:#111}
+      .m{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:14px;fill:#111}
+      .s{font-size:13px;fill:#666}
+      .l{font-size:13px;font-weight:600;letter-spacing:.08em;fill:#666}
+      .box{fill:#fff;stroke:#e5e5e5;stroke-width:1.5}
+      .chk{fill:#fff;stroke:#111;stroke-width:1.5}
+      .gap{fill:#fff;stroke:#f19a2b;stroke-width:2;stroke-dasharray:6 4}
+      .e{fill:none;stroke:#999;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="40" y="52" style="font-size:22px;font-weight:600;fill:#111">One sitemap fetch in fetch_sitemap_bytes()</text>
+
+  <!-- legend -->
+  <rect x="40" y="76" width="22" height="16" rx="4" class="chk"/><text x="70" y="89" class="s">a check</text>
+  <rect x="150" y="76" width="22" height="16" rx="4" class="gap"/><text x="180" y="89" class="s">bytes flow with no check</text>
+
+  <!-- row 1 -->
+  <rect x="40" y="130" width="200" height="110" rx="14" class="box"/>
+  <text x="140" y="172" class="t" text-anchor="middle">Sitemap URL</text>
+  <text x="140" y="198" class="s" text-anchor="middle">from robots.txt, CLI</text>
+  <text x="140" y="218" class="s" text-anchor="middle">or a parent index</text>
+
+  <path d="M240 185 H278" class="e" marker-end="url(#a)"/>
+  <rect x="280" y="130" width="250" height="110" rx="14" class="chk"/>
+  <text x="300" y="162" class="m">validate_network_target</text>
+  <text x="300" y="188" class="s">http/https only</text>
+  <text x="300" y="208" class="s">IP literal and getaddrinfo results</text>
+  <text x="300" y="228" class="s">unresolvable = blocked</text>
+
+  <path d="M530 185 H568" class="e" marker-end="url(#a)"/>
+  <rect x="570" y="130" width="270" height="110" rx="14" class="gap"/>
+  <text x="588" y="162" class="m" style="font-size:12.5px">client.get(follow_redirects=True)</text>
+  <text x="590" y="188" class="s">resolves the name again</text>
+  <text x="590" y="208" class="s">follows any Location, unchecked</text>
+  <text x="590" y="228" class="s">reads the whole body into memory</text>
+
+  <path d="M840 185 H878" class="e" marker-end="url(#a)"/>
+  <rect x="880" y="130" width="280" height="110" rx="14" class="chk"/>
+  <text x="900" y="162" class="m">Content-Length &gt; 5 MB?</text>
+  <text x="900" y="188" class="s">only if the header is present,</text>
+  <text x="900" y="208" class="s">and only after the body arrived</text>
+
+  <!-- row 2 -->
+  <path d="M1020 240 V330" class="e" marker-end="url(#a)"/>
+  <rect x="880" y="332" width="280" height="110" rx="14" class="gap"/>
+  <text x="900" y="364" class="m">gzip.decompress(content)</text>
+  <text x="900" y="390" class="s">full expansion in memory,</text>
+  <text x="900" y="410" class="s">no output limit</text>
+
+  <path d="M880 387 H842" class="e" marker-end="url(#a)"/>
+  <rect x="570" y="332" width="270" height="110" rx="14" class="chk"/>
+  <text x="590" y="364" class="m">len(decoded) &gt; 5 MB?</text>
+  <text x="590" y="390" class="s">stops parsing a large sitemap,</text>
+  <text x="590" y="410" class="s">not downloading or expanding it</text>
+
+  <path d="M570 387 H532" class="e" marker-end="url(#a)"/>
+  <rect x="280" y="332" width="250" height="110" rx="14" class="chk"/>
+  <text x="300" y="364" class="m">defusedxml.fromstring</text>
+  <text x="300" y="390" class="s">refuses entity expansion</text>
+  <text x="300" y="410" class="s">and external entities</text>
+
+  <path d="M280 387 H242" class="e" marker-end="url(#a)"/>
+  <rect x="40" y="332" width="200" height="110" rx="14" class="chk"/>
+  <text x="140" y="370" class="t" text-anchor="middle">depth ≤ 32</text>
+  <text x="140" y="396" class="t" text-anchor="middle">URLs ≤ 50,000</text>
+  <text x="140" y="420" class="s" text-anchor="middle">recurse into child sitemaps</text>
+
+  <text x="40" y="510" class="l">THE FIX, IN ONE SENTENCE</text>
+  <text x="40" y="540" style="font-size:17px;fill:#111">Validate every hop, connect to the address you validated, and stop reading at the limit</text>
+  <text x="40" y="564" style="font-size:17px;fill:#111">instead of checking the size after the bytes are already in memory.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Runtime config validation in Nuxt 4.7</text>
+<rect x="60" y="140" width="300" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="210.0" y="178.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">nuxt.config.ts</text>
+<text x="210.0" y="202.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Zod / Valibot / ArkType</text>
+<text x="210.0" y="222.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">schema per value</text>
+<rect x="450" y="140" width="300" height="120" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="600.0" y="178.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Build time</text>
+<text x="600.0" y="202.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">schema compiled to a</text>
+<text x="600.0" y="222.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">tiny description</text>
+<rect x="840" y="140" width="300" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="990.0" y="178.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Server start</text>
+<text x="990.0" y="202.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">env vars converted</text>
+<text x="990.0" y="222.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">to the described type</text>
+<line x1="360" y1="200" x2="450" y2="200" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="750" y1="200" x2="840" y2="200" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="600" y="380" width="260" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="730.0" y="419.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Everything valid</text>
+<text x="730.0" y="443.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">server starts</text>
+<rect x="900" y="380" width="260" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1030.0" y="408.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Missing or invalid</text>
+<text x="1030.0" y="432.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">refuses to start,</text>
+<text x="1030.0" y="452.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">one error lists all</text>
+<line x1="950" y1="260" x2="760" y2="380" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="1010" y1="260" x2="1030" y2="380" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="60" y="330" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">schema library never ships</text>
+<text x="60" y="354" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">in the server bundle</text>
+<text x="60" y="560" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">Before 4.7: typed from defaults, env vars cast with destr ('4848e0' could become a number).</text>
+</svg>

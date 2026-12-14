@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="70" font-size="28" font-weight="700" fill="#111">The whole MCP server</text>
+  <text x="60" y="104" font-size="18" fill="#666">server/routes/mcp.ts (82 lines) + server/utils/mcp.ts (107 lines)</text>
+  <rect x="60" y="250" width="200" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="160" y="298" font-size="20" font-weight="700" fill="#111" text-anchor="middle">Agent</text>
+  <text x="160" y="326" font-size="15" fill="#555" text-anchor="middle">POST /mcp</text>
+  <rect x="330" y="180" width="380" height="250" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+  <text x="354" y="220" font-size="20" font-weight="700" fill="#111">handleMcpRequest()</text>
+  <text x="354" y="246" font-size="15" fill="#888">pure function, unit tested</text>
+  <g font-size="16" fill="#333">
+    <text x="354" y="290">initialize → protocol 2025-03-26</text>
+    <text x="354" y="320">ping → {}</text>
+    <text x="354" y="350">tools/list → 3 tool schemas</text>
+    <text x="354" y="380" font-weight="700">tools/call → callTool()</text>
+    <text x="354" y="410">notification → null (202, no body)</text>
+  </g>
+  <rect x="790" y="180" width="350" height="250" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="814" y="220" font-size="20" font-weight="700" fill="#111">callTool()</text>
+  <g font-size="16" fill="#333">
+    <text x="814" y="262">list_projects</text>
+    <text x="814" y="288" fill="#777" font-size="14">projects collection</text>
+    <text x="814" y="324">list_blog_posts(limit=10)</text>
+    <text x="814" y="350" fill="#777" font-size="14">blog, newest first</text>
+    <text x="814" y="386">search_resources(query)</text>
+    <text x="814" y="412" fill="#777" font-size="14">substring match, max 25</text>
+  </g>
+  <g stroke="#999" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M260 290 L326 290"/>
+    <path d="M610 380 C700 380 700 300 786 300"/>
+    <path d="M326 340 L264 340"/>
+  </g>
+  <rect x="60" y="490" width="1080" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="84" y="538" font-size="17" fill="#111">Response: one JSON object, <tspan font-family="ui-monospace, Menlo, monospace" font-size="16">{ content: [{ type: "text", text }], isError }</tspan>. No sessions, no SSE.</text>
+</svg>

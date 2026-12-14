@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <style>
+      .h{font-size:17px;font-weight:600;fill:#111}
+      .c{font-size:18px;fill:#111}
+      .m{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:18px;fill:#111}
+      .s{font-size:14px;fill:#666}
+      .ok{font-size:18px;font-weight:600;fill:#111}
+      .bad{font-size:18px;font-weight:600;fill:#b45309}
+      .box{fill:#fff;stroke:#e5e5e5;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="64" style="font-size:24px;font-weight:600;fill:#111">Does the card's angle change when…</text>
+
+  <!-- header -->
+  <text x="420" y="122" class="h" text-anchor="middle">it recomposes</text>
+  <text x="420" y="142" class="s" text-anchor="middle">(long-press to select)</text>
+  <text x="620" y="122" class="h" text-anchor="middle">it scrolls off</text>
+  <text x="620" y="142" class="s" text-anchor="middle">and back</text>
+  <text x="820" y="122" class="h" text-anchor="middle">the process</text>
+  <text x="820" y="142" class="s" text-anchor="middle">is killed</text>
+  <text x="1020" y="122" class="h" text-anchor="middle">it's shown on</text>
+  <text x="1020" y="142" class="s" text-anchor="middle">another screen</text>
+
+  <!-- row 1 -->
+  <rect x="40" y="166" width="1120" height="86" rx="14" class="box"/>
+  <text x="70" y="204" class="m">Random</text>
+  <text x="70" y="230" class="s">in the composable body</text>
+  <text x="420" y="216" class="bad" text-anchor="middle">changes</text>
+  <text x="620" y="216" class="bad" text-anchor="middle">changes</text>
+  <text x="820" y="216" class="bad" text-anchor="middle">changes</text>
+  <text x="1020" y="216" class="bad" text-anchor="middle">differs</text>
+
+  <!-- row 2 -->
+  <rect x="40" y="266" width="1120" height="86" rx="14" class="box"/>
+  <text x="70" y="304" class="m">remember { … }</text>
+  <text x="70" y="330" class="s">lost when the lazy grid disposes it</text>
+  <text x="420" y="316" class="ok" text-anchor="middle">stable</text>
+  <text x="620" y="316" class="bad" text-anchor="middle">changes</text>
+  <text x="820" y="316" class="bad" text-anchor="middle">changes</text>
+  <text x="1020" y="316" class="bad" text-anchor="middle">differs</text>
+
+  <!-- row 3 -->
+  <rect x="40" y="366" width="1120" height="86" rx="14" class="box"/>
+  <text x="70" y="404" class="m">rememberSaveable</text>
+  <text x="70" y="430" class="s">stored per card, per screen</text>
+  <text x="420" y="416" class="ok" text-anchor="middle">stable</text>
+  <text x="620" y="416" class="ok" text-anchor="middle">stable</text>
+  <text x="820" y="416" class="ok" text-anchor="middle">stable</text>
+  <text x="1020" y="416" class="bad" text-anchor="middle">differs</text>
+
+  <!-- row 4 highlighted -->
+  <rect x="40" y="466" width="1120" height="86" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <text x="70" y="504" class="m">rotationFor(id)</text>
+  <text x="70" y="530" class="s">pure function, no state</text>
+  <text x="420" y="516" class="ok" text-anchor="middle">stable</text>
+  <text x="620" y="516" class="ok" text-anchor="middle">stable</text>
+  <text x="820" y="516" class="ok" text-anchor="middle">stable</text>
+  <text x="1020" y="516" class="ok" text-anchor="middle">same</text>
+
+  <text x="60" y="600" class="s">Memory Wall uses the last row. Wall, Search and collections all call the same function with the same id.</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
+<g font-family="Inter, system-ui, sans-serif" fill="#111">
+<text x="60" y="64" font-size="26" font-weight="600">Scrub previews in Screendrop Worker</text>
+<text x="60" y="96" font-size="18" fill="#666">Upload once, derive everything else on request.</text>
+
+<rect x="60" y="150" width="240" height="150" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="84" y="190" font-size="20" font-weight="600">macOS app</text>
+<text x="84" y="222" font-size="16" fill="#555">renders the sprite</text>
+<text x="84" y="246" font-size="16" fill="#555">on device from the</text>
+<text x="84" y="270" font-size="16" fill="#555">finished recording</text>
+
+<path d="M300,225 L398,225" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="312" y="212" font-size="14" fill="#666">POST</text>
+<text x="312" y="250" font-size="14" fill="#666">/api/assets</text>
+
+<rect x="405" y="140" width="290" height="170" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="429" y="180" font-size="20" font-weight="600">Worker</text>
+<text x="429" y="212" font-size="16" fill="#555">validates the pair:</text>
+<text x="429" y="236" font-size="16" fill="#555">sprite ≤ 12 MiB plus</text>
+<text x="429" y="260" font-size="16" fill="#555">five positive numbers</text>
+<text x="429" y="290" font-size="14" fill="#999">never decodes video</text>
+
+<rect x="800" y="130" width="340" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="824" y="164" font-size="18" font-weight="600">R2</text>
+<text x="824" y="190" font-size="15" fill="#555">uploads/&lt;id&gt;/storyboard.jpg</text>
+<rect x="800" y="240" width="340" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="824" y="274" font-size="18" font-weight="600">D1</text>
+<text x="824" y="300" font-size="15" fill="#555">storyboard_meta (JSON string)</text>
+<path d="M695,200 L795,172" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<path d="M695,250 L795,278" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+
+<rect x="405" y="410" width="290" height="150" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="429" y="448" font-size="18" font-weight="600">GET /api/storyboard-vtt/:id</text>
+<text x="429" y="478" font-size="16" fill="#555">meta + request origin</text>
+<text x="429" y="502" font-size="16" fill="#555">→ thumbnails WebVTT,</text>
+<text x="429" y="526" font-size="16" fill="#555">built fresh, never stored</text>
+<path d="M880,320 C 880,400 760,440 700,460" fill="none" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+
+<rect x="60" y="410" width="240" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="84" y="442" font-size="18" font-weight="600">Video.js player</text>
+<text x="84" y="466" font-size="14" fill="#555">track kind=metadata</text>
+<path d="M405,460 L305,448" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+
+<rect x="60" y="510" width="240" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="84" y="542" font-size="18" font-weight="600">Transcript hover</text>
+<text x="84" y="566" font-size="14" fill="#555">CSS background-position</text>
+<path d="M1000,320 V605 H180 V588" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#a)"/>
+<text x="560" y="626" font-size="14" fill="#999">reads meta directly, no VTT</text>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="64" font-size="26" font-weight="600" fill="#111">One injected message, five promises</text>
+  <!-- the message box mock -->
+  <rect x="330" y="240" width="540" height="130" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <rect x="360" y="270" width="480" height="70" rx="6" fill="#4CAF50"/>
+  <text x="380" y="312" font-size="18" fill="#fff"><tspan font-weight="700">✓ Success:</tspan> Operation completed</text>
+  <text x="818" y="300" font-size="22" fill="#fff">×</text>
+  <!-- callouts -->
+  <rect x="60" y="110" width="330" height="96" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <text x="80" y="144" font-size="18" font-weight="600" fill="#111">1. Escaping</text>
+  <text x="80" y="172" font-size="15" fill="#555">message goes into innerHTML</text>
+  <text x="80" y="194" font-size="15" fill="#555">fix: textContent</text>
+  <line x1="300" y1="206" x2="520" y2="300" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="440" y="110" width="320" height="96" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="460" y="144" font-size="18" font-weight="600" fill="#111">2. Announcement</text>
+  <text x="460" y="172" font-size="15" fill="#555">no role, no aria-live</text>
+  <text x="460" y="194" font-size="15" fill="#555">fix: alert / polite status</text>
+  <line x1="600" y1="206" x2="600" y2="265" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="810" y="110" width="330" height="96" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="830" y="144" font-size="18" font-weight="600" fill="#111">3. Close control</text>
+  <text x="830" y="172" font-size="15" fill="#555">a span: no focus, no label</text>
+  <text x="830" y="194" font-size="15" fill="#555">fix: button + aria-label</text>
+  <line x1="900" y1="206" x2="832" y2="285" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="60" y="420" width="330" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="80" y="454" font-size="18" font-weight="600" fill="#111">4. Timing and colour</text>
+  <text x="80" y="482" font-size="15" fill="#555">3 s, no opt-out, shared timer</text>
+  <text x="80" y="504" font-size="15" fill="#555">white on green ≈ 2.8:1</text>
+  <text x="80" y="526" font-size="15" fill="#555">no reduced-motion check</text>
+  <line x1="300" y1="420" x2="420" y2="345" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="810" y="420" width="330" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="830" y="454" font-size="18" font-weight="600" fill="#111">5. Packaging and docs</text>
+  <text x="830" y="482" font-size="15" fill="#555">export default, no "type"</text>
+  <text x="830" y="504" font-size="15" fill="#555">no exports, no .d.ts</text>
+  <text x="830" y="526" font-size="15" fill="#555">README import doesn't run</text>
+  <text x="600" y="595" font-size="16" fill="#555" text-anchor="middle">index.js is 95 lines. None of these fixes adds more than a few.</text>
+</svg>

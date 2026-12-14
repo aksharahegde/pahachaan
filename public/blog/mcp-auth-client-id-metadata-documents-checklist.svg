@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">A client's checklist under 2026-07-28</text>
+<rect x="60" y="100" width="70" height="66" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="95.0" y="133.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">1</text>
+<rect x="150" y="100" width="990" height="66" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="175" y="128" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Pick a registration method</text>
+<text x="175" y="151" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">pre-registered > CIMD if client_id_metadata_document_supported > DCR > ask user</text>
+<rect x="60" y="186" width="70" height="66" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="95.0" y="219.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">2</text>
+<rect x="150" y="186" width="990" height="66" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="175" y="214" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Check PKCE support</text>
+<text x="175" y="237" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">no code_challenge_methods_supported in AS metadata: refuse</text>
+<rect x="60" y="272" width="70" height="66" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="95.0" y="305.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">3</text>
+<rect x="150" y="272" width="990" height="66" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="175" y="300" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Record the issuer</text>
+<text x="175" y="323" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">from validated AS metadata, next to the PKCE verifier and state</text>
+<rect x="60" y="358" width="70" height="66" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="95.0" y="391.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">4</text>
+<rect x="150" y="358" width="990" height="66" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="175" y="386" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Redirect with resource + S256</text>
+<text x="175" y="409" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">resource = canonical MCP server URI</text>
+<rect x="60" y="444" width="70" height="66" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="95.0" y="477.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">5</text>
+<rect x="150" y="444" width="990" height="66" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="175" y="472" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Check iss on the callback</text>
+<text x="175" y="495" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">exact string compare, no normalization, before redeeming the code</text>
+<rect x="60" y="530" width="70" height="66" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="95.0" y="563.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">6</text>
+<rect x="150" y="530" width="990" height="66" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="175" y="558" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Store credentials by issuer</text>
+<text x="175" y="581" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">never reuse them with a different authorization server</text>
+</svg>

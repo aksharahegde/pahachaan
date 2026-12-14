@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Nesting: the default is three layers below main</text>
+<rect x="60" y="110" width="240" height="80" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="180.0" y="139.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">main conversation</text>
+<text x="180.0" y="163.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">your session</text>
+<rect x="360" y="110" width="240" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="480.0" y="139.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">layer 1</text>
+<text x="480.0" y="163.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">can spawn</text>
+<rect x="660" y="110" width="240" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="780.0" y="139.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">layer 2</text>
+<text x="780.0" y="163.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">can spawn</text>
+<rect x="960" y="110" width="190" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1055.0" y="139.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">layer 3</text>
+<text x="1055.0" y="163.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Agent tool withheld</text>
+<line x1="300" y1="150" x2="356" y2="150" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="600" y1="150" x2="656" y2="150" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="900" y1="150" x2="956" y2="150" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="60" y="240" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">Each nested subagent runs on its spawning subagent's model unless its own definition sets one.</text>
+<text x="60" y="268" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">At the limit a fork keeps Agent in its tool list, but calling it returns an error.</text>
+<text x="60" y="296" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">Change it with CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH (1 turns nesting off).</text>
+<text x="60" y="380" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="start" xml:space="preserve">How the default moved</text>
+<line x1="100" y1="470" x2="1100" y2="470" stroke="#ccc" stroke-width="2"/>
+<circle cx="180" cy="470" r="9" fill="#999"/>
+<text x="180" y="440" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="middle" xml:space="preserve">5 levels</text>
+<text x="180" y="505" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="400" fill="#555" text-anchor="middle" xml:space="preserve">2.1.172</text>
+<text x="180" y="528" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">June 10</text>
+<circle cx="600" cy="470" r="9" fill="#999"/>
+<text x="600" y="440" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="middle" xml:space="preserve">nesting off</text>
+<text x="600" y="505" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="400" fill="#555" text-anchor="middle" xml:space="preserve">2.1.217</text>
+<text x="600" y="528" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">July 21</text>
+<circle cx="1020" cy="470" r="9" fill="#f19a2b"/>
+<text x="1020" y="440" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="middle" xml:space="preserve">3 layers</text>
+<text x="1020" y="505" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="400" fill="#555" text-anchor="middle" xml:space="preserve">2.1.219</text>
+<text x="1020" y="528" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">July 24</text>
+<text x="60" y="600" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">Source: Claude Code changelog.</text>
+</svg>

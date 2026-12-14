@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Documented exposure windows vs a 3-day cooldown</text>
+<line x1="300" y1="520" x2="1100" y2="520" stroke="#999" stroke-width="1.5"/>
+<line x1="300.0" y1="515" x2="300.0" y2="525" stroke="#999" stroke-width="1.5"/>
+<text x="300.0" y="550" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">0h</text>
+<line x1="433.33333333333337" y1="515" x2="433.33333333333337" y2="525" stroke="#999" stroke-width="1.5"/>
+<text x="433.33333333333337" y="550" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">12h</text>
+<line x1="566.6666666666667" y1="515" x2="566.6666666666667" y2="525" stroke="#999" stroke-width="1.5"/>
+<text x="566.6666666666667" y="550" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">24h</text>
+<line x1="700.0" y1="515" x2="700.0" y2="525" stroke="#999" stroke-width="1.5"/>
+<text x="700.0" y="550" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">36h</text>
+<line x1="833.3333333333334" y1="515" x2="833.3333333333334" y2="525" stroke="#999" stroke-width="1.5"/>
+<text x="833.3333333333334" y="550" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">48h</text>
+<line x1="966.6666666666666" y1="515" x2="966.6666666666666" y2="525" stroke="#999" stroke-width="1.5"/>
+<text x="966.6666666666666" y="550" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">60h</text>
+<line x1="1100.0" y1="515" x2="1100.0" y2="525" stroke="#999" stroke-width="1.5"/>
+<text x="1100.0" y="550" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">72h</text>
+<text x="700" y="585" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">hours after the malicious version was published</text>
+<text x="280" y="162" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="end" xml:space="preserve">LiteLLM (PyPI)</text>
+<rect x="300" y="140" width="28.111111111111086" height="34" rx="6" fill="#111"/>
+<text x="344.1111111111111" y="162" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">2h 32m to quarantine</text>
+<text x="280" y="242" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="end" xml:space="preserve">Telnyx (PyPI)</text>
+<rect x="300" y="220" width="41.111111111111086" height="34" rx="6" fill="#111"/>
+<text x="357.1111111111111" y="242" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">3h 42m to quarantine</text>
+<text x="280" y="322" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="end" xml:space="preserve">ChainDrop (npm)</text>
+<rect x="300" y="300" width="10.0" height="34" rx="6" fill="#111"/>
+<rect x="310.0" y="300" width="101.11111111111109" height="34" rx="6" fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="427.1111111111111" y="322" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">publishes 09:35-10:28 UTC; found same day</text>
+<text x="280" y="402" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="end" xml:space="preserve">agent-framework (PyPI)</text>
+<rect x="300" y="380" width="11.111111111111086" height="34" rx="6" fill="#111"/>
+<rect x="311.1111111111111" y="380" width="100.0" height="34" rx="6" fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="427.1111111111111" y="402" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">reportedly under 1h (press)</text>
+<line x1="1100.0" y1="110" x2="1100.0" y2="520" stroke="#f19a2b" stroke-width="3"/>
+<text x="1090.0" y="110" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#111" text-anchor="end" xml:space="preserve">3-day cooldown: versions younger than this are ignored</text>
+<text x="300" y="470" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#999" text-anchor="start" xml:space="preserve">Dashed: removal time not published. Solid bars end at quarantine.</text>
+</svg>

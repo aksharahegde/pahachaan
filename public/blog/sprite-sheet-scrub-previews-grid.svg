@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<text x="80" y="70" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="600" fill="#111">storyboard.jpg: 37 tiles, 6 columns, 160×104 each</text>
+<text x="80" y="102" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#666">960 × 728 px. One tile every 2 seconds, 74 seconds of video.</text>
+<rect x="66" y="126" width="484" height="462" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
+<path d="M238,295.0 C 520,295.0 560,230 650,230" fill="none" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="83" y="143" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="118.0" y="177.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">0</text>
+<rect x="159" y="143" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="194.0" y="177.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">1</text>
+<rect x="235" y="143" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="270.0" y="177.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">2</text>
+<rect x="311" y="143" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="346.0" y="177.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">3</text>
+<rect x="387" y="143" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="422.0" y="177.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">4</text>
+<rect x="463" y="143" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="498.0" y="177.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">5</text>
+<rect x="83" y="205" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="118.0" y="239.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">6</text>
+<rect x="159" y="205" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="194.0" y="239.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">7</text>
+<rect x="235" y="205" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="270.0" y="239.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">8</text>
+<rect x="311" y="205" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="346.0" y="239.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">9</text>
+<rect x="387" y="205" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="422.0" y="239.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">10</text>
+<rect x="463" y="205" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="498.0" y="239.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">11</text>
+<rect x="83" y="267" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="118.0" y="301.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">12</text>
+<rect x="159" y="267" width="70" height="56" rx="6" fill="#f19a2b" stroke="#c97a14" stroke-width="1.5"/>
+<text x="194.0" y="301.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#fff" font-weight="600">13</text>
+<rect x="235" y="267" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="270.0" y="301.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">14</text>
+<rect x="311" y="267" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="346.0" y="301.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">15</text>
+<rect x="387" y="267" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="422.0" y="301.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">16</text>
+<rect x="463" y="267" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="498.0" y="301.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">17</text>
+<rect x="83" y="329" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="118.0" y="363.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">18</text>
+<rect x="159" y="329" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="194.0" y="363.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">19</text>
+<rect x="235" y="329" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="270.0" y="363.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">20</text>
+<rect x="311" y="329" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="346.0" y="363.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">21</text>
+<rect x="387" y="329" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="422.0" y="363.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">22</text>
+<rect x="463" y="329" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="498.0" y="363.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">23</text>
+<rect x="83" y="391" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="118.0" y="425.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">24</text>
+<rect x="159" y="391" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="194.0" y="425.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">25</text>
+<rect x="235" y="391" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="270.0" y="425.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">26</text>
+<rect x="311" y="391" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="346.0" y="425.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">27</text>
+<rect x="387" y="391" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="422.0" y="425.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">28</text>
+<rect x="463" y="391" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="498.0" y="425.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">29</text>
+<rect x="83" y="453" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="118.0" y="487.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">30</text>
+<rect x="159" y="453" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="194.0" y="487.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">31</text>
+<rect x="235" y="453" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="270.0" y="487.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">32</text>
+<rect x="311" y="453" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="346.0" y="487.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">33</text>
+<rect x="387" y="453" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="422.0" y="487.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">34</text>
+<rect x="463" y="453" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="498.0" y="487.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">35</text>
+<rect x="83" y="515" width="70" height="56" rx="6" fill="#efeeeb" stroke="#e0dfdc" stroke-width="1.5"/>
+<text x="118.0" y="549.0" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#888" font-weight="400">36</text>
+<rect x="660" y="150" width="470" height="200" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="688" y="192" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="600" fill="#111">tile 13</text>
+<text x="688" y="232" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#666">column</text>
+<text x="790" y="232" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">13 % 6 = 1</text>
+<text x="688" y="262" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#666">row</text>
+<text x="790" y="262" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">floor(13 / 6) = 2</text>
+<text x="688" y="292" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#666">x, y</text>
+<text x="790" y="292" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">1 × 160, 2 × 104 = 160, 208</text>
+<text x="688" y="322" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#666">time</text>
+<text x="790" y="322" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#111">13 × 2 s → 26 s to 28 s</text>
+<path d="M895,356 L895,400" fill="none" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="660" y="408" width="470" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="688" y="446" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#666">WebVTT cue</text>
+<text x="688" y="478" font-family="JetBrains Mono, ui-monospace, monospace" font-size="16" fill="#111">00:00:26.000 --&gt; 00:00:28.000</text>
+<text x="688" y="504" font-family="JetBrains Mono, ui-monospace, monospace" font-size="16" fill="#111">…/storyboard/&lt;id&gt;<tspan fill="#c97a14">#xywh=160,208,160,104</tspan></text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">One session, interchangeable models</text>
+<rect x="60" y="260" width="220" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="170.0" y="288.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">your app</text>
+<text x="170.0" y="312.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">respond · stream</text>
+<text x="170.0" y="332.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">@Generable · tools</text>
+<rect x="350" y="250" width="280" height="120" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="490.0" y="288.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">LanguageModelSession</text>
+<text x="490.0" y="312.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Apple's type</text>
+<text x="490.0" y="332.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">init(model: ...)</text>
+<line x1="280" y1="310" x2="348" y2="310" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="720" y="100" width="420" height="82" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="930.0" y="130.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">SystemLanguageModel</text>
+<text x="930.0" y="154.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">on device</text>
+<line x1="630" y1="310" x2="718" y2="141" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="720" y="212" width="420" height="82" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="930.0" y="242.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">PrivateCloudComputeLanguageModel</text>
+<text x="930.0" y="266.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Apple servers</text>
+<line x1="630" y1="310" x2="718" y2="253" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="720" y="324" width="420" height="82" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="930.0" y="354.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">ClaudeLanguageModel</text>
+<text x="930.0" y="378.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Swift package → Claude API</text>
+<line x1="630" y1="310" x2="718" y2="365" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="720" y="436" width="420" height="82" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="930.0" y="466.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">MLXLanguageModel</text>
+<text x="930.0" y="490.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">local open model (session sample)</text>
+<line x1="630" y1="310" x2="718" y2="477" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="60" y="600" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">Any type conforming to LanguageModel can sit on the right. App code on the left doesn't change.</text>
+</svg>

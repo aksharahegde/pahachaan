@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker>
+  <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f19a2b"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="600" y="52" text-anchor="middle" font-size="26" font-weight="600" fill="#111">Who merges where</text>
+  <rect x="60" y="110" width="1080" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="90" y="152" font-size="22" font-weight="600" fill="#111">main</text>
+  <text x="90" y="182" font-size="16" fill="#555">base_branch · no push, no local merge, no agent merge</text>
+  <rect x="60" y="280" width="1080" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="90" y="322" font-size="22" font-weight="600" fill="#111">develop</text>
+  <text x="90" y="352" font-size="16" fill="#555">develop_branch · agents branch from it and merge back into it</text>
+  <rect x="120" y="460" width="300" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="270" y="500" text-anchor="middle" font-size="18" font-family="ui-monospace, Menlo, monospace" fill="#111">factory/AIV-1</text>
+  <text x="270" y="530" text-anchor="middle" font-size="15" fill="#555">worktree, TDD, verify, review</text>
+  <rect x="450" y="460" width="300" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="600" y="500" text-anchor="middle" font-size="18" font-family="ui-monospace, Menlo, monospace" fill="#111">factory/AIV-2</text>
+  <text x="600" y="530" text-anchor="middle" font-size="15" fill="#555">tier high: PR stays open</text>
+  <g stroke="#999" stroke-width="1.8" fill="none">
+    <path d="M240 390 L240 452" marker-end="url(#a)"/>
+    <path d="M570 390 L570 452" marker-end="url(#a)"/>
+  </g>
+  <text x="140" y="430" font-size="14" fill="#777">cut from</text>
+  <g stroke="#f19a2b" stroke-width="2" fill="none">
+    <path d="M300 460 L300 398" marker-end="url(#o)"/>
+  </g>
+  <text x="312" y="430" font-size="14" fill="#111">agent squash-merges when green</text>
+  <path d="M630 460 L630 398" stroke="#999" stroke-width="1.8" stroke-dasharray="5 5" fill="none" marker-end="url(#a)"/>
+  <text x="642" y="430" font-size="14" fill="#777">PR opened, not merged</text>
+  <path d="M950 280 L950 228" stroke="#999" stroke-width="1.8" fill="none" marker-end="url(#a)"/>
+  <text x="962" y="258" font-size="15" fill="#111">human merges a PR</text>
+  <rect x="800" y="460" width="340" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="970" y="498" text-anchor="middle" font-size="16" fill="#111">gh pr merge allowed only if</text>
+  <text x="970" y="524" text-anchor="middle" font-size="15" fill="#555">auto_merge is true and the PR's</text>
+  <text x="970" y="546" text-anchor="middle" font-size="15" fill="#555">base resolves to develop_branch</text>
+  <text x="600" y="610" text-anchor="middle" font-size="15" fill="#999">A PR that targets main is opened by ship and never merged by it.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">A dependency has an install script. Does it run?</text>
+<text x="250" y="110" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="middle" xml:space="preserve">npm 12</text>
+<text x="850" y="110" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="middle" xml:space="preserve">Bun</text>
+<rect x="80" y="130" width="340" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="250.0" y="159.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">allowScripts entry matches?</text>
+<text x="250.0" y="183.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">name@version pin, or name only</text>
+<line x1="250" y1="210" x2="250" y2="270" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="262" y="245" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">no entry, or pin is stale</text>
+<rect x="130" y="270" width="240" height="64" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="250.0" y="302.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">skipped</text>
+<line x1="420" y1="170" x2="470" y2="170" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="445" y="152" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">yes</text>
+<text x="478" y="176" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">runs</text>
+<text x="80" y="400" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">Reported trap: an existing ignore-scripts=true</text>
+<text x="80" y="422" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">wins over the allowlist and skips everything,</text>
+<text x="80" y="444" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">including your own postinstall.</text>
+<line x1="560" y1="110" x2="560" y2="600" stroke="#e5e5e5" stroke-width="1.5"/>
+<rect x="640" y="130" width="420" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="850.0" y="159.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">trustedDependencies in package.json?</text>
+<text x="850.0" y="183.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">if present, it replaces the default list</text>
+<line x1="850" y1="210" x2="850" y2="270" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="862" y="245" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">absent</text>
+<rect x="640" y="270" width="420" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="850.0" y="299.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">on the default trusted list?</text>
+<text x="850.0" y="323.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">366 names, npm-registry packages only</text>
+<line x1="850" y1="350" x2="850" y2="410" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="862" y="385" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">no</text>
+<rect x="730" y="410" width="240" height="64" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="850.0" y="442.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">skipped</text>
+<line x1="1060" y1="310" x2="1110" y2="310" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="1085" y="292" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">yes</text>
+<text x="1085" y="340" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="middle" xml:space="preserve">runs</text>
+<line x1="1060" y1="170" x2="1110" y2="170" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="1085" y="152" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="middle" xml:space="preserve">listed</text>
+<text x="1085" y="200" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="middle" xml:space="preserve">runs</text>
+<text x="640" y="540" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">Packages from git:, file:, link: or github: are never</text>
+<text x="640" y="562" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">trusted by default, even with a matching name (Bun 1.4).</text>
+</svg>

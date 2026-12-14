@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">One idea, seven settings</text>
+<rect x="60" y="95" width="1080" height="510" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="90" y="140" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#777" text-anchor="start" xml:space="preserve">Tool</text>
+<text x="250" y="140" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#777" text-anchor="start" xml:space="preserve">Setting</text>
+<text x="610" y="140" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#777" text-anchor="start" xml:space="preserve">Where</text>
+<text x="880" y="140" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#777" text-anchor="start" xml:space="preserve">Unit</text>
+<line x1="80" y1="162" x2="1120" y2="162" stroke="#eee" stroke-width="1"/>
+<text x="90" y="198" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Cargo</text>
+<text x="250" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">global-min-publish-age</text>
+<text x="610" y="198" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">.cargo/config.toml</text>
+<text x="880" y="198" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">"3 days"</text>
+<line x1="80" y1="220" x2="1120" y2="220" stroke="#eee" stroke-width="1"/>
+<text x="90" y="256" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">npm</text>
+<text x="250" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">min-release-age</text>
+<text x="610" y="256" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">.npmrc</text>
+<text x="880" y="256" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">days</text>
+<line x1="80" y1="278" x2="1120" y2="278" stroke="#eee" stroke-width="1"/>
+<text x="90" y="314" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">pnpm</text>
+<text x="250" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">minimumReleaseAge</text>
+<text x="610" y="314" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">pnpm-workspace.yaml</text>
+<text x="880" y="314" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">minutes (default 1440)</text>
+<line x1="80" y1="336" x2="1120" y2="336" stroke="#eee" stroke-width="1"/>
+<text x="90" y="372" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Yarn</text>
+<text x="250" y="372" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">npmMinimalAgeGate</text>
+<text x="610" y="372" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">.yarnrc.yml</text>
+<text x="880" y="372" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">duration, e.g. "1w"</text>
+<line x1="80" y1="394" x2="1120" y2="394" stroke="#eee" stroke-width="1"/>
+<text x="90" y="430" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Bun</text>
+<text x="250" y="430" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">install.minimumReleaseAge</text>
+<text x="610" y="430" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">bunfig.toml</text>
+<text x="880" y="430" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">seconds</text>
+<line x1="80" y1="452" x2="1120" y2="452" stroke="#eee" stroke-width="1"/>
+<text x="90" y="488" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">uv</text>
+<text x="250" y="488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">exclude-newer</text>
+<text x="610" y="488" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">pyproject.toml / uv.toml</text>
+<text x="880" y="488" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">"3 days", P3D or a date</text>
+<line x1="80" y1="510" x2="1120" y2="510" stroke="#eee" stroke-width="1"/>
+<text x="90" y="546" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">pip 26.1+</text>
+<text x="250" y="546" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">uploaded-prior-to</text>
+<text x="610" y="546" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">pip.conf</text>
+<text x="880" y="546" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">P3D (days)</text>
+<rect x="600" y="276" width="0" height="0"/>
+</svg>

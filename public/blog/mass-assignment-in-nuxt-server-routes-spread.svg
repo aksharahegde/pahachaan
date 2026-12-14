@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<text x="60" y="60" font-size="22" font-weight="600" fill="#111">readBody(event)</text>
+<text x="470" y="60" font-size="22" font-weight="600" fill="#111">{ ...body, user_id: user.id }</text>
+<text x="900" y="60" font-size="22" font-weight="600" fill="#111">insert into notes</text>
+<g font-family="ui-monospace, Menlo, monospace" font-size="19" fill="#111">
+<rect x="60" y="90" width="320" height="440" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="90" y="150">title</text><text x="90" y="230">content</text><text x="90" y="310">id: 1</text><text x="90" y="390">created_at: 2001</text><text x="90" y="470">user_id: u-other</text>
+<rect x="900" y="90" width="240" height="440" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="925" y="150">title</text><text x="925" y="230">content</text><text x="925" y="310">id: 1</text><text x="925" y="390">created_at: 2001</text><text x="925" y="470">user_id: u-me</text>
+</g>
+<rect x="470" y="430" width="330" height="70" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="635" y="462" font-size="17" fill="#111" text-anchor="middle">overwritten by session user</text>
+<text x="635" y="486" font-size="15" fill="#666" text-anchor="middle">only because it comes last</text>
+<g stroke="#999" stroke-width="2" marker-end="url(#a)"><line x1="380" y1="144" x2="895" y2="144"/><line x1="380" y1="224" x2="895" y2="224"/><line x1="380" y1="304" x2="895" y2="304"/><line x1="380" y1="384" x2="895" y2="384"/><line x1="380" y1="464" x2="466" y2="464"/><line x1="800" y1="464" x2="895" y2="464"/></g>
+<g font-size="15" fill="#666"><text x="635" y="290" text-anchor="middle">passes through unchanged</text><text x="635" y="370" text-anchor="middle">passes through unchanged</text></g>
+<text x="60" y="590" font-size="17" fill="#333">Every key the client sends reaches the insert. The server controls exactly one of them.</text>
+</svg>

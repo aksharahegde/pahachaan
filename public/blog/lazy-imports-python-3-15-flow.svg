@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">lci version: eager imports vs lazy imports</text>
+<text x="60" y="110" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="700" fill="#111" text-anchor="start" xml:space="preserve">Eager (today)</text>
+<text x="640" y="110" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="700" fill="#111" text-anchor="start" xml:space="preserve">Lazy (Python 3.15)</text>
+<rect x="60" y="140" width="220" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="170.0" y="164.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">cli.py</text>
+<text x="170.0" y="188.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">top-level imports</text>
+<rect x="330" y="140" width="230" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="445.0" y="164.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">mcp_server</text>
+<text x="445.0" y="188.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">imports asyncio</text>
+<rect x="330" y="240" width="230" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="445.0" y="264.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">server</text>
+<text x="445.0" y="288.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">imports http.server</text>
+<line x1="282" y1="175" x2="328" y2="175" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="282" y1="195" x2="328" y2="270" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="60" y="360" width="500" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="310.0" y="389.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">main() runs  →  prints 3 lines</text>
+<text x="310.0" y="413.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">asyncio and http.server already loaded, unused</text>
+<line x1="170" y1="212" x2="170" y2="358" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="640" y="140" width="220" height="70" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="750.0" y="164.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">cli.py</text>
+<text x="750.0" y="188.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">lazy from ... import</text>
+<rect x="910" y="140" width="230" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1025.0" y="164.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">mcp_server</text>
+<text x="1025.0" y="188.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">proxy, not loaded</text>
+<rect x="910" y="240" width="230" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1025.0" y="264.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">server</text>
+<text x="1025.0" y="288.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">proxy, not loaded</text>
+<line x1="862" y1="175" x2="908" y2="175" stroke="#999" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="862" y1="195" x2="908" y2="270" stroke="#999" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="640" y="360" width="500" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="890.0" y="389.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">lci version  →  prints 3 lines</text>
+<text x="890.0" y="413.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">neither module is imported</text>
+<line x1="750" y1="212" x2="750" y2="358" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="640" y="480" width="500" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="890.0" y="509.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">lci mcp  →  first use of mcp_server</text>
+<text x="890.0" y="533.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">real import happens here, then asyncio</text>
+<text x="60" y="600" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#999" text-anchor="start" xml:space="preserve">Checked with python3.15 -X importtime on a clone of lci; no timings quoted.</text>
+</svg>

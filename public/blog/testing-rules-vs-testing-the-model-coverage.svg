@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="62" font-size="24" font-weight="700" fill="#111">Which rules a unit test shows changing a call</text>
+  <rect x="60" y="88" width="1080" height="500" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <g font-size="18" fill="#111">
+    <text x="90" y="132" font-weight="600" fill="#555">rule</text>
+    <text x="560" y="132" font-weight="600" fill="#555">example test</text>
+    <text x="1110" y="132" font-weight="600" fill="#555" text-anchor="end">lowers a call?</text>
+    <line x1="80" y1="150" x2="1120" y2="150" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="90" y="194">1  no client message → ≤ Wait</text><text x="560" y="194" fill="#555">only our outbound: meet → wait</text><text x="1110" y="194" text-anchor="end" font-weight="600">yes</text>
+    <line x1="80" y1="216" x2="1120" y2="216" stroke="#eee"/>
+    <text x="90" y="260">2  closed door → Drop</text><text x="560" y="260" fill="#555">"please stop emailing": async → drop</text><text x="1110" y="260" text-anchor="end" font-weight="600">yes</text>
+    <line x1="80" y1="282" x2="1120" y2="282" stroke="#eee"/>
+    <text x="90" y="326">3  no pull → ≤ Async</text><text x="560" y="326" fill="#555">pricing only: meet → async</text><text x="1110" y="326" text-anchor="end" font-weight="600">yes</text>
+    <line x1="80" y1="348" x2="1120" y2="348" stroke="#eee"/>
+    <text x="90" y="392">4  document only → ≤ Async</text><text x="560" y="392" fill="#555">can't fire: rule 3 gets there first</text><text x="1110" y="392" text-anchor="end" font-weight="600" fill="#b8650a">never</text>
+    <line x1="80" y1="414" x2="1120" y2="414" stroke="#eee"/>
+    <text x="90" y="458">5  gone quiet, no pull → ≤ Wait</text><text x="560" y="458" fill="#555">only tested not firing (with pull)</text><text x="1110" y="458" text-anchor="end" font-weight="600" fill="#b8650a">not shown</text>
+    <line x1="80" y1="480" x2="1120" y2="480" stroke="#eee"/>
+    <text x="90" y="524">6  confidence &lt; 0.5 → one step down</text><text x="560" y="524" fill="#555">meet → async, async → wait</text><text x="1110" y="524" text-anchor="end" font-weight="600">yes</text>
+  </g>
+  <text x="600" y="618" font-size="16" fill="#555" text-anchor="middle">From server/utils/decide.test.ts. "Never promotes" has its own test: a Drop with strong pull stays Drop.</text>
+</svg>

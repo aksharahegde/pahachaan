@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="66" font-size="28" font-weight="600" fill="#111">One page applied, the current ID saved</text>
+  <text x="60" y="100" font-size="18" fill="#555">history.list returns 100 records per page by default; nextPageToken is never read</text>
+
+  <line x1="80" y1="300" x2="1130" y2="300" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="1080" y="330" font-size="14" fill="#777">history ID</text>
+
+  <line x1="120" y1="250" x2="120" y2="350" stroke="#111" stroke-width="2"/>
+  <text x="120" y="380" font-size="15" fill="#111" text-anchor="middle">saved ID</text>
+
+  <rect x="150" y="250" width="270" height="100" rx="14" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <text x="285" y="292" font-size="19" font-weight="600" fill="#111" text-anchor="middle">page 1</text>
+  <text x="285" y="320" font-size="15" fill="#333" text-anchor="middle">applied</text>
+
+  <rect x="440" y="250" width="270" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5" stroke-dasharray="7 6"/>
+  <text x="575" y="292" font-size="19" font-weight="600" fill="#999" text-anchor="middle">page 2</text>
+  <text x="575" y="320" font-size="15" fill="#999" text-anchor="middle">never requested</text>
+
+  <rect x="730" y="250" width="270" height="100" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5" stroke-dasharray="7 6"/>
+  <text x="865" y="292" font-size="19" font-weight="600" fill="#999" text-anchor="middle">page 3</text>
+  <text x="865" y="320" font-size="15" fill="#999" text-anchor="middle">never requested</text>
+
+  <line x1="1030" y1="230" x2="1030" y2="350" stroke="#f19a2b" stroke-width="3"/>
+  <text x="1030" y="215" font-size="15" fill="#111" text-anchor="middle">response historyId</text>
+  <text x="1030" y="380" font-size="14" fill="#555" text-anchor="middle">mailbox's current record</text>
+
+  <rect x="150" y="450" width="980" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="180" y="492" font-size="18" font-weight="600" fill="#111">Next sync starts at the orange line.</text>
+  <text x="180" y="526" font-size="16" fill="#333">Pages 2 and 3 are skipped for good. No error, no 404, nothing in the logs.</text>
+</svg>

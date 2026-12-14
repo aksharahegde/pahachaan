@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Fresh subagent vs fork</text>
+<rect x="60" y="100" width="500" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="310.0" y="135.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Fresh subagent</text>
+<rect x="640" y="100" width="500" height="70" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="890.0" y="135.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Fork</text>
+<rect x="60" y="200" width="1080" height="60" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600" y="236" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#999" text-anchor="middle" xml:space="preserve">starts with</text>
+<text x="310" y="237" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="middle" xml:space="preserve">task message, CLAUDE.md, git snapshot</text>
+<text x="890" y="237" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="middle" xml:space="preserve">the whole conversation so far</text>
+<rect x="60" y="272" width="1080" height="60" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600" y="308" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#999" text-anchor="middle" xml:space="preserve">system prompt, tools</text>
+<text x="310" y="309" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="middle" xml:space="preserve">from its definition</text>
+<text x="890" y="309" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="middle" xml:space="preserve">same as the parent</text>
+<rect x="60" y="344" width="1080" height="60" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600" y="380" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#999" text-anchor="middle" xml:space="preserve">prompt cache</text>
+<text x="310" y="381" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="middle" xml:space="preserve">separate</text>
+<text x="890" y="381" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="middle" xml:space="preserve">shared with the parent</text>
+<rect x="60" y="416" width="1080" height="60" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600" y="452" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#999" text-anchor="middle" xml:space="preserve">model</text>
+<text x="310" y="453" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="middle" xml:space="preserve">subagent model order</text>
+<text x="890" y="453" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="middle" xml:space="preserve">the parent's model</text>
+<rect x="60" y="488" width="1080" height="60" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600" y="524" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#999" text-anchor="middle" xml:space="preserve">returns</text>
+<text x="310" y="525" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="middle" xml:space="preserve">final result only</text>
+<text x="890" y="525" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="middle" xml:space="preserve">final result only</text>
+<text x="60" y="595" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#555" text-anchor="start" xml:space="preserve">Per the docs, the shared cache makes a fork cheaper when the side task needs the same context.</text>
+</svg>

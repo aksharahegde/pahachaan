@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">A maintenance loop for installed skills</text>
+<rect x="130" y="150" width="400" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="330.0" y="194.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">/skill-doctor</text>
+<text x="330.0" y="218.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">cost and usage per skill</text>
+<rect x="670" y="150" width="400" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="870.0" y="194.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">turn off unused</text>
+<text x="870.0" y="218.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">most expensive first</text>
+<rect x="670" y="400" width="400" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="870.0" y="444.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">claude plugin eval</text>
+<text x="870.0" y="468.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">on the skills you keep</text>
+<rect x="130" y="400" width="400" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="330.0" y="444.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">gate in CI</text>
+<text x="330.0" y="468.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">threshold + cost ceiling</text>
+<line x1="530" y1="205" x2="666" y2="205" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="870" y1="260" x2="870" y2="396" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="666" y1="455" x2="534" y2="455" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="330" y1="396" x2="330" y2="264" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="600" y="585" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="middle" xml:space="preserve">Repeat when you add skills: the listing budget is 1% of the context window,</text>
+<text x="600" y="610" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="middle" xml:space="preserve">and descriptions of the least-used skills are dropped first when it overflows.</text>
+</svg>

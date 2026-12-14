@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="66" font-size="28" font-weight="700" fill="#111">What a 2026 bump actually reaches</text>
+  <text x="60" y="100" font-size="18" fill="#666">Searched in the committed bundle.min.js and the yarn.lock tree</text>
+  <rect x="60" y="140" width="520" height="420" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+  <text x="84" y="184" font-size="20" font-weight="700" fill="#111">Ships to admin users</text>
+  <text x="84" y="212" font-size="15" fill="#777">in bundle.min.js, CSS, or the Python package</text>
+  <g font-size="18" fill="#222">
+    <text x="84" y="262">jQuery 3.7.1, jQuery UI 1.14.2</text>
+    <text x="84" y="300">select2 4.1.0</text>
+    <text x="84" y="338">js-cookie</text>
+    <text x="84" y="376">DOMPurify (5 bumps this year)</text>
+    <text x="84" y="414">Django (7 patch bumps, now 5.2.18)</text>
+  </g>
+  <rect x="620" y="140" width="520" height="420" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="644" y="184" font-size="20" font-weight="700" fill="#111">Build machine and CI only</text>
+  <text x="644" y="212" font-size="15" fill="#777">installed with dev dependencies, not in the bundle</text>
+  <g font-size="18" fill="#222">
+    <text x="644" y="262">elliptic (aliased to @mapped/elliptic)</text>
+    <text x="644" y="300">qs</text>
+    <text x="644" y="338">glob, brace-expansion</text>
+    <text x="644" y="376">decode-uri-component (orphaned pin)</text>
+    <text x="644" y="414">postcss, shell-quote, browserslist</text>
+  </g>
+  <text x="644" y="500" font-size="15" fill="#777">Still worth patching: it runs on my machine and in CI.</text>
+  <text x="644" y="524" font-size="15" fill="#777">But it doesn't protect anyone using the admin.</text>
+</svg>

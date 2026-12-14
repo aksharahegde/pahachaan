@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Permission modes, from most to least cautious</text>
+<line x1="80" y1="250" x2="1120" y2="250" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="80" y="225" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">more prompts</text>
+<text x="1120" y="225" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="end" xml:space="preserve">fewer checks</text>
+<rect x="70" y="290" width="195" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="167.5" y="328.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">plan</text>
+<text x="167.5" y="352.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">proposes first</text>
+<text x="167.5" y="372.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">edits blocked</text>
+<circle cx="167" cy="250" r="7" fill="#fff" stroke="#999" stroke-width="2"/>
+<rect x="285" y="290" width="195" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="382.5" y="328.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">manual</text>
+<text x="382.5" y="352.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">asks before edits,</text>
+<text x="382.5" y="372.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">commands, network</text>
+<circle cx="382" cy="250" r="7" fill="#fff" stroke="#999" stroke-width="2"/>
+<rect x="500" y="290" width="195" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="597.5" y="328.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">acceptEdits</text>
+<text x="597.5" y="352.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">auto-approves edits</text>
+<text x="597.5" y="372.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">in working dir</text>
+<circle cx="597" cy="250" r="7" fill="#fff" stroke="#999" stroke-width="2"/>
+<rect x="715" y="290" width="195" height="120" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="812.5" y="328.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">auto</text>
+<text x="812.5" y="352.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">classifier reviews</text>
+<text x="812.5" y="372.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">risky actions</text>
+<circle cx="812" cy="250" r="7" fill="#f19a2b" stroke="#999" stroke-width="2"/>
+<rect x="930" y="290" width="195" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1027.5" y="328.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">bypass</text>
+<text x="1027.5" y="352.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">skips most checks</text>
+<text x="1027.5" y="372.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">containers only</text>
+<circle cx="1027" cy="250" r="7" fill="#fff" stroke="#999" stroke-width="2"/>
+<rect x="70" y="470" width="400" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="270.0" y="504.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">dontAsk</text>
+<text x="270.0" y="528.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">denies anything that would prompt</text>
+<text x="500" y="510" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">Sits apart: only pre-approved tools run.</text>
+<text x="500" y="535" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#888" text-anchor="start" xml:space="preserve">(bypass = bypassPermissions, manual = default)</text>
+<text x="60" y="610" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#999" text-anchor="start" xml:space="preserve">Source: Claude Code permission modes docs</text>
+</svg>

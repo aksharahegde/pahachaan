@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Asking the user mid-call: 2025-11-25 vs 2026-07-28</text>
+<text x="60" y="100" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">BEFORE: server-initiated request on a held-open stream</text>
+<rect x="60" y="120" width="220" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="170.0" y="144.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Client</text>
+<text x="170.0" y="168.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">sends tools/call</text>
+<rect x="470" y="120" width="260" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600.0" y="144.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Server instance A</text>
+<text x="600.0" y="168.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">holds the call open</text>
+<line x1="280" y1="145" x2="470" y2="145" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="375" y="135" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">1. tools/call (stream opens)</text>
+<line x1="470" y1="170" x2="280" y2="170" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="375" y="190" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">2. elicitation/create on stream</text>
+<rect x="880" y="120" width="260" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1010.0" y="144.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Server instance B</text>
+<text x="1010.0" y="168.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">never saw the call</text>
+<text x="60" y="230" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">3. The client asks the user, then POSTs the answer as a separate HTTP request. It has to reach instance A,</text>
+<text x="60" y="252" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">   which is still waiting. Round-robin can send it to B. So: sticky routing or shared storage.</text>
+<line x1="60" y1="290" x2="1140" y2="290" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="60" y="330" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">AFTER: MRTR. Return, don't wait</text>
+<rect x="60" y="360" width="220" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="170.0" y="393.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Client</text>
+<text x="170.0" y="417.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">id 1: call</text>
+<text x="170.0" y="437.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">id 2: retry with answers</text>
+<rect x="560" y="345" width="260" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="690.0" y="362.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Server instance A</text>
+<text x="690.0" y="386.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">returns input_required</text>
+<rect x="560" y="425" width="260" height="56" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="690.0" y="442.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Server instance B</text>
+<text x="690.0" y="466.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">finishes the call</text>
+<line x1="280" y1="368" x2="560" y2="368" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="420" y="360" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">tools/call (id 1)</text>
+<line x1="560" y1="385" x2="280" y2="385" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="420" y="404" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#f19a2b" text-anchor="start" xml:space="preserve">input_required + requestState</text>
+<line x1="280" y1="448" x2="560" y2="448" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="420" y="440" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">tools/call (id 2) + inputResponses + requestState</text>
+<text x="60" y="520" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">Request 1 ends when the server returns input_required. Nothing is held open.</text>
+<text x="60" y="546" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">The retry carries everything needed: the original arguments, the answers, and the echoed requestState.</text>
+<text x="60" y="572" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">Whichever instance gets it can finish the call.</text>
+<rect x="60" y="596" width="12" height="12" fill="#f19a2b"/>
+<text x="82" y="607" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">requestState: opaque to the client, verified by the server</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<defs>
+<radialGradient id="g" cx="0.62" cy="0.45" r="0.42"><stop offset="0.02" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="gv" gradientUnits="userSpaceOnUse" cx="785" cy="312" r="105"><stop offset="0.02" stop-color="#111"/><stop offset="1" stop-color="#111" stop-opacity="0"/></radialGradient>
+<mask id="m" maskContentUnits="userSpaceOnUse"><rect x="880" y="200" width="250" height="250" fill="url(#gr)"/></mask>
+<radialGradient id="gr" gradientUnits="userSpaceOnUse" cx="1035" cy="312" r="105"><stop offset="0.02" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect x="680" y="200" width="170" height="250" rx="14"/></clipPath>
+</defs>
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<g font-family="Inter, system-ui, sans-serif" fill="#111">
+<text x="60" y="66" font-size="26" font-weight="600">One GlowElement, three layers</text>
+<text x="60" y="98" font-size="18" fill="#666">Both copies share grid cell 1/1/1/1. The mask is drawn by CSS, not JavaScript.</text>
+
+<!-- base -->
+<rect x="60" y="200" width="250" height="250" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<rect x="88" y="236" width="120" height="14" rx="7" fill="#d9d9d9"/>
+<rect x="88" y="270" width="194" height="10" rx="5" fill="#e8e8e8"/>
+<rect x="88" y="292" width="170" height="10" rx="5" fill="#e8e8e8"/>
+<rect x="88" y="314" width="184" height="10" rx="5" fill="#e8e8e8"/>
+<rect x="88" y="390" width="90" height="30" rx="15" fill="#efefef"/>
+<text x="60" y="490" font-size="18" font-weight="600">1. base copy</text>
+<text x="60" y="516" font-size="15" fill="#666">real content, receives clicks</text>
+
+<text x="333" y="335" font-size="34" fill="#999">+</text>
+
+<!-- glow copy -->
+<rect x="370" y="200" width="250" height="250" rx="14" fill="#fdf0de" stroke="#f19a2b" stroke-width="2"/>
+<rect x="398" y="236" width="120" height="14" rx="7" fill="#f19a2b"/>
+<rect x="398" y="270" width="194" height="10" rx="5" fill="#f6c27e"/>
+<rect x="398" y="292" width="170" height="10" rx="5" fill="#f6c27e"/>
+<rect x="398" y="314" width="184" height="10" rx="5" fill="#f6c27e"/>
+<rect x="398" y="390" width="90" height="30" rx="15" fill="#f6c27e"/>
+<text x="370" y="490" font-size="18" font-weight="600">2. glow copy [glow]</text>
+<text x="370" y="516" font-size="15" fill="#666">styled by glow: utilities,</text>
+<text x="370" y="538" font-size="15" fill="#666">pointer-events: none</text>
+
+<text x="643" y="335" font-size="34" fill="#999">×</text>
+
+<!-- mask -->
+<rect x="680" y="200" width="170" height="250" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<rect x="680" y="200" width="170" height="250" fill="url(#gv)" clip-path="url(#c)"/>
+<circle cx="785" cy="312" r="5" fill="#f19a2b"/>
+<text x="680" y="490" font-size="18" font-weight="600">3. mask</text>
+<text x="680" y="516" font-size="15" fill="#666">radial-gradient at</text>
+<text x="680" y="538" font-size="15" fill="#666">--glow-x, --glow-y</text>
+
+<text x="853" y="335" font-size="34" fill="#999" dx="6">=</text>
+
+<!-- result -->
+<g>
+<rect x="880" y="200" width="250" height="250" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<rect x="908" y="236" width="120" height="14" rx="7" fill="#d9d9d9"/>
+<rect x="908" y="270" width="194" height="10" rx="5" fill="#e8e8e8"/>
+<rect x="908" y="292" width="170" height="10" rx="5" fill="#e8e8e8"/>
+<rect x="908" y="314" width="184" height="10" rx="5" fill="#e8e8e8"/>
+<rect x="908" y="390" width="90" height="30" rx="15" fill="#efefef"/>
+<g mask="url(#m)">
+<rect x="880" y="200" width="250" height="250" rx="14" fill="#fdf0de" stroke="#f19a2b" stroke-width="2"/>
+<rect x="908" y="236" width="120" height="14" rx="7" fill="#f19a2b"/>
+<rect x="908" y="270" width="194" height="10" rx="5" fill="#f6c27e"/>
+<rect x="908" y="292" width="170" height="10" rx="5" fill="#f6c27e"/>
+<rect x="908" y="314" width="184" height="10" rx="5" fill="#f6c27e"/>
+<rect x="908" y="390" width="90" height="30" rx="15" fill="#f6c27e"/>
+</g>
+<path d="M1035,312 l0,22 l6,-6 l8,12 l4,-3 l-8,-11 l9,0 z" fill="#111" stroke="#fff" stroke-width="1.5"/>
+</g>
+<text x="880" y="490" font-size="18" font-weight="600">what you see</text>
+<text x="880" y="516" font-size="15" fill="#666">glow copy only near the cursor</text>
+</g>
+</svg>

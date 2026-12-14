@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<text x="60" y="66" font-size="24" font-weight="600" fill="#111">One cached request on Opus 5.5 (worked example)</text>
+<text x="60" y="96" font-size="16" fill="#666">70K cached prefix, 10K fresh input, 2K output. Steady-state cost $0.094.</text>
+<text x="60" y="170" font-size="19" fill="#111">Tokens</text>
+<rect x="200" y="140" width="800" height="50" rx="10" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<rect x="200" y="140" width="683" height="50" rx="10" fill="#e5e5e5"/>
+<rect x="883" y="140" width="98" height="50" fill="#fbd8a6"/>
+<rect x="981" y="140" width="19" height="50" fill="#f19a2b"/>
+<text x="540" y="172" font-size="16" fill="#111" text-anchor="middle">cached prefix 85%</text>
+<text x="200" y="216" font-size="14" fill="#666">70K</text><text x="883" y="216" font-size="14" fill="#666">10K</text><text x="1010" y="216" font-size="14" fill="#666">2K</text>
+<text x="60" y="320" font-size="19" fill="#111">Cost</text>
+<rect x="200" y="290" width="800" height="50" rx="10" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<rect x="200" y="290" width="119" height="50" fill="#e5e5e5"/>
+<rect x="319" y="290" width="340" height="50" fill="#fbd8a6"/>
+<rect x="659" y="290" width="341" height="50" fill="#f19a2b"/>
+<text x="259" y="322" font-size="15" fill="#111" text-anchor="middle">15%</text>
+<text x="489" y="322" font-size="16" fill="#111" text-anchor="middle">fresh input 43%</text>
+<text x="829" y="322" font-size="16" fill="#111" text-anchor="middle">output 43%</text>
+<text x="200" y="366" font-size="14" fill="#666">$0.014</text><text x="319" y="366" font-size="14" fill="#666">$0.040</text><text x="659" y="366" font-size="14" fill="#666">$0.040</text>
+<g font-size="16" fill="#333">
+<rect x="200" y="430" width="22" height="22" rx="4" fill="#e5e5e5"/><text x="234" y="447">cache hits at $0.20/MTok</text>
+<rect x="500" y="430" width="22" height="22" rx="4" fill="#fbd8a6"/><text x="534" y="447">fresh input at $4/MTok</text>
+<rect x="780" y="430" width="22" height="22" rx="4" fill="#f19a2b"/><text x="814" y="447">output at $20/MTok</text>
+</g>
+<rect x="200" y="500" width="800" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600" y="535" font-size="18" fill="#111" text-anchor="middle">Once the prefix is cached, the bill is new input and output.</text>
+<text x="600" y="562" font-size="14" fill="#666" text-anchor="middle">Output includes thinking tokens, billed even when the thinking text isn't returned.</text>
+</svg>

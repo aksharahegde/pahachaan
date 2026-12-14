@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="600" y="48" text-anchor="middle" font-size="26" font-weight="600" fill="#111">Every stage reads and writes one file</text>
+  <!-- center spec -->
+  <rect x="455" y="170" width="290" height="330" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <text x="600" y="205" text-anchor="middle" font-size="18" font-weight="600" font-family="ui-monospace, Menlo, monospace" fill="#111">&lt;key&gt;-spec.md</text>
+  <g font-size="15" fill="#555" font-family="ui-monospace, Menlo, monospace">
+    <text x="480" y="240">Risk tier · Base · Branch</text>
+    <text x="480" y="264" fill="#111">Status: approved</text>
+    <text x="480" y="294">## Problem</text>
+    <text x="480" y="318">## Acceptance criteria</text>
+    <text x="480" y="342">## Out of scope</text>
+    <text x="480" y="366">## Approach · ## Tasks</text>
+    <text x="480" y="390">## Test plan</text>
+    <text x="480" y="414">## Risks (Rework n: ...)</text>
+    <text x="480" y="438" fill="#111">## Verification log</text>
+    <text x="480" y="462" fill="#111">Review: ..., no blocking</text>
+  </g>
+  <g font-size="15">
+    <!-- left stages -->
+    <rect x="40" y="110" width="330" height="95" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="60" y="142" font-size="18" font-weight="600" fill="#111">spec</text>
+    <text x="60" y="168" fill="#555">writes every section</text>
+    <text x="60" y="190" fill="#555">sets Status after human approval</text>
+    <rect x="40" y="250" width="330" height="95" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="60" y="282" font-size="18" font-weight="600" fill="#111">build</text>
+    <text x="60" y="308" fill="#555">reads Status, Base, Approach, Tasks</text>
+    <text x="60" y="330" fill="#555">refuses an unapproved spec</text>
+    <rect x="40" y="390" width="330" height="95" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="60" y="422" font-size="18" font-weight="600" fill="#111">verify</text>
+    <text x="60" y="448" fill="#555">runs the Test plan</text>
+    <text x="60" y="470" fill="#555">appends commands, exit codes, Result</text>
+    <!-- right stages -->
+    <rect x="830" y="110" width="330" height="95" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="850" y="142" font-size="18" font-weight="600" fill="#111">review</text>
+    <text x="850" y="168" fill="#555">reviewer gets only the spec path</text>
+    <text x="850" y="190" fill="#555">appends Review line, Rework entries</text>
+    <rect x="830" y="250" width="330" height="95" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="850" y="282" font-size="18" font-weight="600" fill="#111">ship</text>
+    <text x="850" y="308" fill="#555">PR body built from the file:</text>
+    <text x="850" y="330" fill="#555">criteria, verification table, tier</text>
+    <rect x="830" y="390" width="330" height="95" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="850" y="422" font-size="18" font-weight="600" fill="#111">SessionEnd hook</text>
+    <text x="850" y="448" fill="#555">parses tier, Status, Rework count,</text>
+    <text x="850" y="470" fill="#555">Review, Result into runs.jsonl</text>
+  </g>
+  <g stroke="#999" stroke-width="1.6" fill="none">
+    <path d="M370 157 L455 210"/>
+    <path d="M370 297 L455 297"/>
+    <path d="M370 437 L455 437"/>
+    <path d="M745 210 L830 157"/>
+    <path d="M745 297 L830 297"/>
+    <path d="M745 437 L830 437"/>
+  </g>
+  <rect x="455" y="535" width="290" height="50" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="600" y="566" text-anchor="middle" font-size="16" fill="#111">/clear  ·  conversation gone</text>
+  <text x="600" y="618" text-anchor="middle" font-size="15" fill="#999">Each stage reads its inputs from the file and writes its results back. Nothing lives only in the chat.</text>
+</svg>

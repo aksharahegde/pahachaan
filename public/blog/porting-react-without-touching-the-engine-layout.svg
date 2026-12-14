@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="64" font-size="26" font-weight="700" fill="#111">robot-heads 0.3.0 (React)</text>
+  <text x="700" y="64" font-size="26" font-weight="700" fill="#111">robot-heads-vue (Vue 3)</text>
+  <!-- left -->
+  <rect x="60" y="96" width="440" height="88" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <text x="84" y="134" font-size="22" font-weight="600" fill="#111">RobotHead.tsx</text>
+  <text x="84" y="164" font-size="18" fill="#555">forwardRef, hooks, JSX · 178 lines</text>
+  <rect x="60" y="208" width="440" height="300" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="84" y="246" font-size="22" font-weight="600" fill="#111">src/tv/ · framework-free</text>
+  <text x="84" y="284" font-size="18" fill="#333">geometry.ts   341</text>
+  <text x="84" y="314" font-size="18" fill="#333">light.ts        96</text>
+  <text x="84" y="344" font-size="18" fill="#333">faces.ts       213</text>
+  <text x="84" y="374" font-size="18" fill="#333">sim.ts         364</text>
+  <text x="84" y="404" font-size="18" fill="#333">render.ts      799</text>
+  <text x="84" y="444" font-size="18" font-weight="600" fill="#111">1,813 lines</text>
+  <text x="84" y="482" font-size="17" fill="#555">mesh · lighting · faces · motion · draw</text>
+  <rect x="60" y="532" width="440" height="72" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="84" y="576" font-size="20" fill="#111">ticker.ts · color.ts</text>
+  <!-- right -->
+  <rect x="700" y="96" width="440" height="88" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <text x="724" y="134" font-size="22" font-weight="600" fill="#111">RobotHead.ts</text>
+  <text x="724" y="164" font-size="18" fill="#555">defineComponent + h() · 167 lines</text>
+  <rect x="700" y="208" width="440" height="300" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="724" y="246" font-size="22" font-weight="600" fill="#111">src/tv/ · identical</text>
+  <text x="724" y="284" font-size="18" fill="#333">same five files</text>
+  <text x="724" y="314" font-size="18" fill="#333">diff against upstream: no changes</text>
+  <text x="724" y="374" font-size="18" fill="#555">+ tests/ (vitest, new)</text>
+  <text x="724" y="404" font-size="18" fill="#555">+ playground/ (Vue + Vite, new)</text>
+  <rect x="700" y="532" width="440" height="72" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="724" y="576" font-size="20" fill="#111">ticker.ts · color.ts · identical</text>
+  <!-- arrows -->
+  <line x1="510" y1="140" x2="690" y2="140" stroke="#f19a2b" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#a)"/>
+  <text x="600" y="126" font-size="17" text-anchor="middle" fill="#b8650a" font-weight="600">rewritten</text>
+  <line x1="510" y1="358" x2="690" y2="358" stroke="#999" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="600" y="344" font-size="17" text-anchor="middle" fill="#555">copied</text>
+  <line x1="510" y1="568" x2="690" y2="568" stroke="#999" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="600" y="554" font-size="17" text-anchor="middle" fill="#555">copied</text>
+</svg>

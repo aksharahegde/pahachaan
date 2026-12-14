@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">This site on Workers: what exists, and where a new binding could attach</text>
+<rect x="450" y="110" width="300" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600.0" y="139.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Nuxt Worker</text>
+<text x="600.0" y="163.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">pahachaan</text>
+<rect x="80" y="280" width="280" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="220.0" y="309.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">D1: DB</text>
+<text x="220.0" y="333.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Nuxt Content dump</text>
+<rect x="80" y="420" width="280" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="220.0" y="449.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">ASSETS</text>
+<text x="220.0" y="473.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">images, client bundle</text>
+<line x1="450" y1="170" x2="362" y2="318" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="450" y1="180" x2="362" y2="450" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="840" y="250" width="300" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="990.0" y="273.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">KV Instant (candidate)</text>
+<text x="990.0" y="297.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">minimal-mode flag,</text>
+<text x="990.0" y="317.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">no redeploy to flip</text>
+<rect x="840" y="380" width="300" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="990.0" y="403.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Classic KV or Cache API</text>
+<text x="990.0" y="427.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">cache OpenStatus response</text>
+<text x="990.0" y="447.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">for ~60 s</text>
+<line x1="750" y1="170" x2="838" y2="290" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="750" y1="180" x2="838" y2="420" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="450" y="520" width="300" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600.0" y="549.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">K2 / Basin</text>
+<text x="600.0" y="573.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">nothing to attach to</text>
+<text x="600" y="630" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="middle" xml:space="preserve">Outside Cloudflare: Umami (analytics), Ably (visitor globe)</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="62" font-size="26" font-weight="600" fill="#111">What imports what</text>
+  <rect x="60" y="100" width="680" height="400" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="90" y="140" font-size="20" font-weight="600" fill="#111">Core: standard library only</text>
+  <text x="90" y="166" font-size="15" fill="#555" font-family="ui-monospace, Menlo, monospace">dependencies = []</text>
+  <g font-size="16" fill="#111" text-anchor="middle">
+    <rect x="90" y="195" width="190" height="56" rx="12" fill="#f6f5f3" stroke="#e5e5e5" stroke-width="1.5"/><text x="185" y="229">cli.py</text>
+    <rect x="305" y="195" width="190" height="56" rx="12" fill="#f6f5f3" stroke="#e5e5e5" stroke-width="1.5"/><text x="400" y="229">recorder.py</text>
+    <rect x="520" y="195" width="190" height="56" rx="12" fill="#f6f5f3" stroke="#e5e5e5" stroke-width="1.5"/><text x="615" y="229">parser.py</text>
+    <rect x="90" y="270" width="190" height="56" rx="12" fill="#f6f5f3" stroke="#e5e5e5" stroke-width="1.5"/><text x="185" y="304">store.py</text>
+    <rect x="305" y="270" width="190" height="56" rx="12" fill="#f6f5f3" stroke="#e5e5e5" stroke-width="1.5"/><text x="400" y="304">server.py</text>
+    <rect x="520" y="270" width="190" height="56" rx="12" fill="#f6f5f3" stroke="#e5e5e5" stroke-width="1.5"/><text x="615" y="304">mcp_tools.py</text>
+  </g>
+  <text x="90" y="372" font-size="15" fill="#333" font-family="ui-monospace, Menlo, monospace">argparse  tomllib  sqlite3  subprocess  selectors</text>
+  <text x="90" y="400" font-size="15" fill="#333" font-family="ui-monospace, Menlo, monospace">http.server  importlib.resources  secrets  hmac  fcntl</text>
+  <text x="90" y="450" font-size="15" fill="#555">mcp_tools.py holds all six tools as plain functions,</text>
+  <text x="90" y="474" font-size="15" fill="#555">testable without the extra.</text>
+  <rect x="820" y="100" width="320" height="230" rx="14" fill="#fdf1e0" stroke="#f19a2b" stroke-width="1.5"/>
+  <text x="980" y="140" font-size="20" font-weight="600" fill="#111" text-anchor="middle">mcp_server.py</text>
+  <text x="980" y="176" font-size="15" fill="#333" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">import mcp</text>
+  <text x="980" y="200" font-size="15" fill="#555" text-anchor="middle">inside main(), not at the top</text>
+  <text x="980" y="244" font-size="15" fill="#555" text-anchor="middle">missing extra: prints the</text>
+  <text x="980" y="268" font-size="15" fill="#555" text-anchor="middle">install command, exits 2</text>
+  <line x1="820" y1="298" x2="720" y2="298" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="770" y="288" font-size="14" fill="#555" text-anchor="middle">wraps</text>
+  <rect x="820" y="390" width="320" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="980" y="428" font-size="17" font-weight="600" fill="#111" text-anchor="middle">agent config</text>
+  <text x="980" y="460" font-size="13" fill="#333" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">uvx --from 'local-ci-act[mcp]'</text>
+  <text x="980" y="482" font-size="13" fill="#333" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">lci mcp</text>
+  <line x1="980" y1="390" x2="980" y2="338" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="60" y="560" font-size="16" fill="#111">pip / uv install local-ci-act: one wheel, nothing else.</text>
+  <text x="60" y="590" font-size="16" fill="#111">local-ci-act[mcp]: adds mcp&gt;=1.23.0,&lt;2 for the one file that needs it.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="60" font-size="30" font-weight="700" fill="#111">What happens when one message keeps failing</text>
+  <text x="60" y="94" font-size="18" fill="#555">Per-message ack/retry in queues/handler.ts, max_retries 3, shared dead-letter queue.</text>
+  <g font-size="17" fill="#111" text-anchor="middle">
+  <rect x="60" y="150" width="240" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="180" y="192" font-weight="700">batch of up to 10</text><text x="180" y="220" font-size="15" fill="#555">one email throws</text>
+  <rect x="380" y="150" width="300" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="530" y="186" font-weight="700">catch</text><text x="530" y="212" font-size="15" fill="#555">email marked "failed"</text><text x="530" y="236" font-size="15" fill="#555">message.retry(); others ack()</text>
+  <rect x="760" y="150" width="380" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="950" y="192" font-weight="700">redelivered</text><text x="950" y="220" font-size="15" fill="#555">up to 3 retries after the first attempt</text>
+  <rect x="760" y="340" width="380" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+  <text x="950" y="382" font-weight="700">brainmail-dead-letter</text><text x="950" y="410" font-size="15" fill="#555">no consumer configured</text>
+  <rect x="380" y="340" width="300" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="530" y="382" font-weight="700">deleted after 4 days</text><text x="530" y="410" font-size="15" fill="#555">Cloudflare default for an unread DLQ</text>
+  </g>
+  <line x1="300" y1="205" x2="372" y2="205" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="680" y1="205" x2="752" y2="205" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M950 150 C 950 110, 560 110, 540 142" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+  <text x="745" y="122" font-size="14" fill="#777" text-anchor="middle">fails again</text>
+  <line x1="950" y1="260" x2="950" y2="332" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="962" y="302" font-size="14" fill="#777">retries exhausted</text>
+  <line x1="760" y1="395" x2="688" y2="395" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="60" y="500" width="1080" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="90" y="538" font-size="18" fill="#111">Missing: a DLQ consumer, an alert, a replay path. The email row keeps its "failed" status and error,</text>
+  <text x="90" y="566" font-size="18" fill="#111">but nothing puts the message back into the pipeline.</text>
+</svg>

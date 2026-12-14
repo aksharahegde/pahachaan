@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
+  <text x="60" y="60" font-size="15" fill="#999" font-weight="600">AFTER THE HTTP FALLBACK COMMIT</text>
+  <rect x="60" y="80" width="240" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="180" y="120" font-size="18" font-weight="600" fill="#111" text-anchor="middle">configure()</text>
+  <text x="180" y="146" font-size="14" fill="#666" text-anchor="middle">at startup</text>
+  <rect x="360" y="80" width="260" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+  <text x="490" y="120" font-size="18" font-weight="600" fill="#111" text-anchor="middle">probe GET /status</text>
+  <text x="490" y="146" font-size="14" fill="#666" text-anchor="middle">200 within 8 s?</text>
+  <rect x="690" y="60" width="200" height="60" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="790" y="97" font-size="17" font-weight="600" fill="#111" text-anchor="middle">HTTP /run</text>
+  <rect x="690" y="135" width="200" height="60" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="790" y="172" font-size="17" font-weight="600" fill="#111" text-anchor="middle">WebSocket</text>
+  <line x1="302" y1="125" x2="356" y2="125" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="622" y1="110" x2="686" y2="92" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="622" y1="140" x2="686" y2="162" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="650" y="88" font-size="13" fill="#666">yes</text>
+  <text x="650" y="176" font-size="13" fill="#666">no</text>
+  <text x="930" y="97" font-size="15" fill="#333">works with stateful-</text>
+  <text x="930" y="119" font-size="15" fill="#333">browser-agent</text>
+  <line x1="60" y1="250" x2="1140" y2="250" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="60" y="296" font-size="15" fill="#f19a2b" font-weight="600">AFTER THE SECURITY COMMIT</text>
+  <rect x="60" y="320" width="240" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="180" y="358" font-size="18" font-weight="600" fill="#111" text-anchor="middle">ensureInitialized()</text>
+  <text x="180" y="384" font-size="14" fill="#666" text-anchor="middle">creates a session if none</text>
+  <rect x="360" y="320" width="260" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="490" y="358" font-size="18" font-weight="600" fill="#111" text-anchor="middle">configure()</text>
+  <text x="490" y="384" font-size="14" fill="#666" text-anchor="middle">active session? always yes</text>
+  <rect x="690" y="320" width="200" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="1.5"/>
+  <text x="790" y="358" font-size="17" font-weight="600" fill="#111" text-anchor="middle">WebSocket</text>
+  <text x="790" y="384" font-size="14" fill="#666" text-anchor="middle">404, back off, retry</text>
+  <line x1="302" y1="365" x2="356" y2="365" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="622" y1="365" x2="686" y2="365" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M790 412 V450 Q790 470 810 470 H870 Q890 470 890 450 V380" fill="none" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="930" y="358" font-size="15" fill="#333">1 s, 2 s, 4 s ... 30 s</text>
+  <rect x="360" y="480" width="260" height="70" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="490" y="511" font-size="16" fill="#999" text-anchor="middle">probe + HTTP /run</text>
+  <text x="490" y="534" font-size="14" fill="#999" text-anchor="middle">only if no session</text>
+  <line x1="490" y1="412" x2="490" y2="476" stroke="#999" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#a)"/>
+  <text x="60" y="610" font-size="15" fill="#666">From reading main.dart and agent_session_service.dart; not observed in a running app.</text>
+</svg>

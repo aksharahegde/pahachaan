@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Where a flagged request goes</text>
+<rect x="60" y="280" width="200" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="160.0" y="314.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Your request</text>
+<text x="160.0" y="338.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">to Opus 5.5</text>
+<rect x="330" y="280" width="200" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="430.0" y="314.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Safety classifier</text>
+<text x="430.0" y="338.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">cyber / bio / other</text>
+<line x1="260" y1="325" x2="330" y2="325" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="640" y="110" width="250" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="765.0" y="144.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Opus 5.5 answers</text>
+<text x="765.0" y="168.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">not flagged</text>
+<line x1="530" y1="305" x2="640" y2="160" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="585" y="215" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">not flagged</text>
+<rect x="640" y="280" width="250" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="765.0" y="314.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Re-run on Opus 4.8</text>
+<text x="765.0" y="338.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">cyber flag, fallback on</text>
+<line x1="530" y1="325" x2="640" y2="325" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="585" y="315" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">flagged</text>
+<rect x="640" y="450" width="250" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="765.0" y="473.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">stop_reason: refusal</text>
+<text x="765.0" y="497.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">fallback blocked or</text>
+<text x="765.0" y="517.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">no Opus target resolves</text>
+<line x1="530" y1="345" x2="640" y2="490" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="950" y="280" width="200" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1050.0" y="314.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Claude Code notice</text>
+<text x="1050.0" y="338.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">model changed this turn</text>
+<line x1="890" y1="325" x2="950" y2="325" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="950" y="450" width="200" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1050.0" y="484.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Ends here</text>
+<text x="1050.0" y="508.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">HTTP 200, no error</text>
+<line x1="890" y1="495" x2="950" y2="495" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="60" y="590" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">GPT-6 Astra has no reroute: in ChatGPT and Codex a paused task may ask you to review; in the API the task stops.</text>
+<text x="60" y="615" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#999" text-anchor="start" xml:space="preserve">Sources: Claude Code model-config docs, Opus 5.5 announcement, OpenAI GPT-6 Astra page.</text>
+</svg>

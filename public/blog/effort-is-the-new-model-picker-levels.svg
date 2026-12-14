@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="62" font-size="26" font-weight="600" fill="#111">Five effort levels on Opus 5.5, as documented</text>
+  <text x="60" y="94" font-size="16" fill="#555">More tokens, more checking, more autonomy as you move right</text>
+  <line x1="60" y1="130" x2="1130" y2="130" stroke="#999" stroke-width="2"/>
+  <path d="M1130,124 L1142,130 L1130,136 z" fill="#999"/>
+  <g font-size="15" fill="#333">
+    <rect x="60" y="160" width="200" height="400" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="84" y="200" font-size="24" font-weight="600" fill="#111" font-family="ui-monospace, Menlo, monospace">low</text>
+    <text x="84" y="240">Most efficient</text>
+    <text x="84" y="280">Subagents</text>
+    <text x="84" y="304">Quick exchanges</text>
+    <text x="84" y="328">you review each time</text>
+    <text x="84" y="352">A rename, a sketch</text>
+
+    <rect x="278" y="160" width="200" height="400" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+    <text x="302" y="200" font-size="24" font-weight="600" fill="#111" font-family="ui-monospace, Menlo, monospace">medium</text>
+    <rect x="302" y="218" width="120" height="26" rx="13" fill="#fdf1e0"/>
+    <text x="362" y="236" font-size="13" fill="#111" text-anchor="middle">Opus 5.5 default</text>
+    <text x="302" y="280">Scoped engineering</text>
+    <text x="302" y="304">work, like a new</text>
+    <text x="302" y="328">feature</text>
+    <text x="302" y="368">One level below</text>
+    <text x="302" y="392">Opus 5's default</text>
+
+    <rect x="496" y="160" width="200" height="400" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="520" y="200" font-size="24" font-weight="600" fill="#111" font-family="ui-monospace, Menlo, monospace">high</text>
+    <text x="520" y="240">Verification matters</text>
+    <text x="520" y="280">Edge cases likely</text>
+    <text x="520" y="304">Fixing a bug in an</text>
+    <text x="520" y="328">existing codebase</text>
+
+    <rect x="714" y="160" width="200" height="400" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="738" y="200" font-size="24" font-weight="600" fill="#111" font-family="ui-monospace, Menlo, monospace">xhigh</text>
+    <text x="738" y="240">Long-running agentic</text>
+    <text x="738" y="264">and coding work</text>
+    <text x="738" y="304">Over 30 minutes,</text>
+    <text x="738" y="328">millions of tokens</text>
+    <text x="738" y="368">ultrathink raises</text>
+    <text x="738" y="392">one turn to xhigh</text>
+
+    <rect x="932" y="160" width="200" height="400" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <text x="956" y="200" font-size="24" font-weight="600" fill="#111" font-family="ui-monospace, Menlo, monospace">max</text>
+    <text x="956" y="240">Hard problems you</text>
+    <text x="956" y="264">leave Claude to</text>
+    <text x="956" y="288">work through alone</text>
+    <text x="956" y="328">Prone to overthinking</text>
+    <text x="956" y="368">Session-only in</text>
+    <text x="956" y="392">Claude Code</text>
+  </g>
+  <text x="60" y="600" font-size="15" fill="#555">Effort is a behavioral signal, not a token budget. It is calibrated per model, so high on Opus 5 is not high on Opus 5.5.</text>
+</svg>

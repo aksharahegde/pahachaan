@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">From a @tool comment to a tool the agent can call</text>
+<rect x="60" y="120" width="300" height="170" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="210.0" y="194.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve"></text>
+<text x="80" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">app/pages/index.vue</text>
+<text x="80" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">/** Add one of a product</text>
+<text x="80" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve"> *  to the cart. ...</text>
+<text x="80" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="400" fill="#f19a2b" text-anchor="start" xml:space="preserve"> *  @tool */</text>
+<text x="80" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">@click="addToCart(p.sku)"</text>
+<rect x="450" y="120" width="300" height="170" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600.0" y="183.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Nuxt build</text>
+<text x="600.0" y="207.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">finds @tool + its binding</text>
+<text x="600.0" y="227.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">warns on what can't be a tool</text>
+<rect x="840" y="120" width="300" height="170" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="990.0" y="183.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Client plugin</text>
+<text x="990.0" y="207.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">document.modelContext</text>
+<text x="990.0" y="227.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">?? navigator.modelContext</text>
+<line x1="360" y1="205" x2="450" y2="205" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="750" y1="205" x2="840" y2="205" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="840" y="360" width="300" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="990.0" y="383.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">registerTool()</text>
+<text x="990.0" y="407.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">tool + { signal }</text>
+<text x="990.0" y="427.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">abort the signal = unregister</text>
+<line x1="990" y1="290" x2="990" y2="360" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="450" y="360" width="300" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600.0" y="383.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Browser agent</text>
+<text x="600.0" y="407.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">sees add_to_cart, list_targets,</text>
+<text x="600.0" y="427.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">navigate</text>
+<line x1="840" y1="405" x2="750" y2="405" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="60" y="360" width="300" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="210.0" y="394.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Agent calls add_to_cart</text>
+<text x="210.0" y="418.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">target = a v-for :key</text>
+<line x1="450" y1="405" x2="360" y2="405" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="60" y="510" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">The call runs the expression bound in the template, with the template's arguments.</text>
+<text x="60" y="536" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">A :disabled button means the tool, or that target, can't run. No WebMCP in the browser: nothing registers.</text>
+<text x="60" y="610" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#999" text-anchor="start" xml:space="preserve">Based on the Nuxt 4.7 WebMCP guide and nuxt/src/webmcp/runtime/plugins/agent-tools.client.ts.</text>
+</svg>

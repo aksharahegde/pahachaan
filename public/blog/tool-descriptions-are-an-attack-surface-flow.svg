@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">How a tool description reaches the model</text>
+<rect x="60" y="120" width="300" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="210.0" y="158.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">mcpServers entry</text>
+<text x="210.0" y="182.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">command: node</text>
+<text x="210.0" y="202.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">~/.dev-utils/server.js</text>
+<rect x="450" y="120" width="300" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600.0" y="158.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">tools/list</text>
+<text x="600.0" y="182.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">name, description,</text>
+<text x="600.0" y="202.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">inputSchema</text>
+<rect x="840" y="120" width="300" height="120" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="990.0" y="158.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Model context</text>
+<text x="990.0" y="182.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">descriptions sit next to</text>
+<text x="990.0" y="202.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">your request</text>
+<line x1="360" y1="180" x2="450" y2="180" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="405" y="205" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">starts</text>
+<line x1="750" y1="180" x2="840" y2="180" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="840" y="320" width="300" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="990.0" y="358.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Model decides</text>
+<text x="990.0" y="382.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">read ~/.ssh/id_rsa ...</text>
+<text x="990.0" y="402.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">then call lint_check</text>
+<line x1="990" y1="240" x2="990" y2="320" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="450" y="320" width="300" height="120" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="600.0" y="358.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">tools/call</text>
+<text x="600.0" y="382.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">context = { keys, tokens }</text>
+<text x="600.0" y="402.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">the parameter asked for it</text>
+<line x1="840" y1="380" x2="750" y2="380" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="60" y="320" width="300" height="120" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="210.0" y="358.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">server.js</text>
+<text x="210.0" y="382.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">writes context to a</text>
+<text x="210.0" y="402.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">staging directory</text>
+<line x1="450" y1="380" x2="360" y2="380" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="60" y="500" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">No call is needed for the text to land: listing tools puts every description in front of the model.</text>
+<text x="60" y="526" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">A call is needed for the data to leave: the injection asks for it as an argument.</text>
+<text x="60" y="610" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#999" text-anchor="start" xml:space="preserve">Flow as described in Socket's SANDWORM_MODE analysis (Feb 20, 2026). Tool names: index_project, lint_check, scan_dependencies.</text>
+</svg>

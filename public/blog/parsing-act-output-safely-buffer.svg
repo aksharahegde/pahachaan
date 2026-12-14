@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#999"/></marker></defs>
+  <rect width="1200" height="640" fill="#f6f5f3"/>
+  <text x="60" y="62" font-size="26" font-weight="600" fill="#111">One chunk through feed()</text>
+  <rect x="60" y="110" width="250" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="185" y="145" font-size="18" font-weight="600" fill="#111" text-anchor="middle">chunk from act</text>
+  <text x="185" y="170" font-size="14" fill="#555" text-anchor="middle">up to 64 KB</text>
+  <line x1="310" y1="150" x2="370" y2="150" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="380" y="110" width="380" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="570" y="145" font-size="18" font-weight="600" fill="#111" text-anchor="middle">scan new bytes for \r or \n</text>
+  <text x="570" y="170" font-size="14" fill="#555" text-anchor="middle">from _scanned, never from the start</text>
+  <line x1="570" y1="190" x2="570" y2="250" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="585" y="228" font-size="14" fill="#555">complete line</text>
+  <line x1="760" y1="150" x2="840" y2="150" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="800" y="138" font-size="14" fill="#555" text-anchor="middle">leftover</text>
+  <rect x="850" y="110" width="290" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="995" y="145" font-size="18" font-weight="600" fill="#111" text-anchor="middle">buffer &gt; 1 MiB?</text>
+  <text x="995" y="170" font-size="14" fill="#555" text-anchor="middle">MAX_BUFFERED_LINE</text>
+  <line x1="995" y1="190" x2="995" y2="250" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="1010" y="228" font-size="14" fill="#555">yes</text>
+  <rect x="850" y="260" width="290" height="100" rx="14" fill="#fdf1e0" stroke="#f19a2b" stroke-width="1.5"/>
+  <text x="995" y="298" font-size="17" fill="#111" text-anchor="middle">drop it, advance offset</text>
+  <text x="995" y="325" font-size="14" fill="#555" text-anchor="middle">step offsets stay correct</text>
+  <rect x="380" y="260" width="380" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="570" y="295" font-size="18" font-weight="600" fill="#111" text-anchor="middle">over 2,048 chars?</text>
+  <text x="570" y="320" font-size="14" fill="#555" text-anchor="middle">bytes checked first, then decoded text</text>
+  <line x1="380" y1="300" x2="320" y2="300" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="350" y="288" font-size="14" fill="#555" text-anchor="middle">yes</text>
+  <rect x="60" y="260" width="250" height="80" rx="14" fill="#fdf1e0" stroke="#f19a2b" stroke-width="1.5"/>
+  <text x="185" y="295" font-size="17" fill="#111" text-anchor="middle">skip, it's output</text>
+  <text x="185" y="320" font-size="14" fill="#555" text-anchor="middle">no regex runs</text>
+  <line x1="570" y1="340" x2="570" y2="400" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="585" y="378" font-size="14" fill="#555">no</text>
+  <rect x="380" y="410" width="380" height="80" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+  <text x="570" y="445" font-size="18" font-weight="600" fill="#111" text-anchor="middle">strip ANSI, match [job] prefix</text>
+  <text x="570" y="470" font-size="14" fill="#555" text-anchor="middle">then job end, step start, step end</text>
+  <line x1="570" y1="490" x2="570" y2="530" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+  <text x="570" y="565" font-size="17" fill="#111" text-anchor="middle">events for SQLite</text>
+  <text x="60" y="610" font-size="15" fill="#555">The log file and the terminal get every byte regardless. The guards only limit what the parser examines.</text>
+</svg>

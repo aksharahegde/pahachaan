@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">What plain tsc sees in this site's app/ folder</text>
+<rect x="60" y="150" width="236.25" height="80" rx="10" fill="#f19a2b"/>
+<rect x="300.25" y="150" width="839.75" height="80" rx="10" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="178.125" y="198" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700" fill="#111" text-anchor="middle" xml:space="preserve">14 .ts</text>
+<text x="718.125" y="198" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="400" fill="#666" text-anchor="middle" xml:space="preserve">50 .vue files: skipped by tsc 5.9 and tsc 7.0 alike</text>
+<rect x="60" y="280" width="1080" height="250" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="90" y="330" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="700" fill="#666" text-anchor="start" xml:space="preserve">Config</text>
+<text x="640" y="330" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="700" fill="#666" text-anchor="start" xml:space="preserve">TS 5.9.3</text>
+<text x="900" y="330" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="700" fill="#666" text-anchor="start" xml:space="preserve">TS 7.0.2</text>
+<line x1="60" y1="352" x2="1140" y2="352" stroke="#eee"/>
+<text x="90" y="386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">.nuxt/tsconfig.server.json</text>
+<text x="640" y="386" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">10 errors</text>
+<text x="900" y="386" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">same 10</text>
+<line x1="60" y1="408" x2="1140" y2="408" stroke="#eee"/>
+<text x="90" y="442" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">.nuxt/tsconfig.app.json</text>
+<text x="640" y="442" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">4 errors</text>
+<text x="900" y="442" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">same 4</text>
+<line x1="60" y1="464" x2="1140" y2="464" stroke="#eee"/>
+<text x="90" y="498" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">New tsconfig hard errors</text>
+<text x="640" y="498" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">n/a</text>
+<text x="900" y="498" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">none</text>
+<text x="60" y="580" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#444" text-anchor="start" xml:space="preserve">One of the app errors: a .ts composable importing a .vue component. Neither compiler can resolve it.</text>
+<text x="60" y="614" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="400" fill="#999" text-anchor="start" xml:space="preserve">tsc --noEmit -p &lt;config&gt;, run once against this site's generated Nuxt 4.6 configs.</text>
+</svg>

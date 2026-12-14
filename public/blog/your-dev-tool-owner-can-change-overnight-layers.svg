@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Where the lock-in sits</text>
+<rect x="220" y="100" width="760" height="82" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="600.0" y="130.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Hooks, permission rules, editor settings</text>
+<text x="600.0" y="154.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Rewrite per agent: own events, own matching syntax</text>
+<rect x="220" y="196" width="760" height="82" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600.0" y="226.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">MCP server registrations</text>
+<text x="600.0" y="250.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Servers port; each client's JSON file differs</text>
+<rect x="220" y="292" width="760" height="82" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600.0" y="322.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">SKILL.md folders</text>
+<text x="600.0" y="346.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Shared format; the directory each agent scans differs</text>
+<rect x="220" y="388" width="760" height="82" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600.0" y="418.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">AGENTS.md instructions</text>
+<text x="600.0" y="442.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Plain text; vendor files can import it</text>
+<rect x="220" y="484" width="760" height="82" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="600.0" y="514.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">package.json / pyproject.toml</text>
+<text x="600.0" y="538.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Shared manifests; regenerate the lockfile</text>
+<text x="150" y="130" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="end" xml:space="preserve">vendor-</text>
+<text x="150" y="150" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="end" xml:space="preserve">specific</text>
+<text x="150" y="560" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#777" text-anchor="end" xml:space="preserve">portable</text>
+<line x1="170" y1="560" x2="170" y2="140" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+</svg>

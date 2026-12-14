@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Where parameter rules sit in the check order</text>
+<rect x="60" y="200" width="220" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="170.0" y="244.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Tool call</text>
+<text x="170.0" y="268.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Agent, Bash, Skill ...</text>
+<rect x="340" y="200" width="220" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="450.0" y="244.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">deny</text>
+<text x="450.0" y="268.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">param rules OK</text>
+<rect x="620" y="200" width="220" height="110" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="730.0" y="244.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">ask</text>
+<text x="730.0" y="268.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">param rules OK</text>
+<rect x="900" y="200" width="240" height="110" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="1020.0" y="244.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">allow</text>
+<text x="1020.0" y="268.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">own specifier only</text>
+<line x1="280" y1="255" x2="336" y2="255" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="560" y1="255" x2="616" y2="255" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="840" y1="255" x2="896" y2="255" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<line x1="450" y1="310" x2="450" y2="400" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="430" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="middle" xml:space="preserve">blocked</text>
+<line x1="730" y1="310" x2="730" y2="400" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="730" y="430" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="middle" xml:space="preserve">prompt</text>
+<line x1="1020" y1="310" x2="1020" y2="400" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="1020" y="430" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#111" text-anchor="middle" xml:space="preserve">runs without prompt</text>
+<text x="1020" y="455" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#666" text-anchor="middle" xml:space="preserve">(no match: mode default)</text>
+<text x="60" y="530" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">First match wins. Specificity does not change the order, so a broad deny beats a narrow allow.</text>
+<text x="60" y="565" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#333" text-anchor="start" xml:space="preserve">Primary content fields (command, file_path, path, url) cannot be matched as parameters.</text>
+</svg>

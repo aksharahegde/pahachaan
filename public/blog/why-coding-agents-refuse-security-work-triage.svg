@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Refusal or bug? Check in this order</text>
+<rect x="60" y="120" width="240" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="180.0" y="165.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">HTTP status?</text>
+<rect x="60" y="300" width="240" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="180.0" y="334.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">4xx / 5xx</text>
+<text x="180.0" y="358.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">ordinary error: retry, fix input</text>
+<line x1="180" y1="210" x2="180" y2="300" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="190" y="260" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="start">4xx / 5xx</text>
+<rect x="400" y="120" width="240" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="520.0" y="165.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">stop_reason?</text>
+<line x1="300" y1="165" x2="400" y2="165" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="350" y="155" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">200</text>
+<rect x="400" y="300" width="240" height="90" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="520.0" y="323.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">refusal</text>
+<text x="520.0" y="347.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">classifier declined</text>
+<text x="520.0" y="367.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">read stop_details</text>
+<line x1="520" y1="210" x2="520" y2="300" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="530" y="260" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="start">refusal</text>
+<rect x="740" y="120" width="240" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="860.0" y="154.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Model changed?</text>
+<text x="860.0" y="178.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">notice / modelUsage</text>
+<line x1="640" y1="165" x2="740" y2="165" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="690" y="155" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="middle">other</text>
+<rect x="740" y="300" width="240" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="860.0" y="334.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Fallback ran</text>
+<text x="860.0" y="358.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">answered by e.g. Opus 4.8</text>
+<line x1="860" y1="210" x2="860" y2="300" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="870" y="260" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#777" text-anchor="start">yes</text>
+<rect x="740" y="460" width="240" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="860.0" y="494.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Probably a real bug</text>
+<text x="860.0" y="518.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">now file it</text>
+<path d="M980 165 L1060 165 L1060 505 L990 505" fill="none" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="1070" y="340" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="400" fill="#777" text-anchor="start" xml:space="preserve">no</text>
+<text x="60" y="470" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#111" text-anchor="start" xml:space="preserve">Also worth checking:</text>
+<text x="60" y="500" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">• first request carries CLAUDE.md + git status</text>
+<text x="60" y="525" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">• availableModels may block the fallback</text>
+<text x="60" y="550" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">• flagged subagent: "Agent terminated early"</text>
+<text x="60" y="575" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">• batch refusals come back as succeeded</text>
+</svg>

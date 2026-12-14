@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Six swaps that cover most date helpers</text>
+<text x="60" y="115" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#999" text-anchor="start" xml:space="preserve">Before (Date)</text>
+<text x="450" y="115" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#999" text-anchor="start" xml:space="preserve">After (Temporal)</text>
+<text x="930" y="115" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#999" text-anchor="start" xml:space="preserve">Note</text>
+<rect x="50" y="135" width="1100" height="62" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="70" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">new Date("2026-03-15")</text>
+<line x1="375" y1="166" x2="430" y2="166" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">Temporal.PlainDate.from("2026-03-15")</text>
+<text x="930" y="172" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">no shift to the previous day</text>
+<rect x="50" y="210" width="1100" height="62" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="70" y="247" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">d.setMonth(d.getMonth() + 1)</text>
+<line x1="375" y1="241" x2="430" y2="241" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="247" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">date.add({ months: 1 })</text>
+<text x="930" y="247" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">clamps Jan 31 to Feb 28</text>
+<rect x="50" y="285" width="1100" height="62" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="70" y="322" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">(b - a) / 86_400_000</text>
+<line x1="375" y1="316" x2="430" y2="316" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="322" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">a.until(b).days</text>
+<text x="930" y="322" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">returns a Duration</text>
+<rect x="50" y="360" width="1100" height="62" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="70" y="397" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">a &lt; b</text>
+<line x1="375" y1="391" x2="430" y2="391" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="397" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">Temporal.PlainDate.compare(a, b) &lt; 0</text>
+<text x="930" y="397" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">operators throw TypeError</text>
+<rect x="50" y="435" width="1100" height="62" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="70" y="472" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">d.toLocaleDateString(...)</text>
+<line x1="375" y1="466" x2="430" y2="466" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="472" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">date.toLocaleString(...)</text>
+<text x="930" y="472" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">same Intl options</text>
+<rect x="50" y="510" width="1100" height="62" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="70" y="547" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">Date at a boundary</text>
+<line x1="375" y1="541" x2="430" y2="541" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="547" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="400" fill="#111" text-anchor="start" xml:space="preserve">d.toTemporalInstant() / epochMilliseconds</text>
+<text x="930" y="547" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">convert once, at the edge</text>
+</svg>

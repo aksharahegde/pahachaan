@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f6f5f3"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#999"/></marker></defs>
+<text x="60" y="60" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#111">Trying Vapor in steps you can undo</text>
+<rect x="60" y="180" width="250" height="150" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="185.0" y="233.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">1. Fresh project</text>
+<text x="185.0" y="257.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Vue RC + vue.vapor</text>
+<text x="185.0" y="277.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">nuxt-vapor-demo as reference</text>
+<line x1="310" y1="255" x2="345" y2="255" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="345" y="180" width="250" height="150" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="470.0" y="233.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">2. Port one page</text>
+<text x="470.0" y="257.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">add the vapor attribute</text>
+<text x="470.0" y="277.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">own components, little 3rd-party UI</text>
+<line x1="595" y1="255" x2="630" y2="255" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="630" y="180" width="250" height="150" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="755.0" y="233.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">3. Measure both ways</text>
+<text x="755.0" y="257.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">chunk size in nuxt build</text>
+<text x="755.0" y="277.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">Performance panel, same interaction</text>
+<line x1="880" y1="255" x2="915" y2="255" stroke="#999" stroke-width="2" marker-end="url(#a)"/>
+<rect x="915" y="180" width="250" height="150" rx="14" fill="#fff" stroke="#f19a2b" stroke-width="2"/>
+<text x="1040.0" y="233.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">4. Branch of real app</text>
+<text x="1040.0" y="257.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">preview URL, not production</text>
+<text x="1040.0" y="277.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">click every page: RC is under all</text>
+<rect x="60" y="410" width="1100" height="90" rx="14" fill="#fff" stroke="#e5e5e5" stroke-width="1.5"/>
+<text x="610.0" y="444.0" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#111" text-anchor="middle" dominant-baseline="middle" xml:space="preserve">Rollback at any step</text>
+<text x="610.0" y="468.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#666" text-anchor="middle" dominant-baseline="middle">remove the vapor attribute, remove vue.vapor, put Vue back on ^3.5</text>
+<text x="60" y="560" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="400" fill="#666" text-anchor="start" xml:space="preserve">No difference at step 3? Stop there. Production stays on stable Vue until step 4 has earned it.</text>
+</svg>
