@@ -2,7 +2,7 @@
 title: "Your dev tool's owner can change overnight"
 description: Bun went to Anthropic, Astral is going to OpenAI, Cursor reportedly went to SpaceX, and Gemini CLI shut down for consumers with thirty days' notice. Where the lock-in actually sits, and how I'd keep agent configs portable.
 path: /blog/your-dev-tool-owner-can-change-overnight
-published: 2027-02-19T12:00:00.000Z
+published: 2026-10-23T12:00:00.000Z
 category: ai
 cover: /blog/your-dev-tool-owner-can-change-overnight.png
 thumbnail: /blog/thumbnails/your-dev-tool-owner-can-change-overnight.png
