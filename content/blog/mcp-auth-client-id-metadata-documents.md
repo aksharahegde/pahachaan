@@ -2,7 +2,7 @@
 title: "Goodbye DCR: Client ID Metadata Documents for MCP auth"
 description: The 2026-07-28 MCP spec deprecates Dynamic Client Registration and tightens the OAuth flow. What changed, and what a CLI or desktop client has to do now.
 path: /blog/mcp-auth-client-id-metadata-documents
-published: 2027-02-24T12:00:00.000Z
+published: 2026-07-29T12:00:00.000Z
 category: ai
 cover: /blog/mcp-auth-client-id-metadata-documents.png
 thumbnail: /blog/thumbnails/mcp-auth-client-id-metadata-documents.png
