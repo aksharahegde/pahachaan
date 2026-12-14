@@ -2,7 +2,7 @@
 title: "Redacting secrets you can only guess at"
 description: lci masks your .secrets values in every log it serves, but act is the one that parsed that file, not lci. So lci collects every plausible reading of each value and redacts them all. Here's why, and where it still falls short.
 path: /blog/redacting-secrets-you-can-only-guess
-published: 2027-01-07T12:00:00.000Z
+published: 2026-12-12T12:00:00.000Z
 category: engineering
 cover: /blog/redacting-secrets-you-can-only-guess.png
 thumbnail: /blog/thumbnails/redacting-secrets-you-can-only-guess.png
