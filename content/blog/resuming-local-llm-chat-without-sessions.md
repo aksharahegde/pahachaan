@@ -2,7 +2,7 @@
 title: "Resuming a local LLM chat without a session API"
 description: Ollama keeps no conversation between requests, so fxidian resumes saved chats from engine checkpoints, with a trimmed transcript as the fallback. Here's the restore order, the budgets, and one gap between the plan and the code.
 path: /blog/resuming-local-llm-chat-without-sessions
-published: 2026-12-27T12:00:00.000Z
+published: 2026-12-10T12:00:00.000Z
 category: ai
 cover: /blog/resuming-local-llm-chat-without-sessions.png
 thumbnail: /blog/thumbnails/resuming-local-llm-chat-without-sessions.png
