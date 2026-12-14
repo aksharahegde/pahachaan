@@ -2,7 +2,7 @@
 title: "Repos that execute when you open them"
 description: Editors and coding agents read config straight from the folder you open, and some of it runs. What a repository can make your tools execute, what the trust prompts actually cover, and a short audit of your own AI tool configs.
 path: /blog/repos-that-execute-when-you-open-them
-published: 2027-03-09T12:00:00.000Z
+published: 2026-08-08T12:00:00.000Z
 category: ai
 cover: /blog/repos-that-execute-when-you-open-them.png
 thumbnail: /blog/thumbnails/repos-that-execute-when-you-open-them.png
@@ -107,6 +107,6 @@ Then do the same for hooks. A user-level hook runs in every session, in every pr
 
 It doesn't stop `npm install` from running the project's own scripts, and it doesn't help with prompt injection hiding in a README or an issue your agent reads. That's a different problem. Claude Code's security docs also point out that servers can come from plugins and claude.ai connectors, not just `.mcp.json`, so reviewing the repo's files doesn't show every server a session can load.
 
-I also haven't tested each tool's prompts against a hostile repository. This post is built from the documentation and two worm write-ups, and it describes how things are documented to behave in December 2026.
+I also haven't tested each tool's prompts against a hostile repository. This post is built from the documentation and two worm write-ups, and it describes how things are documented to behave in August 2026.
 
 A repository used to be something you read. Now it's also something your tools read, and some of what they read, they run.
