@@ -1,7 +1,7 @@
 import { queryCollection } from "@nuxt/content/server";
 
 export default defineSitemapEventHandler(async (event) => {
-  const posts = await queryCollection(event, "blog").all();
+  const posts = await queryCollection(event, "blog").select("path", "title", "published", "category").all();
 
   const postUrls = posts
     .filter(

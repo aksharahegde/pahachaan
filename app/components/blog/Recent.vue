@@ -36,6 +36,7 @@ const props = defineProps({
 
 const { data: articles } = await useAsyncData("blog-recent", () =>
   queryCollection("blog")
+    .select("path", "title", "description", "published", "thumbnail")
     .where("title", "<>", "Blog")
     .order("published", "DESC")
     .limit(props.limit)
