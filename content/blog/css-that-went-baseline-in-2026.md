@@ -2,7 +2,7 @@
 title: "CSS that went Baseline in 2026"
 description: text-box-trim, sibling-index(), progress(), alpha() and sizes="auto" all reached every major browser in August and September 2026. Small demos, the fallbacks I'd write, and one popular feature that isn't Baseline yet.
 path: /blog/css-that-went-baseline-in-2026
-published: 2027-03-21T12:00:00.000Z
+published: 2026-10-03T12:00:00.000Z
 category: engineering
 cover: /blog/css-that-went-baseline-in-2026.png
 thumbnail: /blog/thumbnails/css-that-went-baseline-in-2026.png
@@ -156,6 +156,6 @@ It's still usable, because it fails well. A browser that doesn't know `row-rule`
 
 I took the browser versions from the web.dev roundups and Chrome's release notes, not from testing each browser. The September roundup's text and support data disagree on whether `alpha()` arrived in Chrome 151 or 152. I didn't settle it, and it doesn't change the Baseline status.
 
-The syntax in the demo works in Chrome 159. If Firefox or Safari parse something differently, the `CSS.supports()` check is the fastest way to find out.
+The syntax in the demo works in Chrome 154. If Firefox or Safari parse something differently, the `CSS.supports()` check is the fastest way to find out.
 
 Most of this I'd been working around for years. Now I just have to remember to stop.
