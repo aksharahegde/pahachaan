@@ -2,7 +2,7 @@
 title: "WebMCP in a Nuxt app"
 description: Nuxt 4.7 can turn the handlers your templates already bind into WebMCP tools for browser agents. How it works, what the flags do, and the origin-trial caveats before you ship it.
 path: /blog/webmcp-in-a-nuxt-app
-published: 2027-02-25T12:00:00.000Z
+published: 2026-12-11T12:00:00.000Z
 category: ai
 cover: /blog/webmcp-in-a-nuxt-app.png
 thumbnail: /blog/thumbnails/webmcp-in-a-nuxt-app.png
