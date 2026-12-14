@@ -2,7 +2,7 @@
 title: "Temporal is on by default: replacing date helpers"
 description: Node 26 and Chrome 144 ship Temporal without a flag. Here are the Date and date-fns patterns I'd replace first, what each one turns into, and where support still has gaps.
 path: /blog/temporal-replacing-date-helpers
-published: 2027-03-16T12:00:00.000Z
+published: 2026-12-08T12:00:00.000Z
 category: engineering
 cover: /blog/temporal-replacing-date-helpers.png
 thumbnail: /blog/thumbnails/temporal-replacing-date-helpers.png
@@ -10,7 +10,7 @@ thumbnail: /blog/thumbnails/temporal-replacing-date-helpers.png
 
 <img src="/blog/temporal-replacing-date-helpers.png" alt="Temporal replacing date helpers: pick the type, then replace Date patterns one by one">
 
-Every post on this blog has a `published` field like `2027-03-16T12:00:00.000Z`. The page formats it with VueUse's `useDateFormat`, which uses the local time of whatever runs it. Noon UTC is the same calendar day from UTC−11 to UTC+11. In Auckland, which is UTC+12 or +13, it's already past midnight. So a reader in New Zealand gets told a post was published the day after I published it.
+Every post on this blog has a `published` field like `2026-12-08T12:00:00.000Z`. The page formats it with VueUse's `useDateFormat`, which uses the local time of whatever runs it. Noon UTC is the same calendar day from UTC−11 to UTC+11. In Auckland, which is UTC+12 or +13, it's already past midnight. So a reader in New Zealand gets told a post was published the day after I published it.
 
 Nobody has complained. But it's a good example of the real problem with `Date`: it only has one idea, a moment in time, and we keep using it for things that aren't moments. A publish date is a calendar date. It doesn't have a time zone.
 
