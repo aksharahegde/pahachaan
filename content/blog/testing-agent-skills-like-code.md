@@ -2,7 +2,7 @@
 title: "Testing agent skills like code"
 description: claude plugin eval runs a skill against test cases and compares it with a no-plugin baseline. /skill-doctor shows what each installed skill costs in context. A walkthrough of both, with a small suite you can copy.
 path: /blog/testing-agent-skills-like-code
-published: 2027-02-17T12:00:00.000Z
+published: 2026-09-12T12:00:00.000Z
 category: ai
 cover: /blog/testing-agent-skills-like-code.png
 thumbnail: /blog/thumbnails/testing-agent-skills-like-code.png
