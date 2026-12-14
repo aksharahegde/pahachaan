@@ -117,6 +117,37 @@ ollama ps
 
 The cache itself can be shrunk. Ollama's [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) documents `OLLAMA_KV_CACHE_TYPE`, where `q8_0` uses about half the memory of `f16` and `q4_0` about a quarter, with a precision cost the docs call "small-medium" for q4. It applies to every model, and needs Flash Attention on.
 
+### What's actually on my machine
+
+The arithmetic is only useful if it changes what you download. Here's what I keep locally, through Ollama:
+
+```bash
+ollama list
+# NAME                        ID              SIZE      MODIFIED
+# mimo-v2.6:latest            0af2fcf0cdba    8.7 GB    3 weeks ago
+# bonsai-2:latest             c8b5462f8688    3.2 GB    7 weeks ago
+# qwen2.5-coder:7b            dae161e27b0e    4.7 GB    2 months ago
+# mxbai-embed-large:latest    468836162de7    669 MB    5 months ago
+```
+
+And two GGUFs from Unsloth, pulled straight from Hugging Face:
+
+| Model | Quant | File size | Parameters |
+| :--- | :--- | :--- | :--- |
+| [Gemma 4 12B](https://huggingface.co/unsloth/gemma-4-12B-it-GGUF) | Q4_K_M | 7.12 GB | 11.96B |
+| [Inkling 2 Mini](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | UD-Q2_K_XL | 9.14 GB | 26.2B (3.4B active) |
+
+Read against the 10 GB budget:
+
+- **Everything in `ollama list` fits on its own.** The `SIZE` column is the file on disk, not what's resident once loaded. Cache and buffers go on top, so `ollama ps` is still the number to trust.
+- **mimo-v2.6** at 8.7 GB is the biggest of these. `ollama show` says it's a 9.4B-parameter model on the `qwen3_5` architecture, quantized to `nvfp4`, with vision, tools and thinking. Divide the file by the parameters and you get about 7.4 bits per weight, not 4. The same lesson as Q4_K_M: the label is not the budget. It advertises a 262,144-token context, but at 8.7 GB of weights it has the least room for cache of anything here. That's the one where I watch the `PROCESSOR` column when I raise the window.
+- **qwen2.5-coder:7b** and **bonsai-2** are small enough that context is not the thing I worry about.
+- **mxbai-embed-large** is 669 MB. That's small enough to stay loaded next to a chat model, which matters because Ollama keeps a model resident for a few minutes after you use it. Two big models back to back means one gets evicted.
+- **Gemma 4 12B at Q4_K_M** is the pick from the table above, for the reason above: about 8 GB at 32K.
+- **Inkling 2 Mini** is the "only 3B active" case from the top of this post. It's a mixture-of-experts model with 26.2B total parameters, and Thinking Machines' own [model card](https://huggingface.co/thinkingmachines/Inkling-2-Mini) asks for 32GB or more. The only way it gets onto a 16GB Mac is Unsloth's 2-bit dynamic quant, and even that is 9.14 GB, most of my budget before a single token of cache. Keep the context short. It's the edge of the machine, not a daily driver.
+
+None of these numbers are new to the post. They're the same weights-plus-cache sum, applied to files I actually have.
+
 ### What I haven't checked
 
 - **Speed.** None of this says how fast anything runs. A model can fit and still be slower than you'd like.
