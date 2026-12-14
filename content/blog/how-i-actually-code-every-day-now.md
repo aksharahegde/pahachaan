@@ -10,19 +10,19 @@ thumbnail: /blog/thumbnails/how-i-actually-code-every-day-now.png
 
 <img src="/blog/how-i-actually-code-every-day-now.png" alt="How I actually code every day now: a terminal on a desk paused on a question, a phone beside it showing a Claude session waiting for an answer, and a small plant">
 
-Coding agents kept asking me questions I had already answered, like which Docker Compose file runs a project's local development environment. The answers existed. They just lived in old chat sessions, which is the same as not existing.
+Coding agents kept asking me questions I had already answered. Which Docker Compose file runs this project locally? Where does that script live? Did we decide to keep this cache or delete it? I had answered all of these before. The answers were sitting in old chat sessions, which is the same as not having answers at all.
 
-That's the real problem with working alongside agents all day. The models are good enough. Everything around them leaks: decisions evaporate, time disappears into sessions I can't account for, and finished work leaves worktrees, branches and build caches lying around on a 16 GB machine that has no room for them.
+That is the part of working with agents that bothers me most. The models are usually good enough. The stuff around them is what leaks: decisions disappear, time gets swallowed by sessions I can no longer account for, and finished work leaves worktrees, branches and build caches on a 16 GB machine that was already short on space.
 
-This post is how I've set up my day to plug those leaks. I run all of it through AIvyuha, but this isn't a tour of an app. It's the workflow: what runs where, what I let agents do on their own, and where I keep my hands on the wheel.
+This is how I have tried to plug those leaks. I run it through AIvyuha, but this is not an app tour. I want to explain what runs where, what I let agents do without me, and the points where I still want my hands on the wheel.
 
 ## Two Macs, and who runs what
 
-My hardware is a MacBook Pro M4 Pro and a Mac mini M4, both with 16 GB of unified memory. Neither will run a frontier-sized model, and that's fine, because most of the AI work in a day isn't frontier work. (I compared agent environments for this exact setup in [Five ADEs tested on a 16 GB Mac](/blog/five-ades-tested-on-a-16gb-mac-with-one-claude-subscription).)
+The hardware is a MacBook Pro M4 Pro and a Mac mini M4, both with 16 GB of unified memory. Neither is going to run a frontier model locally. That has not turned out to matter much. Most of the AI work I do in a day is not frontier work. (I compared agent environments for this exact setup in [Five ADEs tested on a 16 GB Mac](/blog/five-ades-tested-on-a-16gb-mac-with-one-claude-subscription).)
 
 <img src="/blog/how-i-actually-code-every-day-now-topology.svg" alt="Who runs what: Ollama with bonsai-2 for titles and mimo-v2.6 for summaries and the News fetcher sits above both Macs. The MacBook Pro and Mac mini each run their own Ollama, and the MacBook sometimes calls the Mac mini over the LAN. Below them, Claude Code and Codex run through their CLIs for the code, steered from the Claude Android app">
 
-Each Mac runs its own Ollama. The Mac mini's instance is also exposed on my local network, and sometimes I point the MacBook at the Mac mini instead of loading a model locally. On a 16 GB laptop, not loading a model is often the best optimisation available.
+Each Mac runs its own Ollama. I also expose the Mac mini's instance on my local network, so the MacBook can use it instead of loading another model. On a 16 GB laptop, not loading a model is often the best optimisation available. It is not glamorous, but neither is watching memory pressure turn the rest of the machine into soup.
 
 The routing rule is simple:
 
@@ -30,17 +30,17 @@ The routing rule is simple:
 - **Bigger local model, heavier jobs.** `mimo-v2.6` (8.7 GB) handles summaries and small workflows like my News fetcher.
 - **Frontier agents, the code.** Claude Code and Codex, both driven through their CLIs.
 
-Everything local is free and private. The only part of my day with an API bill attached is the code, and that's deliberate.
+Everything local is free and private. The only part of my day with an API bill attached is the code. That is deliberate: code is where the more capable models earn their keep.
 
 ## Morning: one brief instead of five tabs
 
-My day starts on a single brief: upcoming meetings, what I did yesterday, what I should do today, and what today has cost so far.
+I start the day with one brief instead of opening five tabs: upcoming meetings, what I did yesterday, what I should do today, and what today's coding has cost so far.
 
-The cost line is an estimate of what the day's coding sessions would cost at API rates. Titles and summaries don't show up there, because they never leave my network. Watching that number is what keeps the routing rule honest. If a cheap job starts showing up as a cost, it's in the wrong tier.
+The cost line estimates what the coding sessions would cost at API rates. Titles and summaries do not appear in it because they never leave my network. I keep an eye on that number because it tells me whether the routing rule is still sensible. If a supposedly cheap job starts showing up as a meaningful cost, I have put it in the wrong tier.
 
 ## Work: every request runs the same line
 
-I treat coding requests like a small factory. Every one goes through the same five stages, whether it's a typo fix or a new feature.
+I treat coding requests like a small factory. That sounds more grand than it is. It just means that a typo fix and a new feature go through the same five stages instead of each becoming a new little process I have to remember.
 
 <img src="/blog/how-i-actually-code-every-day-now-factory.svg" alt="The factory line: a task picked up over MCP goes to intake, then spec, then build with Claude Code or Codex, then review of the code and of the spec against the implementation, then ship. A merged PR triggers the cleanup hook, which removes the worktree and branch">
 
@@ -50,15 +50,15 @@ I treat coding requests like a small factory. Every one goes through the same fi
 4. **Review.** Two checks: one on the code itself, and one on whether the implementation actually matches the spec.
 5. **Ship.** The PR goes up and gets merged.
 
-The spec stage exists because of review, not the other way round. "Looks good" is not a review. Holding the implementation against a written spec catches the most common agent failure I see: confidently building something adjacent to what I asked for.
+The spec exists for the review. "Looks good" is not a review. Comparing the implementation with a written definition of done catches the most common agent failure I see: confidently building something next to what I asked for.
 
-When I'm away from my desk, I steer Claude sessions from Claude's official Android app. A session waiting on my answer no longer means walking back to the laptop.
+When I am away from my desk, I steer Claude sessions from Claude's official Android app. A session waiting for an answer no longer means walking back to the laptop, which is useful more often than I expected.
 
 ## Memory: nothing goes live without my approval
 
-This is the piece that fixed my Docker Compose problem.
+This is the bit that fixed the Docker Compose problem.
 
-A background agent reads finished coding sessions. It looks for two things: decisions I made through my answers to the agent, and learnings that repeat across several sessions. It writes each one down as a candidate memory.
+A background agent reads finished coding sessions and looks for two things: decisions I made in my answers, and learnings that show up across several sessions. It writes each one down as a candidate memory.
 
 <img src="/blog/how-i-actually-code-every-day-now-memory.svg" alt="Memory review gate: my answers in a session go to the extractor agent, which produces pending items. I review each one. Approved items become active memory that the next session reads; rejected items never reach an agent">
 
@@ -66,37 +66,37 @@ A real one:
 
 > Project A uses `docker-compose.aarm64.yml` for running the local development environment.
 
-I answered that once. Now no session asks again.
+I answered that once. Now the next session knows where to look.
 
-The important part is that nothing the extractor writes is live. Every decision and learning lands as pending, and I review each one. Only approved items become active, and only active items are visible to agents. A wrong extraction stays in the queue where I can reject it; it never ends up in an agent's context.
+The important part is that the extractor cannot publish anything. Every decision and learning lands as pending, and I review each one. Only approved items become active, and only active items are visible to agents. If the extractor gets something wrong, it stays in a queue where I can reject it. It never becomes an instruction by accident.
 
-Memory that writes itself drifts. One misread answer becomes a "fact", the next session acts on it, and now the mistake has a source. Reviewing a handful of items a day is a small chore, and it's the reason I trust what the agents read.
+Memory that writes itself drifts. One misread answer becomes a "fact", the next session acts on it, and suddenly the mistake has a source. Reviewing a handful of items a day is a small chore. It is also why I trust the context the agents are given.
 
 ## Visibility: where the day actually went
 
-At the end of a day full of agent sessions, "I was coding" is not an answer. So everything goes onto a timeline.
+At the end of a day full of agent sessions, "I was coding" is not a very useful answer. So everything goes onto a timeline.
 
 <img src="/blog/how-i-actually-code-every-day-now-timeline.svg" alt="Timeline sources: coding sessions, app usage and calendar meetings are tracked automatically, and ad-hoc work is added by hand. They feed one timeline, which renders day, week and month views and feeds the morning brief with today's API cost estimate">
 
-Coding sessions, app usage and calendar meetings are tracked automatically. I add manual entries only for ad-hoc things that don't leave a trace anywhere else. The result is a vertical timeline I can read by day, week or month.
+Coding sessions, app usage and calendar meetings are tracked automatically. I add manual entries only for ad-hoc work that leaves no other trace. The result is a vertical timeline I can read by day, week or month.
 
-Totals would hide the thing I most need to see, which is context switching. Six hours of "coding" looks productive in a summary. On a timeline it can turn out to be a string of short fragments between meetings, and that's what tells me to protect a block the next day.
+Totals hide the thing I most need to see: context switching. Six hours of "coding" looks productive in a summary. On the timeline it can turn out to be a string of short fragments between meetings. That is what tells me to protect a block the next day.
 
 ## Hygiene: cleanup is part of shipping
 
-The workflow doesn't end at merge. On two 16 GB machines with limited SSD space, the stuff agents leave behind is what actually fills the disk.
+The work does not end at merge. On two 16 GB machines with limited SSD space, the things agents leave behind are what actually fill the disk.
 
 <img src="/blog/how-i-actually-code-every-day-now-cleanup.svg" alt="Two kinds of cleanup. Automatic: a merged PR removes its worktree and deletes the branch. Suggest-only: a disk scan finds uv, Docker, npm, pnpm and bun caches and build folders, lists suggestions, I decide what to delete or keep, and only what I picked is cleaned">
 
-There are two kinds of cleanup, and they have different rules.
+I have two kinds of cleanup, and they have different rules.
 
 **Automatic, after a merge.** A hook fires once a PR is merged. It removes the worktree and deletes the feature or bugfix branch. That's the only cleanup that runs without asking me, and it only runs after the work is safely in `main`.
 
-**Suggest-only, for the disk.** A regular scan looks for caches from uv, Docker, npm, pnpm and bun, plus build output like Android debug build folders. It only suggests. I decide what gets deleted and what stays. A stale cache and a cache I'm about to need look identical to a scanner, so the final call is mine.
+**Suggest-only, for the disk.** A regular scan looks for caches from uv, Docker, npm, pnpm and bun, plus build output such as Android debug folders. It only suggests. I decide what gets deleted. A stale cache and a cache I am about to need look identical to a scanner, so that final call stays with me.
 
 ## What's still rough
 
-None of this is finished, and a few things annoy me every week:
+None of this is finished. A few things still annoy me every week:
 
 - **Package upgrades are manual.** Regular dependency bumps across projects are exactly the kind of job the factory should run on its own. That's next.
 - **Clicking a filename in a session doesn't open the file.** Small, constant friction.
@@ -107,8 +107,8 @@ None of this is finished, and a few things annoy me every week:
 
 ## The takeaway
 
-The models in this setup are interchangeable. Swap `mimo-v2.6` for something better next month, swap Codex for whatever ships next, and the day looks the same.
+The models in this setup are interchangeable. Swap `mimo-v2.6` for something better next month, or swap Codex for whatever ships next, and the shape of my day stays the same.
 
-What holds it together is the boring layer around the models: a spec to review against, memory I approve before agents see it, a timeline that shows where time went, and cleanup that runs at the right moment with the right amount of permission. That layer is where most of my improvements have come from, and it's where the next ones will come from too.
+What holds it together is the boring layer around the models: a spec to review against, memory I approve before agents see it, a timeline that shows where the time went, and cleanup with a carefully limited amount of permission. Most of my useful improvements have come from that layer. I expect the next ones will too.
 
-One more thing: I recently started using [T3 Code](https://t3.codes), and I'm liking it more than I expected. That deserves its own write-up, though, so I'll save my experience with it for another day.
+One more thing: I recently started using [T3 Code](https://t3.codes), and I like it more than I expected to. That deserves its own write-up, so I will save that experience for another day.
