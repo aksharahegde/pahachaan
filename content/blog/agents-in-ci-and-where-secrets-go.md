@@ -2,7 +2,7 @@
 title: "Agents in CI, and where the secrets go"
 description: Once a coding agent runs on pull requests and issues, strangers write part of its prompt. Where Claude Code's cloud tasks, Copilot cloud agent and a plain Actions step keep their secrets, and what 2026's CVEs say about it.
 path: /blog/agents-in-ci-and-where-secrets-go
-published: 2027-02-20T12:00:00.000Z
+published: 2026-08-09T12:00:00.000Z
 category: ai
 cover: /blog/agents-in-ci-and-where-secrets-go.png
 thumbnail: /blog/thumbnails/agents-in-ci-and-where-secrets-go.png
