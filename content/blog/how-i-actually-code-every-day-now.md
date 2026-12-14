@@ -28,7 +28,8 @@ The routing rule is simple:
 
 - **Small model, frequent jobs.** `bonsai-2` (3.2 GB) generates session titles. It's a small, frequent job that needs to be fast, not clever.
 - **Bigger local model, heavier jobs.** `mimo-v2.6` (8.7 GB) handles summaries and small workflows like my News fetcher.
-- **Frontier agents, the code.** Claude Code and Codex, both driven through their CLIs.
+- **Frontier agents, the code.** Claude Code and Codex, both driven through their CLIs, handle the main implementation work.
+- **Small agent jobs.** I use OpenCode for a few smaller tasks, like drafting a PR description.
 
 Everything local is free and private. The only part of my day with an API bill attached is the code. That is deliberate: code is where the more capable models earn their keep.
 
@@ -53,6 +54,12 @@ I treat coding requests like a small factory. That sounds more grand than it is.
 The spec exists for the review. "Looks good" is not a review. Comparing the implementation with a written definition of done catches the most common agent failure I see: confidently building something next to what I asked for.
 
 When I am away from my desk, I steer Claude sessions from Claude's official Android app. A session waiting for an answer no longer means walking back to the laptop, which is useful more often than I expected.
+
+## Knowledge: every project has a home
+
+Every project has its own knowledge in Obsidian. The agent can access that project knowledge when it needs the context that would otherwise be scattered across old chats, README files and my memory.
+
+That gives the agent somewhere to look before it asks me a question. It also means the durable explanation of a project is not tied to one coding session or one particular model.
 
 ## Memory: nothing goes live without my approval
 
