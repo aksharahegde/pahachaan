@@ -2,7 +2,7 @@
 title: "DOM-to-PNG export in practice"
 description: How simpleposty turns a styled div into a social media image, why it switched from dom-to-image to modern-screenshot, why remote images become data URLs first, and the aspect-ratio bug its README still lists.
 path: /blog/dom-to-png-export-in-practice
-published: 2027-02-06T12:00:00.000Z
+published: 2024-07-01T12:00:00.000Z
 category: engineering
 cover: /blog/dom-to-png-export-in-practice.png
 thumbnail: /blog/thumbnails/dom-to-png-export-in-practice.png
