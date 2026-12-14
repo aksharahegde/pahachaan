@@ -49,7 +49,7 @@
           </ClientOnly>
         </aside>
 
-        <div class="prose prose-page dark:prose-invert max-w-none lg:order-1">
+        <div class="prose prose-page dark:prose-invert min-w-0 max-w-none lg:order-1">
           <Suspense>
             <ArticleRenderer v-if="tree" :value="tree" />
           </Suspense>
