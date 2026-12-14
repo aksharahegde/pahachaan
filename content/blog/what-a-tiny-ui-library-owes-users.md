@@ -2,7 +2,7 @@
 title: "What a 95-line UI library still owes its users"
 description: message-injector is one class that drops success, error and warning boxes into a page. Small as it is, it still owes its users escaping, accessibility, sane packaging and a README that runs. A review of my own npm package.
 path: /blog/what-a-tiny-ui-library-owes-users
-published: 2027-02-05T12:00:00.000Z
+published: 2024-12-24T12:00:00.000Z
 category: open-source
 cover: /blog/what-a-tiny-ui-library-owes-users.png
 thumbnail: /blog/thumbnails/what-a-tiny-ui-library-owes-users.png
