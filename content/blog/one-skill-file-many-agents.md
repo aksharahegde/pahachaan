@@ -2,7 +2,7 @@
 title: "One SKILL.md, many agents"
 description: Agent Skills now sits in the Agentic AI Foundation next to AGENTS.md and MCP. What each of the three is for, where Claude Code, Codex and Cursor look for skills, and a minimal repo layout that works in all of them.
 path: /blog/one-skill-file-many-agents
-published: 2027-02-18T12:00:00.000Z
+published: 2026-10-23T12:00:00.000Z
 category: ai
 cover: /blog/one-skill-file-many-agents.png
 thumbnail: /blog/thumbnails/one-skill-file-many-agents.png
