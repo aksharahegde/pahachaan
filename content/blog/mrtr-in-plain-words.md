@@ -2,7 +2,7 @@
 title: "MRTR in plain words"
 description: How an MCP server asks the user a question mid-call under the 2026-07-28 spec, without holding a stream open. Request and response examples taken from the spec.
 path: /blog/mrtr-in-plain-words
-published: 2027-02-23T12:00:00.000Z
+published: 2026-07-29T12:00:00.000Z
 category: ai
 cover: /blog/mrtr-in-plain-words.png
 thumbnail: /blog/thumbnails/mrtr-in-plain-words.png
