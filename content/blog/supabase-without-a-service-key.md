@@ -2,7 +2,7 @@
 title: "Shipping a Supabase client without a service key"
 description: SupaSync writes to Supabase from inside Obsidian with only the public anon key, a user session and row level security. Here's how that works, how Google sign-in gets back into a desktop app, and the manifest flag I got wrong.
 path: /blog/supabase-without-a-service-key
-published: 2027-02-03T12:00:00.000Z
+published: 2026-02-16T12:00:00.000Z
 category: engineering
 cover: /blog/supabase-without-a-service-key.png
 thumbnail: /blog/thumbnails/supabase-without-a-service-key.png
