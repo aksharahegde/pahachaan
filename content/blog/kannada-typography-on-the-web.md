@@ -2,7 +2,7 @@
 title: "Kannada typography on the web"
 description: Why Ink stopped using Noto Serif Kannada, how a font fallback generator kept the web font from loading at all, and what switching to Tiro Kannada with a unicode-range subset cost.
 path: /blog/kannada-typography-on-the-web
-published: 2027-01-01T12:00:00.000Z
+published: 2026-11-02T12:00:00.000Z
 category: engineering
 cover: /blog/kannada-typography-on-the-web.png
 thumbnail: /blog/thumbnails/kannada-typography-on-the-web.png
