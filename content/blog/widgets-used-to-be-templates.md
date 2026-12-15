@@ -16,9 +16,7 @@ For almost two decades, a widget was something a developer decided you needed. S
 
 Think of the small, specific things nobody builds for you: a scoreboard for a niche hobby, a countdown tied to the three tasks left before your launch, or your next meeting with a short brief and a Join button sitting next to it. Each of those is trivial to describe and annoying to find. You browse an app store, install a single-purpose utility, and accept whatever layout it ships with.
 
-That changed this week. On December 14, 2026, Anthropic launched custom Home Screen widgets in Claude, and Nothing has been building its own AI widget studio, Essential Apps, for Nothing OS. In both cases the widget stops being a pre-built template. It becomes a small, prompt-generated app shaped around one person's workflow. You describe the layout, connect a data source, and place it on your Home Screen.
-
-To see why that is a bigger shift than it sounds, it helps to look at where widgets came from.
+That changed this week. On December 14, 2026, Anthropic launched custom Home Screen widgets in Claude, and Nothing has been building its own AI widget studio, Essential Apps, for Nothing OS. In both cases the widget becomes a small app generated from a prompt and shaped around one person's workflow. You describe the layout, connect a data source, and place it on your Home Screen.
 
 ### Forty years of widgets, in eight steps
 
@@ -92,7 +90,7 @@ Nothing rebuilt its AI widget builder, Essential Apps, for Nothing OS 5.0. On De
 
 The timeline is more interesting when you read it as architecture. Each era fixed the previous one's biggest problem.
 
-1. **Floating desktop toys (1984–2008).** Early widgets were miniature web pages or scripted overlays running in the background. Dashboard made them visually expressive, but they consumed a lot of RAM and battery. That made them a poor fit for early phones.
+1. **Floating desktop toys (1984–2008).** Early widgets were miniature web pages or scripted overlays running in the background. Dashboard made them visually expressive, but they consumed a lot of RAM and battery, which made them a poor fit for early phones.
 2. **Always-live mobile views (2009–2019).** Android's AppWidget model put glanceable information right on the Home Screen and started a golden age of weather, clock and toggle widgets. The cost was unrestricted background updates, which hurt battery life, and a fragmented look across third-party apps.
 3. **Timeline-driven, interactive sandboxes (2020–2025).** Apple's WidgetKit solved the battery problem by banning continuous background execution. Instead, the app hands the OS archived SwiftUI timeline entries, and the OS swaps them in at scheduled intervals. AppIntents and ActivityKit later brought back interactivity (buttons and toggles) and real-time tracking (Live Activities) without giving up that efficiency.
 4. **Prompt-generated, agentic surfaces (2026 onwards).** Instead of shipping fixed layouts, AI platforms now generate the widget UI from natural language. They wire it to personal connectors or native OS APIs, and let a model summarise or answer questions right on the Home Screen.
@@ -128,11 +126,11 @@ You open the Claude app, either in a chat or from the widget templates in Settin
 - **Background refresh on a budget.** Widgets update even when the app is closed, roughly every 15 to 60 minutes. If you don't open Claude for seven days, background updates pause until you do. Creating widgets and refreshing them both count toward your plan's usage limits.
 - **Android gets more.** Android's widget architecture allows richer native controls, so Android users get scrollable lists, typing inside the widget and automatic wallpaper colour matching. On iOS, you add the widget the standard WidgetKit way (Edit > Add Widget > Claude) and interact through taps and buttons.
 
-That last point is the part I find most telling as a developer. The same prompt produces a different widget depending on what the host OS lets it do. The model designs the interface, but the platform still sets the ceiling.
+As a developer, I find that last point the most telling: the same prompt produces a different widget depending on what the host OS lets it do. The model designs the interface, but the platform still sets the ceiling.
 
 ### How iOS and Nothing got here
 
-Claude isn't building on a blank slate. The two platforms it shares the stage with took very different routes.
+Claude isn't building on a blank slate. Apple and Nothing took very different routes to their widgets.
 
 #### iPhone: glanceable, relevant, personalisable
 
@@ -162,7 +160,7 @@ Generated widgets are not free, and the constraints are worth knowing before you
 - **Some data is off limits.** Most health and finance connectors are excluded in the beta.
 - **The platform still decides.** iOS users get taps and buttons; Android users get scrolling and typing. On Nothing, the hardware tier caps how many generated widgets you get.
 
-None of these are deal-breakers. They are the same story the timeline tells: every widget era has been a negotiation between what users want on screen and what the battery, the OS and now the usage budget will allow.
+None of these are deal-breakers. Every widget era has been a negotiation between what users want on screen and what the battery, the OS and now the usage budget will allow.
 
 ### Where this is heading
 
@@ -171,6 +169,6 @@ Four directions look likely from here.
 1. **Just-in-time widgets.** Instead of 20 permanent widgets cluttering your screen, the OS spawns temporary ones when you need them. A boarding pass and a local transit widget appear on the morning of your flight and disappear once you check into your hotel.
 2. **Agentic Home Screens.** Claude's Android order widget, where you type a question inside the widget, already blurs the line between a widget and a chat. Widgets become small, specialised agent endpoints where you ask a follow-up or approve an action without opening an app.
 3. **Pressure on utility apps.** Paid widget packs and single-purpose trackers (countdowns, habit trackers, simple scoreboards) are hard to justify when you can prompt an ad-free equivalent in about 30 seconds.
-4. **OS-native builders versus cross-platform AI.** The real fight is over who owns this layer. Hardware makers can build it natively, as Nothing is doing with Essential Apps and Apple or Google may do with their own system tools. Or a cross-platform assistant like Claude becomes the widget engine that follows you across every device you own.
+4. **OS-native builders versus cross-platform AI.** The fight is over who owns this layer. Hardware makers can build it natively, as Nothing is doing with Essential Apps and Apple or Google may do with their own system tools. Or a cross-platform assistant like Claude becomes the widget engine that follows you across every device you own.
 
 For forty years, a widget was a small window into an app somebody else built. It's turning into a small app you build yourself, just by describing it. I'm curious which of these four plays out first. If you've made a widget you actually kept on your Home Screen, I'd like to see it.
