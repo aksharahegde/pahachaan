@@ -27,7 +27,7 @@ export default defineNuxtConfig({
   },
   modules: [
     "@nuxt/ui",
-    "@comark/nuxt",
+    "@comark/vue",
     "@vueuse/nuxt",
     "@nuxtjs/seo",
     "@nuxt/fonts",

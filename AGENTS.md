@@ -15,6 +15,6 @@
 - `package.json` overrides pin `estree-walker` to `2.0.2` so Vercel `bun install` / `nuxt prepare` does not break on ESM-only v3.
 - `nuxt-llms` expects `llms.domain`; it is wired from `NUXT_PUBLIC_SITE_URL` with a localhost fallback when that env var is unset.
 - Visitor globe markers and live presence are Vercel-safe through Ably (`useAblyVisitors().locations`); keep `ABLY_API_KEY` server-only and avoid reintroducing app-hosted Nitro WebSocket visitor routes on Vercel.
-- Blog posts and the Uses page render markdown via `@comark/nuxt` (Comark); `@nuxt/content` remains for collections, `queryCollection()`, RSS, and sitemap.
+- Blog posts and the Uses page render markdown via `@comark/vue` (Comark; `@comark/nuxt` is deprecated); `@nuxt/content` remains for collections, `queryCollection()`, RSS, and sitemap.
 - `DESIGN.md` at the repo root follows the Google DESIGN.md format (YAML tokens + prose); `/DESIGN.md` is served via a Nitro route for download from the Resources page.
 - Below the `md` breakpoint (768px), mobile navigation uses a fixed bottom tab bar (`MobileBottomNav.vue`); shared nav items live in `app/constants/siteNav.ts`.

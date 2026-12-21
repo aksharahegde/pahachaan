@@ -1,5 +1,5 @@
-import shiki from "@comark/nuxt/plugins/shiki";
-import toc from "@comark/nuxt/plugins/toc";
+import shiki from "@comark/plugin-shiki";
+import toc from "@comark/vue/plugins/toc";
 import light from "shiki/themes/github-light-default.mjs";
 import dark from "shiki/themes/github-dark-default.mjs";
 import python from "shiki/langs/python.mjs";
