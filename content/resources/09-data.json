@@ -1,0 +1,57 @@
+{
+  "tag": "Data",
+  "slug": "data",
+  "description": "Pipelines, dashboards and diagrams.",
+  "links": [
+    {
+      "title": "Apache Airflow",
+      "url": "https://airflow.apache.org/",
+      "group": "Pipelines"
+    },
+    {
+      "title": "dbt",
+      "url": "https://docs.getdbt.com/",
+      "group": "Pipelines"
+    },
+    {
+      "title": "Mage",
+      "url": "https://www.mage.ai/",
+      "group": "Pipelines"
+    },
+    {
+      "title": "Meltano",
+      "url": "https://meltano.com/",
+      "group": "Pipelines"
+    },
+    {
+      "title": "Apache Superset",
+      "url": "https://superset.apache.org/",
+      "group": "Dashboards & visualization"
+    },
+    {
+      "title": "Evidence",
+      "url": "https://evidence.dev/",
+      "group": "Dashboards & visualization"
+    },
+    {
+      "title": "Matplotlib",
+      "url": "https://matplotlib.org/",
+      "group": "Dashboards & visualization"
+    },
+    {
+      "title": "Metabase",
+      "url": "https://www.metabase.com/",
+      "group": "Dashboards & visualization"
+    },
+    {
+      "title": "Rill",
+      "url": "https://www.rilldata.com/",
+      "group": "Dashboards & visualization"
+    },
+    {
+      "title": "D2",
+      "url": "https://d2lang.com/tour/intro",
+      "group": "Diagrams"
+    }
+  ]
+}

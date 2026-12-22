@@ -1,0 +1,72 @@
+{
+  "tag": "Type",
+  "slug": "type",
+  "description": "Font libraries, pairings and tools for working with type.",
+  "links": [
+    {
+      "title": "Google Fonts",
+      "url": "https://fonts.google.com/",
+      "group": "Font libraries"
+    },
+    {
+      "title": "Font Squirrel",
+      "url": "https://www.fontsquirrel.com/",
+      "group": "Font libraries"
+    },
+    {
+      "title": "Lost Type Co-op",
+      "url": "https://www.losttype.com/",
+      "group": "Font libraries"
+    },
+    {
+      "title": "FontsArena",
+      "url": "https://fontsarena.com/sans-serif/",
+      "group": "Font libraries"
+    },
+    {
+      "title": "DaFont",
+      "url": "https://www.dafont.com/",
+      "group": "Font libraries"
+    },
+    {
+      "title": "FontSpace",
+      "url": "https://www.fontspace.com/",
+      "group": "Font libraries"
+    },
+    {
+      "title": "RightFont Free Fonts",
+      "url": "https://rightfontapp.com/fonts",
+      "group": "Font libraries"
+    },
+    {
+      "title": "Typewolf",
+      "url": "https://www.typewolf.com/",
+      "group": "Pairing & inspiration"
+    },
+    {
+      "title": "Fontpair",
+      "url": "https://www.fontpair.co/",
+      "group": "Pairing & inspiration"
+    },
+    {
+      "title": "Color Fonts",
+      "url": "https://www.colorfonts.wtf/",
+      "group": "Pairing & inspiration"
+    },
+    {
+      "title": "FontBase",
+      "url": "https://fontba.se/",
+      "group": "Font tools"
+    },
+    {
+      "title": "Fontself",
+      "url": "https://www.fontself.com/",
+      "group": "Font tools"
+    },
+    {
+      "title": "SkyFonts",
+      "url": "https://www.fonts.com/browse/font-tools/skyfonts",
+      "group": "Font tools"
+    }
+  ]
+}

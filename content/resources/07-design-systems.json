@@ -1,0 +1,107 @@
+{
+  "tag": "Design Systems",
+  "slug": "design-systems",
+  "description": "Public design systems and component libraries to learn from.",
+  "links": [
+    {
+      "title": "Human Interface Guidelines",
+      "url": "https://developer.apple.com/design/human-interface-guidelines",
+      "group": "Design systems"
+    },
+    {
+      "title": "Primer",
+      "url": "https://primer.style/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Shopify Polaris",
+      "url": "https://polaris.shopify.com/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Carbon",
+      "url": "https://carbondesignsystem.com/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Atlassian Design System",
+      "url": "https://atlassian.design/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Acorn (Firefox)",
+      "url": "http://acorn.firefox.com/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Airbnb Design",
+      "url": "https://airbnb.design/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Arco Design",
+      "url": "https://arco.design/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Base (Uber)",
+      "url": "https://base.uber.com/6d2425e9f/p/294ab4-base-design-system",
+      "group": "Design systems"
+    },
+    {
+      "title": "Cloudscape (AWS)",
+      "url": "https://cloudscape.design/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Duolingo Design",
+      "url": "https://design.duolingo.com/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Forma 36 (Contentful)",
+      "url": "https://f36.contentful.com/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Lightning (Salesforce)",
+      "url": "https://www.lightningdesignsystem.com/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Marvel Styleguide",
+      "url": "https://marvelapp.com/styleguide/overview/introduction",
+      "group": "Design systems"
+    },
+    {
+      "title": "Oxygen UI (WSO2)",
+      "url": "https://wso2.github.io/oxygen-ui/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Skiff Design System",
+      "url": "https://skiff.com/ui/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Ubuntu Design",
+      "url": "https://design.ubuntu.com/",
+      "group": "Design systems"
+    },
+    {
+      "title": "Open Design Systems from Figma",
+      "url": "https://www.designsystems.com/open-design-systems/",
+      "group": "Design systems"
+    },
+    {
+      "title": "refine",
+      "url": "https://refine.dev/docs/",
+      "group": "UI components"
+    },
+    {
+      "title": "Vant",
+      "url": "https://vant-ui.github.io/vant",
+      "group": "UI components"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "tag": "Icons",
+  "slug": "icons",
+  "description": "Icon sets, plus search engines that cover many sets at once.",
+  "links": [
+    {
+      "title": "Lucide",
+      "url": "https://lucide.dev/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Phosphor Icons",
+      "url": "https://phosphoricons.com/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Tabler Icons",
+      "url": "https://tabler-icons.io/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Remix Icon",
+      "url": "https://remixicon.com/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Radix Icons",
+      "url": "https://icons.radix-ui.com/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Feather",
+      "url": "https://feathericons.com/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Boxicons",
+      "url": "https://boxicons.com/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "css.gg",
+      "url": "https://css.gg/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Eva Icons",
+      "url": "https://akveo.github.io/eva-icons/#/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Flowbite Icons",
+      "url": "https://flowbite.com/icons/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Iconsax",
+      "url": "https://iconsax.io/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Jam Icons",
+      "url": "https://jam-icons.com/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "MingCute Icon",
+      "url": "https://www.mingcute.com/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Nucleo Free Icons",
+      "url": "https://nucleoapp.com/free-icons/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Round Icons",
+      "url": "https://roundicons.com/vector-free-icons/",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Themify Icons",
+      "url": "https://themify.me/themify-icons",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Typicons",
+      "url": "https://www.s-ings.com/typicons",
+      "group": "Icon sets"
+    },
+    {
+      "title": "Icônes",
+      "url": "https://icones.js.org/",
+      "group": "Search across sets"
+    },
+    {
+      "title": "Iconbuddy",
+      "url": "https://iconbuddy.app/",
+      "group": "Search across sets"
+    },
+    {
+      "title": "icons.download",
+      "url": "https://icons.download/",
+      "group": "Search across sets"
+    }
+  ]
+}

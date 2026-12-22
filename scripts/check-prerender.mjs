@@ -43,6 +43,18 @@ for (const category of categoryConfig.categories.filter(({ slug }) => postCatego
   }
 }
 
+for (const file of await readdir(join(process.cwd(), "content/resources"))) {
+  const { slug } = JSON.parse(await readFile(join(process.cwd(), "content/resources", file), "utf8"));
+  const routeDir = join(publicDir, "resources", slug);
+  for (const artifact of ["index.html", "_payload.json"]) {
+    try {
+      await stat(join(routeDir, artifact));
+    } catch {
+      throw new Error(`Missing resource artifact: ${relative(publicDir, join(routeDir, artifact))}`);
+    }
+  }
+}
+
 async function inspect(directory) {
   for (const entry of await readdir(directory, { withFileTypes: true })) {
     const path = join(directory, entry.name);

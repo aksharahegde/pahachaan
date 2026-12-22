@@ -1,0 +1,137 @@
+{
+  "tag": "CSS Tools",
+  "slug": "css-tools",
+  "description": "Generators and playgrounds for animations, backgrounds, shapes and shadows.",
+  "links": [
+    {
+      "title": "Animista",
+      "url": "https://animista.net/play",
+      "group": "Animations"
+    },
+    {
+      "title": "cubic-bezier.com",
+      "url": "https://cubic-bezier.com/#.17,.67,.83,.67",
+      "group": "Animations"
+    },
+    {
+      "title": "Keyframes.app",
+      "url": "https://keyframes.app/animate",
+      "group": "Animations"
+    },
+    {
+      "title": "transition.css",
+      "url": "https://www.transition.style/",
+      "group": "Animations"
+    },
+    {
+      "title": "WAIT! Animate",
+      "url": "https://waitanimate.wstone.uk/",
+      "group": "Animations"
+    },
+    {
+      "title": "Haikei",
+      "url": "https://app.haikei.app/",
+      "group": "Backgrounds & patterns"
+    },
+    {
+      "title": "Hero Patterns",
+      "url": "https://heropatterns.com/",
+      "group": "Backgrounds & patterns"
+    },
+    {
+      "title": "CSS Pattern",
+      "url": "https://css-pattern.com/",
+      "group": "Backgrounds & patterns"
+    },
+    {
+      "title": "Animated Backgrounds",
+      "url": "https://animatedbackgrounds.me/",
+      "group": "Backgrounds & patterns"
+    },
+    {
+      "title": "Animated CSS Background Generator",
+      "url": "https://wweb.dev/resources/animated-css-background-generator/",
+      "group": "Backgrounds & patterns"
+    },
+    {
+      "title": "BrowserStyle Pattern Generator",
+      "url": "https://browserstyle.com/css-pattern-generator",
+      "group": "Backgrounds & patterns"
+    },
+    {
+      "title": "Doodad Pattern Generator",
+      "url": "https://doodad.dev/pattern-generator/",
+      "group": "Backgrounds & patterns"
+    },
+    {
+      "title": "MagicPattern CSS Backgrounds",
+      "url": "https://www.magicpattern.design/tools/css-backgrounds",
+      "group": "Backgrounds & patterns"
+    },
+    {
+      "title": "Patternizer",
+      "url": "https://patternizer.com/",
+      "group": "Backgrounds & patterns"
+    },
+    {
+      "title": "Patterns.page",
+      "url": "https://patterns.page/",
+      "group": "Backgrounds & patterns"
+    },
+    {
+      "title": "Trianglify.io",
+      "url": "https://trianglify.io/",
+      "group": "Backgrounds & patterns"
+    },
+    {
+      "title": "Clippy",
+      "url": "https://bennettfeely.com/clippy/",
+      "group": "Shapes, shadows & effects"
+    },
+    {
+      "title": "Smooth Shadow",
+      "url": "https://shadows.brumm.af/",
+      "group": "Shapes, shadows & effects"
+    },
+    {
+      "title": "Fancy Border Radius",
+      "url": "https://9elements.github.io/fancy-border-radius/",
+      "group": "Shapes, shadows & effects"
+    },
+    {
+      "title": "CSS Filters",
+      "url": "https://www.cssfilters.co/",
+      "group": "Shapes, shadows & effects"
+    },
+    {
+      "title": "CSS Glow Generator",
+      "url": "https://cssbud.com/css-generator/css-glow-generator/",
+      "group": "Shapes, shadows & effects"
+    },
+    {
+      "title": "Glassmorphism Generator",
+      "url": "https://hype4.academy/tools/glassmorphism-generator",
+      "group": "Shapes, shadows & effects"
+    },
+    {
+      "title": "Neumorphism.io",
+      "url": "https://neumorphism.io/#e0e0e0",
+      "group": "Shapes, shadows & effects"
+    },
+    {
+      "title": "UnoCSS",
+      "url": "https://unocss.dev/",
+      "group": "Frameworks & utilities"
+    },
+    {
+      "title": "Quantity Queries Builder",
+      "url": "https://quantityqueries.com/",
+      "group": "Frameworks & utilities"
+    },
+    {
+      "title": "Base64 Image Encoder",
+      "url": "https://www.base64-image.de/",
+      "group": "Frameworks & utilities"
+    }
+  ]
+}
