@@ -1,0 +1,51 @@
+{
+  "tag": "Stock Photos",
+  "slug": "stock-photos",
+  "description": "Free and paid photo libraries.",
+  "links": [
+    {
+      "title": "Pexels",
+      "url": "https://www.pexels.com/"
+    },
+    {
+      "title": "Pixabay",
+      "url": "https://pixabay.com/"
+    },
+    {
+      "title": "Burst",
+      "url": "https://burst.shopify.com/"
+    },
+    {
+      "title": "rawpixel",
+      "url": "https://www.rawpixel.com/"
+    },
+    {
+      "title": "StockSnap",
+      "url": "https://stocksnap.io/"
+    },
+    {
+      "title": "ISO Republic",
+      "url": "https://isorepublic.com/"
+    },
+    {
+      "title": "Librestock",
+      "url": "https://librestock.com/"
+    },
+    {
+      "title": "Negative Space",
+      "url": "https://negativespace.co/"
+    },
+    {
+      "title": "Stockio",
+      "url": "https://www.stockio.com/"
+    },
+    {
+      "title": "Stocksy",
+      "url": "https://www.stocksy.com/"
+    },
+    {
+      "title": "Visual Hunt",
+      "url": "https://visualhunt.com/"
+    }
+  ]
+}

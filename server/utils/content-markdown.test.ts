@@ -25,7 +25,15 @@ function makeQuery(rows: any[]) {
 }
 
 const collections: Record<string, any[]> = {
-  content: [{ path: "/resources", title: "Resources", rawbody: "# Resources\n\nStuff." }],
+  content: [{ path: "/uses", title: "Uses", rawbody: "# Uses\n\nStuff." }],
+  resources: [
+    {
+      slug: "color",
+      tag: "Color",
+      description: "Palettes.",
+      links: [{ title: "Coolors", url: "https://coolors.co/", group: "Palettes" }],
+    },
+  ],
   blog: [],
   projects: [],
   labs: [],
@@ -40,13 +48,23 @@ const { resolveMarkdownForPath, notFoundMarkdown } = await import("./content-mar
 
 describe("resolveMarkdownForPath", () => {
   test("serves the raw markdown body for a known content page", async () => {
-    const result = await resolveMarkdownForPath({}, "/resources", "https://example.com");
+    const result = await resolveMarkdownForPath({}, "/uses", "https://example.com");
     expect(result.status).toBe(200);
-    expect(result.body).toContain("# Resources");
+    expect(result.body).toContain("# Uses");
+  });
+
+  test("lists resource folders and the links inside each one", async () => {
+    const index = await resolveMarkdownForPath({}, "/resources", "https://example.com");
+    expect(index.body).toContain("[Color](https://example.com/resources/color) — Palettes.");
+    const folder = await resolveMarkdownForPath({}, "/resources/color/", "https://example.com");
+    expect(folder.status).toBe(200);
+    expect(folder.body).toContain("[Coolors](https://coolors.co/) — Palettes");
+    const missing = await resolveMarkdownForPath({}, "/resources/nope", "https://example.com");
+    expect(missing.status).toBe(404);
   });
 
   test("normalizes a trailing slash before matching", async () => {
-    const result = await resolveMarkdownForPath({}, "/resources/", "https://example.com");
+    const result = await resolveMarkdownForPath({}, "/uses/", "https://example.com");
     expect(result.status).toBe(200);
   });
 

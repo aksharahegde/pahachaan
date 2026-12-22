@@ -1,0 +1,67 @@
+{
+  "tag": "Engineering & AI",
+  "slug": "engineering-ai",
+  "description": "Security tools, open source projects and AI apps.",
+  "links": [
+    {
+      "title": "OSV",
+      "url": "https://osv.dev/",
+      "group": "Security"
+    },
+    {
+      "title": "Wazuh",
+      "url": "https://wazuh.com/",
+      "group": "Security"
+    },
+    {
+      "title": "OSSEC",
+      "url": "https://www.ossec.net/ossec-downloads/",
+      "group": "Security"
+    },
+    {
+      "title": "Wiki.js",
+      "url": "https://github.com/requarks/wiki",
+      "group": "Open source"
+    },
+    {
+      "title": "Requarks",
+      "url": "https://github.com/requarks",
+      "group": "Open source"
+    },
+    {
+      "title": "llama file manager",
+      "url": "https://github.com/antonmedv/llama",
+      "group": "Open source"
+    },
+    {
+      "title": "Anton Medvedev",
+      "url": "https://github.com/antonmedv",
+      "group": "Open source"
+    },
+    {
+      "title": "AI Depot",
+      "url": "https://aidepot.co/",
+      "group": "AI"
+    },
+    {
+      "title": "Kive",
+      "url": "https://www.kive.ai/",
+      "group": "AI"
+    },
+    {
+      "title": "tl;dv",
+      "url": "https://tldv.io/",
+      "group": "AI"
+    },
+    {
+      "title": "AllinOne Tools",
+      "url": "https://allinone.tools/",
+      "group": "Misc"
+    },
+    {
+      "title": "Thread by @Atinux",
+      "url": "https://twitter.com/Atinux/status/1714702493253263812",
+      "group": "Misc"
+    }
+  ]
+}

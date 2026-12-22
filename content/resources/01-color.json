@@ -1,0 +1,137 @@
+{
+  "tag": "Color",
+  "slug": "color",
+  "description": "Palettes, gradients and generators for picking colors that work together.",
+  "links": [
+    {
+      "title": "Coolors",
+      "url": "https://coolors.co/",
+      "group": "Palettes"
+    },
+    {
+      "title": "Color Hunt",
+      "url": "https://colorhunt.co/",
+      "group": "Palettes"
+    },
+    {
+      "title": "Happy Hues",
+      "url": "https://www.happyhues.co/",
+      "group": "Palettes"
+    },
+    {
+      "title": "Open Color",
+      "url": "https://yeun.github.io/open-color/",
+      "group": "Palettes"
+    },
+    {
+      "title": "Color Leap",
+      "url": "https://colorleap.app/home",
+      "group": "Palettes"
+    },
+    {
+      "title": "Flat UI Colors 2",
+      "url": "https://flatuicolors.com/",
+      "group": "Palettes"
+    },
+    {
+      "title": "HueSnap",
+      "url": "https://www.huesnap.com/",
+      "group": "Palettes"
+    },
+    {
+      "title": "Nord",
+      "url": "https://www.nordtheme.com/ports",
+      "group": "Palettes"
+    },
+    {
+      "title": "Picular",
+      "url": "https://picular.co/",
+      "group": "Palettes"
+    },
+    {
+      "title": "Site Palette",
+      "url": "https://palette.site/",
+      "group": "Palettes"
+    },
+    {
+      "title": "ColorBox",
+      "url": "https://colorbox.io/",
+      "group": "Generators"
+    },
+    {
+      "title": "Palettte App",
+      "url": "https://palettte.app/",
+      "group": "Generators"
+    },
+    {
+      "title": "Paletton",
+      "url": "https://paletton.com/",
+      "group": "Generators"
+    },
+    {
+      "title": "Eva Colors",
+      "url": "https://colors.eva.design/",
+      "group": "Generators"
+    },
+    {
+      "title": "Pigment",
+      "url": "https://pigment.shapefactory.co/",
+      "group": "Generators"
+    },
+    {
+      "title": "Color Designer",
+      "url": "https://colordesigner.io/tools",
+      "group": "Generators"
+    },
+    {
+      "title": "ColorMe",
+      "url": "https://colorme.io/",
+      "group": "Generators"
+    },
+    {
+      "title": "Colorwise",
+      "url": "https://colorwise.io/",
+      "group": "Generators"
+    },
+    {
+      "title": "Colorwise.me",
+      "url": "https://colorwise.me/",
+      "group": "Generators"
+    },
+    {
+      "title": "HTML Color Codes",
+      "url": "https://htmlcolorcodes.com/",
+      "group": "Generators"
+    },
+    {
+      "title": "Parametric Color Mixer",
+      "url": "https://colormixer.web.app/",
+      "group": "Generators"
+    },
+    {
+      "title": "CSS Gradient",
+      "url": "https://cssgradient.io/",
+      "group": "Gradients & duotones"
+    },
+    {
+      "title": "Easing Gradients",
+      "url": "https://larsenwork.com/easing-gradients/#editor",
+      "group": "Gradients & duotones"
+    },
+    {
+      "title": "Grabient",
+      "url": "https://www.grabient.com/",
+      "group": "Gradients & duotones"
+    },
+    {
+      "title": "Duotone",
+      "url": "https://duotone.shapefactory.co/",
+      "group": "Gradients & duotones"
+    },
+    {
+      "title": "MediaLoot Duotones",
+      "url": "https://medialoot.com/duotones/",
+      "group": "Gradients & duotones"
+    }
+  ]
+}

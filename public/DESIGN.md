@@ -315,6 +315,10 @@ External links use `i-solar-arrow-right-up-linear` with subtle `translate-x-0.5 
 
 Homepage uses `compact` variants. Index pages use `archive` or full variants.
 
+### Resource folders (`ResourceFolder`)
+
+`/resources` is a grid of folders (2 columns, 3 at `sm`, 5 at `lg`), one per `content/resources/*.json` file. Each has a solid zinc back tab, three paper sheets, and an opaque front flap with the name and link count. The top sheet lists the first four link titles in serif. No blur or thumbnails. Sheets rise 6px on hover and focus, only under `motion-safe`. Folder pages (`/resources/[slug]`) return to standard list rows.
+
 ### Section header pattern
 
 ```html
@@ -403,7 +407,7 @@ All personal data lives under `content/`:
 | `projects` | `projects/*.json` | Work archive |
 | `blog` | `blog/*.md` | Writing |
 | `certifications` | `certifications/*.json` | Credentials |
-| `resources` | `resources/*.json` | Toolkit categories |
+| `resources` | `resources/*.json` | Resource folders and their pages |
 | `photos` | `photos/*.json` | Photo galleries |
 | `labs` | `labs/*.json` | Experiments index |
 | `footer` | `footer.json` | Affiliate cards, GitHub link |

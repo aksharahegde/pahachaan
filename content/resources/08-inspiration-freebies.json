@@ -1,0 +1,92 @@
+{
+  "tag": "Inspiration & Freebies",
+  "slug": "inspiration-freebies",
+  "description": "Galleries, studios, themes and free UI kits.",
+  "links": [
+    {
+      "title": "Mobbin",
+      "url": "https://mobbin.com/browse/ios/apps",
+      "group": "Galleries"
+    },
+    {
+      "title": "Dark Mode Design",
+      "url": "https://www.darkmodedesign.com/",
+      "group": "Galleries"
+    },
+    {
+      "title": "LaudableApps",
+      "url": "https://laudableapps.com/",
+      "group": "Galleries"
+    },
+    {
+      "title": "UX Archive",
+      "url": "https://uxarchive.com/",
+      "group": "Galleries"
+    },
+    {
+      "title": "UI Goodies",
+      "url": "https://www.uigoodies.com/",
+      "group": "Free UI resources"
+    },
+    {
+      "title": "Awesome Design UI Kits",
+      "url": "https://github.com/goabstract/Awesome-Design-Tools/blob/master/Awesome-Design-UI-Kits.md",
+      "group": "Free UI resources"
+    },
+    {
+      "title": "Free UI Resources",
+      "url": "https://freeuiresources.com/",
+      "group": "Free UI resources"
+    },
+    {
+      "title": "Freebie Supply",
+      "url": "https://freebiesupply.com/",
+      "group": "Free UI resources"
+    },
+    {
+      "title": "Resource.fyi",
+      "url": "https://resource.fyi/",
+      "group": "Free UI resources"
+    },
+    {
+      "title": "Shuffle Alternatives",
+      "url": "https://shuffle.dev/alternatives",
+      "group": "Free UI resources"
+    },
+    {
+      "title": "AWD Agency",
+      "url": "https://www.awdagency.com/",
+      "group": "Studios"
+    },
+    {
+      "title": "Dogstudio",
+      "url": "https://dogstudio.co/",
+      "group": "Studios"
+    },
+    {
+      "title": "NetrixDigital",
+      "url": "https://netrixdigital.com/",
+      "group": "Studios"
+    },
+    {
+      "title": "Delas",
+      "url": "https://delas.electronthemes-ghost.com/",
+      "group": "Themes"
+    },
+    {
+      "title": "Gamix",
+      "url": "https://epiktheme.com/demos/html/Gamix-Preview/demos/index.html#",
+      "group": "Themes"
+    },
+    {
+      "title": "Intez",
+      "url": "https://intez-html.vercel.app/",
+      "group": "Themes"
+    },
+    {
+      "title": "Katen",
+      "url": "https://maanjaa.com/themeger/katen-demo/html/index.html",
+      "group": "Themes"
+    }
+  ]
+}

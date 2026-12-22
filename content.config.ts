@@ -55,10 +55,12 @@ export default defineContentConfig({
       schema: z.object({
         tag: z.string(),
         slug: z.string(),
+        description: z.string(),
         links: z.array(
           z.object({
-            title: z.string().optional(),
+            title: z.string(),
             url: z.string(),
+            group: z.string().optional(),
           })
         ),
       }),

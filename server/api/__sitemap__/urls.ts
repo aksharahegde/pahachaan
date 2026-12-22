@@ -35,5 +35,8 @@ export default defineSitemapEventHandler(async (event) => {
     lastmod,
   }));
 
-  return [...postUrls, ...categoryUrls];
+  const folders = await queryCollection(event, "resources").select("slug").all();
+  const resourceUrls = folders.map(({ slug }) => ({ loc: `/resources/${slug}` }));
+
+  return [...postUrls, ...categoryUrls, ...resourceUrls];
 });

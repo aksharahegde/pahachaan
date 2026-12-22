@@ -35,7 +35,7 @@ async function callTool(event: any, name: string, args: Record<string, unknown>)
       for (const group of groups as any[]) {
         for (const link of group.links ?? []) {
           const label = link.title || link.url;
-          const haystack = `${group.tag ?? ""} ${label} ${link.url}`.toLowerCase();
+          const haystack = `${group.tag ?? ""} ${link.group ?? ""} ${label} ${link.url}`.toLowerCase();
           if (!query || haystack.includes(query)) {
             matches.push(`- [${group.tag}] ${label}: ${link.url}`);
           }

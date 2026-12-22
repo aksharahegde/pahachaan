@@ -42,6 +42,22 @@ export async function resolveMarkdownForPath(
 ): Promise<MarkdownNegotiationResult> {
   const path = pathname === "" ? "/" : pathname.replace(/\/+$/, "") || "/";
 
+  if (path === "/resources" || path.startsWith("/resources/")) {
+    const folders = await queryCollection(event, "resources").order("stem", "ASC").all();
+    if (path === "/resources") {
+      const body = linkList(
+        folders.map((f) => ({ href: `${baseURL}/resources/${f.slug}`, label: f.tag, description: f.description }))
+      );
+      const doc = await queryCollection(event, "content").where("path", "=", path).first();
+      return { status: 200, body: `${doc?.rawbody ?? "# Resources"}\n\n${body}` };
+    }
+    const folder = folders.find((f) => f.slug === path.slice("/resources/".length));
+    if (folder) {
+      const body = linkList(folder.links.map((l) => ({ href: l.url, label: l.title, description: l.group })));
+      return { status: 200, body: `# ${folder.tag}\n\n${folder.description}\n\n${body}` };
+    }
+  }
+
   const contentDoc = await queryCollection(event, "content")
     .where("path", "=", path)
     .first();
