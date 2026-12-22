@@ -16,7 +16,7 @@ directory = ".output/public"
 binding = "ASSETS"
 # Page routes run through the Worker for Accept: text/markdown negotiation.
 # Nuxt chunks and other files continue to use the static asset fast path.
-run_worker_first = ["/", "/about", "/blog", "/blog/*", "/contact", "/privacy", "/uses", "/projects", "/photos", "/certifications", "/resources", "/labs", "/labs/*", "/visitors", "/mcp", "!/_nuxt/*", "!/blog/*.*", "!/labs/*.*"]
+run_worker_first = ["/", "/about", "/blog", "/blog/*", "/contact", "/privacy", "/uses", "/projects", "/photos", "/certifications", "/resources", "/resources/*", "/labs", "/labs/*", "/visitors", "/mcp", "!/_nuxt/*", "!/blog/*.*", "!/labs/*.*", "!/resources/*.*"]
 
 [observability]
 enabled = true
